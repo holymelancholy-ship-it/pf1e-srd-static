@@ -1,0 +1,17 @@
+{
+  "slug": "bl_aberrant_sec_9",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Противоестественное сопротивление",
+  "nameEn": "Alien Resistance",
+  "parentSlug": "bl_aberrant",
+  "order": 8525,
+  "description": "",
+  "body": "На 15 уровне вы получаете УкМ, равную уровню чародея + 10.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

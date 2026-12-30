@@ -1,0 +1,17 @@
+{
+  "slug": "bl_fey_sec_8",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Отвод глаз",
+  "nameEn": "Fleeting Glance",
+  "parentSlug": "bl_fey",
+  "order": 8518,
+  "description": "",
+  "body": "Начиная с 9 уровня вы можете становиться невидимым (как при действии заклинания высшая невидимость) на количество раундов в день, равное вашему уровню чародея. Эти раунды необязательно должны идти подряд.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

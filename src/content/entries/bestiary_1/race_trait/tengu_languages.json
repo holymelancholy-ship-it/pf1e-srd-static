@@ -1,0 +1,14 @@
+{
+  "slug": "tengu_languages",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Languages",
+  "parentSlug": "tengu",
+  "order": 21,
+  "description": "",
+  "body": "Тэнгу начинают игру со знанием всеобщего языка и собственного диалекта языка тэнгу. Тэнгу с высоким значением Интеллекта могут выбирать любые дополнительные языки (кроме тайных, таких как друидический).",
+  "details": {},
+  "sections": []
+}

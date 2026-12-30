@@ -1,0 +1,62 @@
+{
+  "slug": "sub_ferocity",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Свирепости",
+  "nameEn": "Ferocity",
+  "parentSlug": "dom_strength",
+  "order": 7664,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Айрзул",
+      "Алосер",
+      "Бафомет",
+      "Герион",
+      "Горум",
+      "Зевгавизеб",
+      "Зоверон",
+      "Зуриэль",
+      "Кайден Кайлин",
+      "Кощище",
+      "Ламашту",
+      "Лламолаек",
+      "Малакода",
+      "Миндерхал",
+      "Ночной Потрошитель",
+      "Нулгрет",
+      "Сабнах",
+      "Уразра",
+      "Ургатоа",
+      "Ускиерия",
+      "Хаггакал",
+      "Хадрегаш",
+      "Элдиз"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_strength",
+        "title": "Сфера Силы",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Прилив сил](/entries/core_rulebook/class_feature/dom_strength_power_1) ([Сфера Силы](/entries/core_rulebook/domain/dom_strength)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "3 - ярость, 6 - бычья сила, массовая.",
+      "sections": []
+    }
+  ]
+}

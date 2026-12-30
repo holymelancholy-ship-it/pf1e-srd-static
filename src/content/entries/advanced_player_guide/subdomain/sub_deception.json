@@ -1,0 +1,77 @@
+{
+  "slug": "sub_deception",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Хитрости",
+  "nameEn": "Deception",
+  "parentSlug": "dom_trickery",
+  "order": 7634,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Аличино",
+      "Андирифку",
+      "Асмодей",
+      "Ачакек",
+      "Бесмара",
+      "Бресмуа",
+      "Верекс",
+      "Дахак",
+      "Джезельда",
+      "Диспатер",
+      "Дроскар",
+      "Исф-Аун-Вулн",
+      "Калистрия",
+      "Камазотц",
+      "Коросбел",
+      "Ксамен-Дор",
+      "Лайватиниэль",
+      "Ламашту",
+      "Лортакт",
+      "Махаталла",
+      "Местама",
+      "Налмунгдер",
+      "Ниви Ромбодазл",
+      "Норгорбер",
+      "Ньярлатхотеп",
+      "Пазузу",
+      "Пикопери",
+      "Сан Вуконг",
+      "Светоч",
+      "Сивана",
+      "Сифкеш",
+      "Скармильоне",
+      "Скрымир",
+      "Титивилус",
+      "Фолька",
+      "Эрекура",
+      "Эрешкагаль",
+      "Яежинг"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_trickery",
+        "title": "Сфера Обмана",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Двойник](/entries/core_rulebook/class_feature/dom_trickery_power_1) ([Сфера Обмана](/entries/core_rulebook/domain/dom_trickery)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - зеркальное отражение, 7 - собственный образ.",
+      "sections": []
+    }
+  ]
+}

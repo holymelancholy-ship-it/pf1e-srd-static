@@ -1,0 +1,16 @@
+{
+  "slug": "fam_goat",
+  "book": "bestiary_3",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Коза",
+  "nameEn": "Goat",
+  "parentSlug": null,
+  "order": 5910,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Выживания",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Выживания"
+  },
+  "sections": []
+}

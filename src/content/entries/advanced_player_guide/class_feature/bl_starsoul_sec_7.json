@@ -1,0 +1,17 @@
+{
+  "slug": "bl_starsoul_sec_7",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Ходок Пустоты",
+  "nameEn": "Voidwalker",
+  "parentSlug": "bl_starsoul",
+  "order": 8509,
+  "description": "",
+  "body": "На 3-м уровне вы получаете сумеречное зрение и устойчивость к холоду и огню 5. На 9-м уровне вам больше не нужно дышать, как будто вы носите ожерелье свободного дыхания.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

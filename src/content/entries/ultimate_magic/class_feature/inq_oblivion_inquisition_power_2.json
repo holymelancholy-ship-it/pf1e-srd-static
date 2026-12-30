@@ -1,0 +1,17 @@
+{
+  "slug": "inq_oblivion_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Взгляд Забвения",
+  "nameEn": "Gaze of Oblivion",
+  "parentSlug": "inq_oblivion_inquisition",
+  "order": 8108,
+  "description": "",
+  "body": "На 8-м уровне вы можете использовать слабоумие в качестве атаки взглядом на одно существо (Воля отрицает). Этот эффект длится 1d4 раундов. Вы можете использовать эту способность один раз в день на 8-м уровне и еще один раз в день на каждые четыре уровня после 8-го.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

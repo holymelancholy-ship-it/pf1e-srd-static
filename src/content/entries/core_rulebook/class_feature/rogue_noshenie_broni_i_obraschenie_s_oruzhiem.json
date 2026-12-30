@@ -1,0 +1,16 @@
+{
+  "slug": "rogue_noshenie_broni_i_obraschenie_s_oruzhiem",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Ношение брони и обращение с оружием",
+  "nameEn": "Weapon and Armor Proficiency",
+  "parentSlug": "rogue",
+  "order": 29,
+  "description": "",
+  "body": "Плут умеет обращаться со всем простым оружием, а также с мягкой дубинкой, коротким луком, коротким мечом, рапирой и ручным арбалетом. Он умеет использовать легкие доспехи, но не щиты.",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

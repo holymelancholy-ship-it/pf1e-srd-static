@@ -1,0 +1,48 @@
+{
+  "slug": "feat_fast_empathy",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрое Дружелюбие",
+  "nameEn": "Fast Empathy",
+  "parentSlug": null,
+  "order": 168,
+  "description": "Используйте понимание животных как основное действие",
+  "body": "Ваше доброе отношение к природе быстро вызывает отклик в умах животных.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Дрессировка 5 рангов, классовая черта понимание животных"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Дрессировка 5 рангов, классовая черта понимание животных.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Использование понимание животных - теперь это для вас основное действие.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Использование понимание животных требует 1 минуту.",
+      "sections": []
+    }
+  ]
+}

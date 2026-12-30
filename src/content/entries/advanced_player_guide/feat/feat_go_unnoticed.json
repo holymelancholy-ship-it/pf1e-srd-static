@@ -1,0 +1,41 @@
+{
+  "slug": "feat_go_unnoticed",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Остаться Незамеченным",
+  "nameEn": "Go unnoticed",
+  "parentSlug": null,
+  "order": 564,
+  "description": "Совершите проверку Скрытности против застигнутых врасплох противников в первом раунде боя",
+  "body": "Ваш маленький размер позволяет быстро скрыться из виду.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, небольшой или меньше размер"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, размер небольшой или меньше.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Во время первого раунда боя считается, что противники, Застигнутые врасплох еще не заметили вас в целях проверки навыка Скрытности, что позволяет вам сделать проверку Скрытности в этом раунде, чтобы скрыться от них.",
+      "sections": []
+    }
+  ]
+}

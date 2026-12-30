@@ -1,0 +1,34 @@
+{
+  "slug": "feat_improvised_weapon_mastery",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Смертоносная импровизация",
+  "nameEn": "Improvised Weapon Mastery",
+  "parentSlug": null,
+  "order": 765,
+  "description": "Импровизированное оружие становится смертоносным",
+  "body": "Вы умеете убивать чем угодно - от ножки стула до мешка с мукой.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "БМА +8, Мастер импровизации или Универсальный метатель"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер импровизации](/entries/core_rulebook/feat/feat_catch_off_guard) или [Универсальный метатель](/entries/core_rulebook/feat/feat_throw_anything), БМА +8.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы не получаете штрафа, атакуя импровизированным оружием. Когда вы пользуетесь таким оружием, кость для определения урона возрастает на одну ступень (например, 1d4 заменяется на 1d6) до максимума в 1d8 (и 2d6 для двуручного). Такое импровизированное оружие имеет диапазон критического удара 19-20 с множителем x2.",
+      "sections": []
+    }
+  ]
+}

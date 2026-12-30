@@ -1,0 +1,17 @@
+{
+  "slug": "inq_valor_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Прикосновение Решимости",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_valor_inquisition",
+  "order": 8114,
+  "description": "",
+  "body": "Вы можете использовать умиротворение на одном существе количество раз в день, равное 3 + вашему Бонусу Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

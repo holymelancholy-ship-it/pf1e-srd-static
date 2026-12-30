@@ -1,0 +1,16 @@
+{
+  "slug": "fam_scarlet_spider",
+  "book": "bestiary_4",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Алый Паук",
+  "nameEn": "Scarlet Spider",
+  "parentSlug": null,
+  "order": 5901,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Лазания",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Лазания"
+  },
+  "sections": []
+}

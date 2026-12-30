@@ -1,0 +1,45 @@
+{
+  "slug": "sub_inevitable",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Неизбежных",
+  "nameEn": "Inevitable",
+  "parentSlug": "dom_law",
+  "order": 7650,
+  "description": "",
+  "body": "Неизбежные - народ принципиальных нейтральных потусторонних существ.",
+  "details": {
+    "gods": [
+      "Абадар",
+      "Альсета",
+      "Дрангвит",
+      "Ирори",
+      "Колс",
+      "Магрим"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_law",
+        "title": "Сфера Принципиальности",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Прикосновение закона](/entries/core_rulebook/class_feature/dom_law_power_1) ([Сфера Принципиальности](/entries/core_rulebook/domain/dom_law)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "3 - управление нежитью, 5 - приказ, высший, 6 - потусторонний слуга (только <a href=\"/bestiary/beast/inevitable\" class=\"link\">неизбежные</a>).",
+      "sections": []
+    }
+  ]
+}

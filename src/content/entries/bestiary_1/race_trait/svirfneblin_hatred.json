@@ -1,0 +1,14 @@
+{
+  "slug": "svirfneblin_hatred",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Ненависть",
+  "nameEn": "Hatred",
+  "parentSlug": "svirfneblin",
+  "order": 2,
+  "description": "",
+  "body": "Свирфнеблины получают +1 к атакам по гуманоидам с подтипами «дварф» или «рептилоид», так как обучены сражаться против своих кровных врагов.",
+  "details": {},
+  "sections": []
+}

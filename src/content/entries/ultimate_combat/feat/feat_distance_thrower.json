@@ -1,0 +1,41 @@
+{
+  "slug": "feat_distance_thrower",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дистанционный Метатель",
+  "nameEn": "Distance Thrower",
+  "parentSlug": null,
+  "order": 265,
+  "description": "Уменьшите штрафы за метательное оружие на 2",
+  "body": "Вы метки с метательным оружием на больших дистанциях, чем обычно.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "С метательным оружием вы уменьшаете штраф на дистанционные броски атаки из-за дальности на 2.",
+      "sections": []
+    }
+  ]
+}

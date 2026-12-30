@@ -1,0 +1,72 @@
+{
+  "slug": "sub_archon",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Архонов",
+  "nameEn": "Archon",
+  "parentSlug": "dom_good",
+  "order": 7615,
+  "description": "",
+  "body": "Архоны - раса принципиальных добрых потусторонних существ.",
+  "details": {
+    "gods": [
+      "Анград",
+      "Андолетта",
+      "Апсу",
+      "Аркерос",
+      "Вильдейс",
+      "Винлас",
+      "Геншау",
+      "Грундиннар",
+      "Даммерих",
+      "Золс",
+      "Иомедэй",
+      "Исивра",
+      "Келинахат",
+      "Кройна",
+      "Лимниерис",
+      "Нешен",
+      "Олхеон",
+      "Рагатиэль",
+      "Сварожич",
+      "Смиад",
+      "Танагаар",
+      "Тораг",
+      "Фалайна",
+      "Фольгрит",
+      "Цукиё",
+      "Шизуру",
+      "Эльдас",
+      "Эрастил"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_good",
+        "title": "Сфера Добра",
+        "book": "core_rulebook"
+      },
+      {
+        "slug": "dom_law",
+        "title": "Сфера Принципиальности",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Священное копье](/entries/core_rulebook/class_feature/dom_good_power_2) ([Сфера Добра](/entries/core_rulebook/domain/dom_good)), [Посох закона](/entries/core_rulebook/class_feature/dom_law_power_2) ([Сфера Принципиальности](/entries/core_rulebook/domain/dom_law)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - милость божества, 3 - молебен, 6 - потусторонний союзник (только <a href=\"/bestiary/beast/archon\" class=\"link\">архоны</a>).",
+      "sections": []
+    }
+  ]
+}

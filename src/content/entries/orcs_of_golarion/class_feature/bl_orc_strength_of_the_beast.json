@@ -1,0 +1,17 @@
+{
+  "slug": "bl_orc_strength_of_the_beast",
+  "book": "orcs_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Сила зверя (Strength of the Beast)",
+  "nameEn": "",
+  "parentSlug": "bl_orc",
+  "order": 8522,
+  "description": "",
+  "body": "на 9 уровне вы получаете врождённый бонус +2 к Силе. Этот бонус увеличивается до +4 на 13 уровне и до +6 на 17 уровне.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

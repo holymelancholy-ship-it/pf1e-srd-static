@@ -1,0 +1,14 @@
+{
+  "slug": "merfolk_ability_score_modifiers_3",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "+2 естественная броня",
+  "nameEn": "Ability Score Modifiers",
+  "parentSlug": "merfolk",
+  "order": 17,
+  "description": "",
+  "body": "Мерфолки покрыты прочной чешуёй.",
+  "details": {},
+  "sections": []
+}

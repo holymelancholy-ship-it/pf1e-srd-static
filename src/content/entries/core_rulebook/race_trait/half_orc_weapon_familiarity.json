@@ -1,0 +1,14 @@
+{
+  "slug": "half_orc_weapon_familiarity",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Оружие орков",
+  "nameEn": "Weapon Familiarity",
+  "parentSlug": "half_orc",
+  "order": 26,
+  "description": "",
+  "body": "Все полуорки умеют пользоваться двуручными топорами и фальшионами; любое оружие со словом «орочий» в наименовании относится к категории особого оружия для представителей этого народа.",
+  "details": {},
+  "sections": []
+}

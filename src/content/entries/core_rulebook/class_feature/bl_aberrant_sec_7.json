@@ -1,0 +1,17 @@
+{
+  "slug": "bl_aberrant_sec_7",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Длинные конечности",
+  "nameEn": "Long Limbs",
+  "parentSlug": "bl_aberrant",
+  "order": 8525,
+  "description": "",
+  "body": "На 3 уровне ваша зона досягаемости увеличивается на 5 футов для атак касанием в ближнем бою. Контролируемая вами зона при этом не увеличивается. На 11 уровне она увеличивается еще на 5 футов (суммарно 10), а на 17 - еще на 5 (суммарно на 15).",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "feat_mounted_archery",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Верховой лучник",
+  "nameEn": "Mounted Archery",
+  "parentSlug": "feat_mounted_combat",
+  "order": 191,
+  "description": "Штраф за дистанционную атаку верхом уменьшается вдвое",
+  "body": "Вы умеете стрелять, находясь в седле.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Бой верхом"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Верховая езда 1 пункт, [Бой верхом](/entries/core_rulebook/feat/feat_mounted_combat).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Ваш штраф за применение дистанционного оружия верхом уменьшается вдвое: -2 вместо -4, если ваш скакун совершает двойное перемещение, и -4 вместо -8, если он бежит.",
+      "sections": []
+    }
+  ]
+}

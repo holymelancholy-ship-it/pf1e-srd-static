@@ -1,0 +1,17 @@
+{
+  "slug": "bl_draconic_sec_7",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Драконья устойчивость",
+  "nameEn": "Dragon Resistances",
+  "parentSlug": "bl_draconic",
+  "order": 8506,
+  "description": "",
+  "body": "На 3 уровне вы получаете устойчивость 5 к стихии, соответствующей вашему виду дракона, и бонус +1 (естественная броня) к КБ.\n\nНа 9 уровне ваша устойчивость к стихии возрастает до 10, а бонус к КБ до +2.\n\nНа 15 уровне ваш бонус к КБ возрастает до +4.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

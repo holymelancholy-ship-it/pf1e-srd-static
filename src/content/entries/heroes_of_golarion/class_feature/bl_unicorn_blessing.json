@@ -1,0 +1,17 @@
+{
+  "slug": "bl_unicorn_blessing",
+  "book": "heroes_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Благословение (Blessing)",
+  "nameEn": "",
+  "parentSlug": "bl_unicorn",
+  "order": 8513,
+  "description": "",
+  "body": "на 20 уровне вы получаете невосприимчивость к яду, эффектам очарования, а также к заклинаниям и оружию с дескриптором зло. Вы также можете неограниченно творить магический круг против зла с уровнем заклинателя, равным вашему уровню чародея.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

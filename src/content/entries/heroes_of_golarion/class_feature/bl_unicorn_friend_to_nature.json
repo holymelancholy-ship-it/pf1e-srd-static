@@ -1,0 +1,17 @@
+{
+  "slug": "bl_unicorn_friend_to_nature",
+  "book": "heroes_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Друг природы (Friend to Nature)",
+  "nameEn": "",
+  "parentSlug": "bl_unicorn",
+  "order": 8513,
+  "description": "",
+  "body": "на 15 уровне существа с типом животное или волшебный зверь и не злым мировоззрением инстинктивно доверяют вам. Такие существа автоматически начинают относиться к вам безразлично или лучше, если только вы или союзное вам существо не напали на такое существо или иным образом не угрожали ему насилием.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

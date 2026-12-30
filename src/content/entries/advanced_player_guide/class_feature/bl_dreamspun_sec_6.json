@@ -1,0 +1,17 @@
+{
+  "slug": "bl_dreamspun_sec_6",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Колыбельная",
+  "nameEn": "Lullaby",
+  "parentSlug": "bl_dreamspun",
+  "order": 8527,
+  "description": "",
+  "body": "На 1-м уровне вы можете использовать колыбельную как псевдозаклинание количество раз в день, равное 3 + ваш Модификатор Харизмы. Этот эффект длится 1 минуту и не требует концентрации. Штрафы против сна увеличивается до -4.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

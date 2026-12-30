@@ -1,0 +1,26 @@
+{
+  "slug": "feat_deft_hands",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Легкая рука",
+  "nameEn": "Deft Hands",
+  "parentSlug": null,
+  "order": 411,
+  "description": "+2 к проверкам Механики и Ловкости рук",
+  "body": "У вас очень ловкие руки.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам Механики и Ловкости рук. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему увеличивается до +4.",
+      "sections": []
+    }
+  ]
+}

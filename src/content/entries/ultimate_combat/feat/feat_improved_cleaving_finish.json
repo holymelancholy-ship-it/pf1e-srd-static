@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_cleaving_finish",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Конечное Раскалывание+",
+  "nameEn": "Improved Cleaving Finish",
+  "parentSlug": "feat_cleaving_finish",
+  "order": 369,
+  "description": "Можете использовать Конечное Раскалывание любое количество раз за раунд",
+  "body": "Вы можете ранить нескольких противников за один удар.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Бойня, Конечное Раскалывание, Бойня+, Сокрушительный Удар, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, [Бойня](/entries/core_rulebook/feat/feat_cleave), [Конечное Раскалывание](/entries/ultimate_combat/feat/feat_cleaving_finish), [Бойня+](/entries/core_rulebook/feat/feat_great_cleave), [Сокрушительный Удар](/entries/core_rulebook/feat/feat_power_attack), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете использовать *Конечное Раскалывание* любое количество раз за раунд.",
+      "sections": []
+    }
+  ]
+}

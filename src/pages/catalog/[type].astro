@@ -1,0 +1,343 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SectionTree from "../../components/SectionTree.astro";
+import familiarRulesData from "../../data/familiar-rules.json";
+import animalCompanionRulesData from "../../data/animal-companion-rules.json";
+import schoolMeta from "../../data/arcane-school-meta.json";
+import domainMeta from "../../data/domain-meta.json";
+import {
+  ENTITY_TYPE_LABELS,
+  getBookMap,
+  withBase,
+  type EntityType,
+} from "../../lib/srd";
+
+export async function getStaticPaths() {
+  return Object.keys(ENTITY_TYPE_LABELS).map((type) => ({
+    params: { type },
+    props: { entityType: type as EntityType },
+  }));
+}
+
+interface Props {
+  entityType: EntityType;
+}
+
+const { entityType } = Astro.props;
+const title = ENTITY_TYPE_LABELS[entityType] ?? entityType;
+const bookMap = await getBookMap();
+const allEntries = await getCollection("entries");
+const titleBySlug = new Map(allEntries.map((e) => [e.data.slug, e.data.title]));
+
+const items = allEntries
+  .filter((e) => e.data.entityType === entityType)
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, "ru"));
+
+const books = Array.from(new Set(items.map((item) => item.data.book)))
+  .map((slug) => ({
+    slug,
+    label: bookMap.get(slug)?.title ?? slug,
+  }))
+  .sort((a, b) => a.label.localeCompare(b.label, "ru"));
+
+const subtypes = Array.from(
+  new Set(items.map((item) => item.data.subtype.trim()).filter(Boolean))
+).sort((a, b) => a.localeCompare(b, "ru"));
+
+const parents = Array.from(
+  new Set(items.map((item) => item.data.parentSlug ?? "").filter(Boolean))
+)
+  .map((slug) => ({ slug, title: titleBySlug.get(slug) ?? slug }))
+  .sort((a, b) => a.title.localeCompare(b.title, "ru"));
+
+const familiarSections = entityType === "familiar" ? familiarRulesData : entityType === "animal_companion" ? animalCompanionRulesData : [];
+
+const searchPlaceholder = "Поиск по названию...";
+const allBooksLabel = "Все книги";
+const allSubtypesLabel = "Все подтипы";
+const allParentsLabel = "Все родители";
+const allFeatTypesLabel = "Все типы черт";
+const featTypesList = entityType === "feat"
+  ? Array.from(
+      new Set(
+        items.flatMap((it) => {
+          const raw = (it.data.details ?? {})["featTypes"];
+          return Array.isArray(raw) ? raw.map((x) => String(x).trim()).filter(Boolean) : [];
+        })
+      )
+    ).sort((a, b) => a.localeCompare(b, "ru"))
+  : [];
+const featParentBySlug = new Map(
+  items.map((it) => [it.data.slug, it.data.parentSlug ?? ""])
+);
+const getFeatDepth = (slug: string): number => {
+  let depth = 0;
+  const seen = new Set<string>([slug]);
+  let cur = featParentBySlug.get(slug) ?? "";
+  while (cur && featParentBySlug.has(cur) && !seen.has(cur)) {
+    seen.add(cur);
+    depth += 1;
+    cur = featParentBySlug.get(cur) ?? "";
+  }
+  return depth;
+};
+const featRows = entityType === "feat"
+  ? (() => {
+      const children = new Map<string, typeof items>();
+      for (const it of items) {
+        const pr = it.data.parentSlug ?? "";
+        const key = pr && featParentBySlug.has(pr) ? pr : "";
+        const arr = children.get(key) ?? [];
+        arr.push(it);
+        children.set(key, arr);
+      }
+      const ordered: typeof items = [];
+      const visited = new Set<string>();
+      const walk = (parentKey: string) => {
+        for (const it of children.get(parentKey) ?? []) {
+          if (visited.has(it.data.slug)) continue;
+          visited.add(it.data.slug);
+          ordered.push(it);
+          walk(it.data.slug);
+        }
+      };
+      walk("");
+      for (const it of items) {
+        if (!visited.has(it.data.slug)) ordered.push(it);
+      }
+      return ordered;
+    })()
+  : [];
+---
+<BaseLayout title={title}>
+  <h1>{title}</h1>
+
+  {familiarSections.length > 0 && <SectionTree sections={familiarSections} />}
+
+  {entityType === "domain" && (
+    <div class="card">
+      {domainMeta.domainIntro.map((para) => <p>{para}</p>)}
+    </div>
+  )}
+  {entityType === "inquisition" && (
+    <div class="card">
+      {domainMeta.inquisitionIntro.map((para) => <p>{para}</p>)}
+    </div>
+  )}
+
+  <div class="filters">
+    <input id="cat-search" type="search" placeholder={searchPlaceholder} />
+    <select id="cat-book">
+      <option value="">{allBooksLabel}</option>
+      {books.map((b) => (
+        <option value={b.slug}>{b.label}</option>
+      ))}
+    </select>
+    {parents.length > 0 && (
+      <select id="cat-parent">
+        <option value="">{allParentsLabel}</option>
+        {parents.map((pr) => (
+          <option value={pr.slug}>{pr.title}</option>
+        ))}
+      </select>
+    )}
+    <select id="cat-subtype">
+      <option value="">{allSubtypesLabel}</option>
+      {subtypes.map((sub) => (
+        <option value={sub}>{sub}</option>
+      ))}
+    </select>
+    {featTypesList.length > 0 && (
+      <select id="cat-feattype">
+        <option value="">{allFeatTypesLabel}</option>
+        {featTypesList.map((ft) => (
+          <option value={ft}>{ft}</option>
+        ))}
+      </select>
+    )}
+  </div>
+
+  {entityType === "arcane_school" && (
+    <div id="cat-list">
+      {schoolMeta.intro && (
+        <div class="card">
+          {schoolMeta.intro.split(/\n\n+/).map((para) => <p>{para}</p>)}
+        </div>
+      )}
+      {schoolMeta.groups.map((grp) => {
+        const grpItems = items.filter((it) => it.data.subtype.trim() === grp.name);
+        if (grpItems.length === 0) return null;
+        return (
+          <section class="card cat-group">
+            <h2>{grp.name}</h2>
+            {grp.description && grp.description.split(/\n\n+/).map((para) => (<p>{para}</p>))}
+            {grpItems.map((item) => {
+              const href = withBase(
+                `/entries/${item.data.book}/${item.data.entityType}/${item.data.slug}`
+              );
+              const abbr = bookMap.get(item.data.book)?.abbr ?? item.data.book;
+              const searchText = `${item.data.title} ${item.data.nameEn}`.toLowerCase();
+              return (
+                <div
+                  class="child-entry cat-item"
+                  data-search={searchText}
+                  data-book={item.data.book}
+                  data-subtype={item.data.subtype.trim()}
+                  data-parent={item.data.parentSlug ?? ""}
+                >
+                  <h3>
+                    <a href={href}>{item.data.title}</a>
+                    {item.data.nameEn && <span class="muted"> ({item.data.nameEn})</span>}{" "}
+                    <span class="badge">{abbr}</span>
+                  </h3>
+                  {item.data.description && <p>{item.data.description}</p>}
+                </div>
+              );
+            })}
+          </section>
+        );
+      })}
+    </div>
+  )}
+
+  {entityType === "feat" && (
+    <div id="cat-list" class="card">
+      <table>
+        <thead>
+          <tr>
+            <th>Черта</th>
+            <th>Требования</th>
+            <th>Преимущества</th>
+          </tr>
+        </thead>
+        <tbody>
+          {featRows.map((item) => {
+            const href = withBase(
+              `/entries/${item.data.book}/${item.data.entityType}/${item.data.slug}`
+            );
+            const abbr = bookMap.get(item.data.book)?.abbr ?? item.data.book;
+            const shortReq = String((item.data.details ?? {})["shortRequirements"] ?? "").trim();
+            const shortDesc = String(item.data.description ?? "").trim();
+            const rawTypes = (item.data.details ?? {})["featTypes"];
+            const featTypesAttr = Array.isArray(rawTypes) ? rawTypes.map((x) => String(x).trim()).filter(Boolean).join("|") : "";
+            const depth = getFeatDepth(item.data.slug);
+            const searchText = `${item.data.title} ${item.data.nameEn} ${shortReq} ${shortDesc}`.toLowerCase();
+            return (
+              <tr
+                class="cat-item"
+                data-search={searchText}
+                data-book={item.data.book}
+                data-subtype={item.data.subtype.trim()}
+                data-parent={item.data.parentSlug ?? ""}
+                data-feattypes={featTypesAttr}
+              >
+                <td style={depth > 0 ? `padding-left: ${0.75 + depth * 1.4}rem` : undefined}>
+                  <a href={href}><strong>{item.data.title}</strong></a>
+                  {item.data.nameEn && <span class="muted"> ({item.data.nameEn})</span>}{" "}
+                  <span class="badge">{abbr}</span>
+                </td>
+                <td>{shortReq || "-"}</td>
+                <td>{shortDesc || "-"}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  )}
+
+  {entityType !== "arcane_school" && entityType !== "feat" && (
+    <div id="cat-list">
+      {items.map((item) => {
+        const href = withBase(
+          `/entries/${item.data.book}/${item.data.entityType}/${item.data.slug}`
+        );
+        const abbr = bookMap.get(item.data.book)?.abbr ?? item.data.book;
+        const searchText = `${item.data.title} ${item.data.nameEn}`.toLowerCase();
+        const shortReq = String((item.data.details ?? {})["shortRequirements"] ?? "").trim();
+        const shortDesc = String(item.data.description ?? "").trim();
+        return (
+          <div
+            class="card cat-item"
+            data-search={searchText}
+            data-book={item.data.book}
+            data-subtype={item.data.subtype.trim()}
+            data-parent={item.data.parentSlug ?? ""}
+          >
+            <a href={href}><strong>{item.data.title}</strong></a>
+            {item.data.nameEn && <span class="muted"> ({item.data.nameEn})</span>}{" "}
+            <span class="badge">{abbr}</span>
+            {entityType === "familiar" && item.data.body && <div>{item.data.body}</div>}
+          {(entityType === "domain" || entityType === "inquisition") && item.data.description && (
+            <p>{item.data.description}</p>
+          )}
+          {entityType === "domain" && (
+            <ul class="domain-subs">
+              {allEntries
+                .filter((e) => e.data.entityType === "subdomain" && e.data.parentSlug === item.data.slug)
+                .sort((a, b) => a.data.title.localeCompare(b.data.title, "ru"))
+                .map((sub) => (
+                  <li class="domain-sub-item" data-book={sub.data.book}>
+                    <a href={withBase(`/entries/${sub.data.book}/${sub.data.entityType}/${sub.data.slug}`)}>
+                      <strong>{sub.data.title}</strong>
+                    </a>{" "}
+                    <span class="badge">{bookMap.get(sub.data.book)?.abbr ?? sub.data.book}</span>
+                    {sub.data.description && `: ${sub.data.description}`}
+                  </li>
+                ))}
+            </ul>
+          )}
+          </div>
+        );
+      })}
+    </div>
+  )}
+
+  <script>
+    const searchEl = document.getElementById("cat-search") as HTMLInputElement | null;
+    const bookEl = document.getElementById("cat-book") as HTMLSelectElement | null;
+    const parentEl = document.getElementById("cat-parent") as HTMLSelectElement | null;
+    const subEl = document.getElementById("cat-subtype") as HTMLSelectElement | null;
+    const featTypeEl = document.getElementById("cat-feattype") as HTMLSelectElement | null;
+    const cards = Array.from(document.querySelectorAll<HTMLElement>(".cat-item"));
+
+    const apply = () => {
+      const q = (searchEl?.value ?? "").trim().toLowerCase();
+      const book = bookEl?.value ?? "";
+      const pr = parentEl?.value ?? "";
+      const sub = subEl?.value ?? "";
+      const ft = featTypeEl?.value ?? "";
+      for (const el of cards) {
+        const okQ = !q || (el.dataset.search ?? "").includes(q);
+        const okBook = !book || el.dataset.book === book;
+        const okParent = !pr || el.dataset.parent === pr;
+        const okSub = !sub || el.dataset.subtype === sub;
+        const ftList = (el.dataset.feattypes ?? "").split("|").filter(Boolean);
+        const okFt = !ft || ftList.includes(ft);
+        el.hidden = !(okQ && okBook && okParent && okSub && okFt);
+        for (const subLi of Array.from(el.querySelectorAll<HTMLElement>(".domain-sub-item"))) {
+          subLi.hidden = Boolean(book && subLi.dataset.book !== book);
+        }
+      }
+      for (const grp of Array.from(document.querySelectorAll<HTMLElement>(".cat-group"))) {
+        const anyVisible = Array.from(grp.querySelectorAll<HTMLElement>(".cat-item")).some((el) => !el.hidden);
+        grp.hidden = !anyVisible;
+      }
+    };
+
+    searchEl?.addEventListener("input", apply);
+    bookEl?.addEventListener("change", apply);
+    parentEl?.addEventListener("change", apply);
+    subEl?.addEventListener("change", apply);
+    featTypeEl?.addEventListener("change", apply);
+
+    const params = new URLSearchParams(window.location.search);
+    const initialBook = params.get("book");
+    if (initialBook && bookEl) {
+      bookEl.value = initialBook;
+    }
+    apply();
+  </script>
+
+</BaseLayout>

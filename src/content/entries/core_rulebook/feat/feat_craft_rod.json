@@ -1,0 +1,34 @@
+{
+  "slug": "feat_craft_rod",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Создание скипетров",
+  "nameEn": "Craft Rod",
+  "parentSlug": null,
+  "order": 784,
+  "description": "Позволяет создавать волшебные скипетры",
+  "body": "Вы умеете создавать волшебные скипетры.",
+  "details": {
+    "featTypes": [
+      "Созидательная"
+    ],
+    "shortRequirements": "УЗ 9"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "УЗ 9.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы умеете создавать волшебные скипетры. Работа занимает 1 день за каждые 1 000 зм цены предмета, для нее требуются материалы, стоящие половину от этой цены. Подробности смотрите в правилах создания волшебных предметов.",
+      "sections": []
+    }
+  ]
+}

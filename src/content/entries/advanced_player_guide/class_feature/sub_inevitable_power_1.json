@@ -1,0 +1,17 @@
+{
+  "slug": "sub_inevitable_power_1",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Приказ",
+  "nameEn": "Command",
+  "parentSlug": "sub_inevitable",
+  "order": 7650,
+  "description": "",
+  "body": "Как основное действие, вы можете дать существу неслышимый, но неоспоримый приказ в соответствии с заклинанием приказ. Воля спасает от этого эффекта. Вы не можете выбрать одно и тоже существо более одного раза в день этой способностью. Вы можете использовать эту силу несколько раз за день, равную 3 + ваш Модификатор Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

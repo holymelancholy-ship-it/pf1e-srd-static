@@ -1,0 +1,41 @@
+{
+  "slug": "feat_demon_hunter",
+  "book": "inner_sea_world_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Охотник на демонов",
+  "nameEn": "Demon Hunter",
+  "parentSlug": null,
+  "order": 578,
+  "description": "Получите Знания и боевые бонусы против демонов",
+  "body": "Вы многое знаете о демонах.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Джеймс Мэдрокс",
+        "isMain": true,
+        "alias": "https://vk.com/id538870181"
+      }
+    ],
+    "shortRequirements": "Знание (планы) 6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Знание (планы) 6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "вы получаете бонус +2 к проверкам Знания (планы), когда хотите узнать силу и способности демонов. Вы получаете бонус +2 (боевой дух) ко всем проверкам атаки и бонус +2 (боевой дух) к своему УЗ для преодоления УкМ существ с подтипом «демон», которых вы опознаёте как демонов.",
+      "sections": []
+    }
+  ]
+}

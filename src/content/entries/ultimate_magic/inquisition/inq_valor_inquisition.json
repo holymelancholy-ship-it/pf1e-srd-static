@@ -1,0 +1,21 @@
+{
+  "slug": "inq_valor_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Доблести",
+  "nameEn": "Valor Inquisition",
+  "parentSlug": null,
+  "order": 8114,
+  "description": "Требуется мужество, чтобы противостоять врагам вашей веры.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Иомедэй",
+      "Кайден Кайлин",
+      "Саренрэй",
+      "Эрастил"
+    ]
+  },
+  "sections": []
+}

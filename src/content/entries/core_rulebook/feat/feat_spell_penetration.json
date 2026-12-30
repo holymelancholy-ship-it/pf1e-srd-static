@@ -1,0 +1,26 @@
+{
+  "slug": "feat_spell_penetration",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Преодолевающая магия",
+  "nameEn": "Spell Penetration",
+  "parentSlug": null,
+  "order": 636,
+  "description": "+2 к проверкам УЗ для преодоления УкМ",
+  "body": "Ваши заклинания хорошо преодолевают устойчивость к магии.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам УЗ для преодоления УкМ.",
+      "sections": []
+    }
+  ]
+}

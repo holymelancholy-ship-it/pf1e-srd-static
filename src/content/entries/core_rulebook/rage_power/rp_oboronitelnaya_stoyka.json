@@ -1,0 +1,18 @@
+{
+  "slug": "rp_oboronitelnaya_stoyka",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Оборонительная стойка",
+  "nameEn": "Guarded Stance",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 41,
+  "description": "",
+  "body": "Варвар получает +1 (уклонение) к КБ против атак в ближнем бою на количество раундов, равное его текущему модификатору Выносливости (минимум +1). Этот бонус возрастает на 1 за каждые шесть уровней варвара. Применение этой способности требует сопутствующего действия и не провоцирует внеочередные атаки.",
+  "details": {
+    "powerOrder": 41,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

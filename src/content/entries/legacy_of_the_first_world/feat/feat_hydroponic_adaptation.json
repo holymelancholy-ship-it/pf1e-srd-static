@@ -1,0 +1,41 @@
+{
+  "slug": "feat_hydroponic_adaptation",
+  "book": "legacy_of_the_first_world",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Гидропонная адаптация",
+  "nameEn": "Hydroponic Adaptation",
+  "parentSlug": null,
+  "order": 230,
+  "description": "Раз в день преобразуйте скорость полёта в скорость плавания за 1 раунд",
+  "body": "Вы можете изменить свои крылья, чтобы они стали эффективными под водой.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Денис TaRs_WoLk Вишневский",
+        "isMain": true,
+        "alias": "https://vk.com/tars_wolk"
+      }
+    ],
+    "shortRequirements": "гатлейн, скорость полёта от народа"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "гатлейн, скорость полёта от народа.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Один раз в день в качестве действия полного хода вы можете потерять скорость полёта и получить скорость плавания 30 футов, когда вы перенастраиваете симбиотические лианы, чтобы они помогали вам двигаться под водой. Этот эффект длится 1 час или пока вы не закончите его в качестве действия полного хода.",
+      "sections": []
+    }
+  ]
+}

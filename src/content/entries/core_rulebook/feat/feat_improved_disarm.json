@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_disarm",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разоружение+",
+  "nameEn": "Improved Disarm",
+  "parentSlug": "feat_combat_expertise",
+  "order": 701,
+  "description": "+2 к разоружению, не провоцируете внеочередных атак",
+  "body": "Вы умеете выбивать оружие из рук противника.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Защитная стойка"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы не провоцируете внеочередных атак, когда совершаете маневр разоружения. Вы также получаете +2 к его проверкам и +2 к ЗБМ от попыток противников разоружить вас.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Предпринимая маневр разоружения, вы провоцируете внеочередные атаки.",
+      "sections": []
+    }
+  ]
+}

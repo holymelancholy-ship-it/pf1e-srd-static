@@ -1,0 +1,14 @@
+{
+  "slug": "halfling_weapon_familiarity",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Оружие полуросликов",
+  "nameEn": "Weapon Familiarity",
+  "parentSlug": "halfling",
+  "order": 27,
+  "description": "",
+  "body": "Все полурослики умеют пользоваться пращами; любое оружие со словом «полуросличий» в наименовании относится к категории особого оружия для представителей этого народа.",
+  "details": {},
+  "sections": []
+}

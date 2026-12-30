@@ -1,0 +1,17 @@
+{
+  "slug": "dom_strength_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Мощь богов",
+  "nameEn": "Might of the Gods",
+  "parentSlug": "dom_strength",
+  "order": 7563,
+  "description": "",
+  "body": "Начиная с 8 уровня вы можете добавлять свой уровень жреца в качестве бонуса (усиление) к проверкам Силы и связанных с ней навыков. Мощь богов работает 1 раунд в день за уровень жреца. Эти раунды необязательно должны идти подряд.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

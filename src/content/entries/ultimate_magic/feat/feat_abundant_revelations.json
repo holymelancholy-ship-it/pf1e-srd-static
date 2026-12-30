@@ -1,0 +1,48 @@
+{
+  "slug": "feat_abundant_revelations",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Повторное Откровение",
+  "nameEn": "Abundant Revelations",
+  "parentSlug": null,
+  "order": 602,
+  "description": "Используйте одно откровение несколько раз в день",
+  "body": "Вы можете раскрыть глубины своей магии, чтобы чаще использовать ваши откровения.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Особенность класса Таинство"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Таинство.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите одно из ваших откровений, которое имеет несколько применений в день. Вы получаете 1 дополнительное использование в день этого откровения.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить эту черту несколько раз. Ее эффекты не складываются. Каждый раз, когда вы берете черту, это относится к новому откровению.",
+      "sections": []
+    }
+  ]
+}

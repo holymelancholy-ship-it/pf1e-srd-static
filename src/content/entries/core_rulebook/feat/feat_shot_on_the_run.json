@@ -1,0 +1,41 @@
+{
+  "slug": "feat_shot_on_the_run",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Выстрел на бегу",
+  "nameEn": "Shot On The Run",
+  "parentSlug": "feat_point_blank_shot",
+  "order": 220,
+  "description": "Дистанционная атака в любой момент перемещения",
+  "body": "Вы можете переместиться, выстрелить из дистанционного оружия и снова переместиться до того, как враг успеет отреагировать.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Стрельба вблизи, Подвижность, Лвк 13, БМА +4"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Уворот](/entries/core_rulebook/feat/feat_dodge), [Подвижность](/entries/core_rulebook/feat/feat_mobility), [Стрельба вблизи](/entries/core_rulebook/feat/feat_point_blank_shot), БМА +4.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве действия полного хода вы можете переместиться со своей полной скоростью и предпринять дистанционную атаку в любой момент во время движения.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы не можете двигаться и до, и после атаки дистанционным оружием.",
+      "sections": []
+    }
+  ]
+}

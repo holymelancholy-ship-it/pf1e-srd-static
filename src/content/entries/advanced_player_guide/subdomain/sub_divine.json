@@ -1,0 +1,54 @@
+{
+  "slug": "sub_divine",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Божественная",
+  "nameEn": "Divine",
+  "parentSlug": "dom_magic",
+  "order": 7632,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Асмодей",
+      "Барбатос",
+      "Корада",
+      "Кройна",
+      "Налинивати",
+      "Нефис",
+      "Ньярлатхотеп",
+      "Оркус",
+      "Сезельриан",
+      "Скрымир",
+      "Ургатоа",
+      "Ци Чжун",
+      "Шика",
+      "Эсдурат",
+      "Юэлрал"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_magic",
+        "title": "Сфера Магии",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Рука аколита](/entries/core_rulebook/class_feature/dom_magic_power_1) ([Сфера Магии](/entries/core_rulebook/domain/dom_magic)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - освящение воды, 5 - очищение, 7 - воскрешение, 9 - чудо.",
+      "sections": []
+    }
+  ]
+}

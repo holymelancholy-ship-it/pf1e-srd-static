@@ -1,0 +1,34 @@
+{
+  "slug": "feat_dazzling_display",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Демонстрация силы",
+  "nameEn": "Dazzling Display",
+  "parentSlug": "feat_weapon_focus",
+  "order": 258,
+  "description": "Вы запугиваете всех противников в радиусе 30 футов от вас",
+  "body": "Вы умеете запугивать врагов, демонстрируя свой навык обращения с оружием.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Уверенное владение оружием"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Уверенное владение оружием](/entries/core_rulebook/feat/feat_weapon_focus), обращение с (выбранным) оружием.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Держа в руках оружие, для которого у вас взята черта *Уверенное владение оружием*, вы можете в качестве действия полного хода продемонстрировать свое искусство. Совершите проверку Запугивания для деморализации всех видящих вас противников в радиусе 30 футов от вас.",
+      "sections": []
+    }
+  ]
+}

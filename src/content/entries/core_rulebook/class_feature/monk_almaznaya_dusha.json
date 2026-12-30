@@ -1,0 +1,17 @@
+{
+  "slug": "monk_almaznaya_dusha",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Алмазная душа",
+  "nameEn": "Diamond Soul",
+  "parentSlug": "monk",
+  "order": 27,
+  "description": "",
+  "body": "С 13 уровня у монаха появляется УкМ, равная его текущему уровню монаха + 10. Любой заклинатель должен пройти проверку УЗ (1d20+УЗ) для преодоления УкМ монаха, чтобы воздействовать на него магией.",
+  "details": {
+    "featureOrder": 19,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

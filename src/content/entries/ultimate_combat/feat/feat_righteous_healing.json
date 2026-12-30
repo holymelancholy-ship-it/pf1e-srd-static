@@ -1,0 +1,41 @@
+{
+  "slug": "feat_righteous_healing",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Праведное Исцеление",
+  "nameEn": "Righteous Healing",
+  "parentSlug": null,
+  "order": 626,
+  "description": "Исцеляйте больше, когда у вас активен Приговор",
+  "body": "Ваши исцеляющие заклинания более сильны, когда ваш Приговор активен.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Приговор."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Приговор.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы накладываете заклинание исцеления, когда у вас есть активный Приговор, каждая цель восстанавливает 1 дополнительный пункт здоровья от заклинания лечения + 1 ПЗ за три уровня инквизитора, которыми вы обладаете.",
+      "sections": []
+    }
+  ]
+}

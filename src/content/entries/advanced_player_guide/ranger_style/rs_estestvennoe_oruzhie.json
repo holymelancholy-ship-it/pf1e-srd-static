@@ -1,0 +1,16 @@
+{
+  "slug": "rs_estestvennoe_oruzhie",
+  "book": "advanced_player_guide",
+  "entityType": "ranger_style",
+  "subtype": "Боевые стили",
+  "title": "Естественное Оружие",
+  "nameEn": "Natural Weapon",
+  "parentSlug": "ranger_cherta_boevogo_stilya",
+  "order": 9805,
+  "description": "",
+  "body": "Если рейнджер выбирает стиль естественного оружия, то черты боевого стиля он берет из следующего списка: Аспект Зверя, Естественная Атака+, Раздирающие Когти, и Уверенное Владение Оружием. На 6-м уровне он добавляет в список Призрачные Когти и Жестокий Удар. На 10-м уровне он добавляет Мультиатака и Жестокий Удар+.",
+  "details": {
+    "powerOrder": 5
+  },
+  "sections": []
+}

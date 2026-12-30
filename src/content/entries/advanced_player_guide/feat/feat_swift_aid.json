@@ -1,0 +1,41 @@
+{
+  "slug": "feat_swift_aid",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрая Помощь",
+  "nameEn": "Swift Aid",
+  "parentSlug": null,
+  "order": 165,
+  "description": "Помощь другому - быстрое действие",
+  "body": "Быстро, но безвредно, вы можете помочь союзнику с атакой.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Защитная стойка, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве быстрого действия, вы можете совершить действие помощь другому для предоставления вашему союзнику бонуса +1 к следующему броску атаки или бонус +1 к его КБ.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Помощь другому - это основное действие.",
+      "sections": []
+    }
+  ]
+}

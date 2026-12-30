@@ -1,0 +1,41 @@
+{
+  "slug": "feat_sense_link",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Смысловая Ссылка",
+  "nameEn": "Sense Link",
+  "parentSlug": null,
+  "order": 772,
+  "description": "Получите +4 бонус на проверки Внимания, разделяя свои чувства с эйдолоном",
+  "body": "Когда вы и ваш эйдолон делитесь чувствами, ваши объединенные умы дают вам исключительные способности наблюдения.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Связь Чувств"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Связь Чувств.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Разделяя чувства своего эйдолона, вы получаете +4 бонус мастерства на проверки Внимания на время действия способности Связь чувств.",
+      "sections": []
+    }
+  ]
+}

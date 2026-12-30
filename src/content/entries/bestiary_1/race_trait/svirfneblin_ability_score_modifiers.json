@@ -1,0 +1,14 @@
+{
+  "slug": "svirfneblin_ability_score_modifiers",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "-2 Сила, +2 Ловкость, +2 Мудрость, -4 Харизма",
+  "nameEn": "Ability Score Modifiers",
+  "parentSlug": "svirfneblin",
+  "order": 2,
+  "description": "",
+  "body": "Свирфнеблины ловки и наблюдательны, но достаточно слабы и безэмоциональны.",
+  "details": {},
+  "sections": []
+}

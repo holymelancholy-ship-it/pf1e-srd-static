@@ -1,0 +1,26 @@
+{
+  "slug": "feat_animal_affinity",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Друг животных",
+  "nameEn": "Animal Affinity",
+  "parentSlug": null,
+  "order": 298,
+  "description": "+2 к проверкам Дрессировки и Верховой езды",
+  "body": "Вы умеете обращаться с животными.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам Дрессировки и Верховой езды. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему возрастает до +4.",
+      "sections": []
+    }
+  ]
+}

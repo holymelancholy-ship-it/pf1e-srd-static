@@ -1,0 +1,57 @@
+{
+  "slug": "sub_loss",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Потери",
+  "nameEn": "Loss",
+  "parentSlug": "dom_darkness",
+  "order": 7725,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Алажра",
+      "Аполлион",
+      "Ахриман",
+      "Граф Ранальк",
+      "Гротус",
+      "Дайсейд",
+      "Дроскар",
+      "Зон-Кутон",
+      "Лао Шу По",
+      "Налмунгдер",
+      "Ноктикула",
+      "Ночной Потрошитель",
+      "Ньярлатхотеп",
+      "Рейменда",
+      "Сифкеш",
+      "Сландрайс",
+      "Тресмальвос",
+      "Шиваска"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_darkness",
+        "title": "Сфера Тьмы",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Очи тьмы](/entries/core_rulebook/class_feature/dom_darkness_power_2) ([Сфера Тьмы](/entries/core_rulebook/domain/dom_darkness)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "5 - истощение, 6 - манипуляция памятью, 9 - вытягивание жизни.",
+      "sections": []
+    }
+  ]
+}

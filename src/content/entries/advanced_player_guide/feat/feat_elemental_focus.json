@@ -1,0 +1,41 @@
+{
+  "slug": "feat_elemental_focus",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Любимая стихия",
+  "nameEn": "Elemental focus",
+  "parentSlug": null,
+  "order": 421,
+  "description": "+1 бонус к СЛ проверок для одного типа энергии",
+  "body": "Вашим заклинаниям определенного элемента сложнее противостоять.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "-"
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите один тип энергии (кислота, холод, электричество или огонь). Добавьте +1 к классу сложности для всех испытаний против заклинаний, которые наносят урон выбранного вами типа энергии.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить это умение несколько раз. Эффекты не складываются. Каждый раз эта черта, применяется к новому типу энергии.",
+      "sections": []
+    }
+  ]
+}

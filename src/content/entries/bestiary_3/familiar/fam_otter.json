@@ -1,0 +1,16 @@
+{
+  "slug": "fam_otter",
+  "book": "bestiary_3",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Выдра",
+  "nameEn": "Otter",
+  "parentSlug": null,
+  "order": 5904,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Плавания",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Плавания"
+  },
+  "sections": []
+}

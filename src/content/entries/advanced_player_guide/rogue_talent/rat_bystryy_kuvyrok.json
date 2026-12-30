@@ -1,0 +1,18 @@
+{
+  "slug": "rat_bystryy_kuvyrok",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Быстрый Кувырок",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9701,
+  "description": "",
+  "body": "Когда плут с этим приемом использует Акробатику, чтобы двигаться на полной скорости через клетку находящуюся в подконтрольной зоне противника, не вызывая внеочередную атаку, СЛ проверки Акробатика не увеличивается на 10.",
+  "details": {
+    "powerOrder": 1,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

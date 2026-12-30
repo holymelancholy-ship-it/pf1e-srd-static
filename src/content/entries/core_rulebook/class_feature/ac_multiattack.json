@@ -1,0 +1,16 @@
+{
+  "slug": "ac_multiattack",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Мультиатака",
+  "nameEn": "Multiattack",
+  "parentSlug": "druid_svyaz_s_prirodoy",
+  "order": 990,
+  "description": "",
+  "body": "Верный зверь получает черту Мультиатаки в качестве дополнительной, если у него есть 3 или более естественных атак, а этой черты еще нет. Если у него меньше трех естественных атак, вместо этого он получает одну дополнительную атаку одним своим естественным оружием, но со штрафом -5.",
+  "details": {
+    "featureOrder": 6
+  },
+  "sections": []
+}

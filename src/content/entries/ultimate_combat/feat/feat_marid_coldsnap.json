@@ -1,0 +1,41 @@
+{
+  "slug": "feat_marid_coldsnap",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Холод Марида",
+  "nameEn": "Marid Coldsnap",
+  "parentSlug": "feat_marid_spirit",
+  "order": 905,
+  "description": "Выпустите 30-футовую линию холодной воды",
+  "body": "Вы можете вызвать поток воды, чтобы взорвать ваших врагов, замораживая их до костей.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 15, Мдр 17, Стихийный Кулак, Дух Марида, Стиль Марида, Мастер Кулачного Боя, БМА +13 или монах 11-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 15, Мдр 17, [Стихийный Кулак](/entries/advanced_player_guide/feat/feat_elemental_fist), [Дух Марида](/entries/ultimate_combat/feat/feat_marid_spirit), [Стиль Марида](/entries/ultimate_combat/feat/feat_marid_style), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), БМА +13 или монах 11-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании Стиля Марида в качестве основного действия вы можете потратить два использования способности *Стихийный Кулак* на то, чтобы выпустить 30-футовую линию холодной воды. Существа, пойманные в струю, получают урон от невооруженного удара, а также урон от холода вашей атаки *Стихийный Кулак* и получают статус опутанные во льду согласно черте *Дух Марида*. Успешное испытание Реакции (СЛ 10 + 1/2 уровня вашего персонажа + ваш модификатор Мдр) уменьшает урон вдвое и предотвращает опутывание цели.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_master_combat_performer",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер Боевого Выступления",
+  "nameEn": "Master Combat Performer",
+  "parentSlug": null,
+  "order": 435,
+  "description": "Сделайте проверку боевого выступления как свободное действие",
+  "body": "Вы мастер техники и оружия на арене и на сцене.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Артистичный Боец или как минимум три черты выступления, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Артистичный Боец](/entries/ultimate_combat/feat/feat_performing_combatant) или как минимум три черты выступления, БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете делать проверки боевого выступления в качестве свободного действия. Вы владеете всем оружием с особыми свойствами постановочное.",
+      "sections": []
+    }
+  ]
+}

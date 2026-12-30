@@ -1,0 +1,17 @@
+{
+  "slug": "sch_earth",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Элементальные",
+  "title": "Школа земли",
+  "nameEn": "Earth",
+  "parentSlug": null,
+  "order": 6961,
+  "description": "Элементалист земли черпает силу из камней вокруг него, формируя ее и заставляя подчиниться своей воле. Он может использовать ее, чтобы защитить себя или заставить подняться и сокрушить врагов.",
+  "body": "",
+  "details": {
+    "schoolType": "elemental",
+    "schoolTypeName": "Элементальные"
+  },
+  "sections": []
+}

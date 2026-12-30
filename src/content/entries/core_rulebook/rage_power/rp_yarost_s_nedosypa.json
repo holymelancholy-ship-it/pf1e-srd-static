@@ -1,0 +1,18 @@
+{
+  "slug": "rp_yarost_s_nedosypa",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Ярость с недосыпа",
+  "nameEn": "Roused Anger",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 86,
+  "description": "",
+  "body": "Варвар может впадать в ярость, даже если он утомлен. После применения этой способности персонаж становится невосприимчив к эффектам утомления, пока пребывает в ярости. По окончании приступа ярости он обессилен на 10 минут за каждый раунд, который провел в ярости.",
+  "details": {
+    "powerOrder": 86,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

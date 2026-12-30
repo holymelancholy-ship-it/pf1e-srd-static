@@ -1,0 +1,18 @@
+{
+  "slug": "rp_nochnoe_zrenie",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Ночное зрение",
+  "nameEn": "Night Vision",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 37,
+  "description": "",
+  "body": "В ярости варвар обретает небывалую зоркость, получая ночное зрение 60 футов. Варвар может выбрать этот дар, только если у него уже есть дар ярости - сумеречное зрение или одноименная особенность народа.",
+  "details": {
+    "powerOrder": 37,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

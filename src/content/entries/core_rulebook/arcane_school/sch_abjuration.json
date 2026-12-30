@@ -1,0 +1,17 @@
+{
+  "slug": "sch_abjuration",
+  "book": "core_rulebook",
+  "entityType": "arcane_school",
+  "subtype": "Стандартные",
+  "title": "Школа преграждения",
+  "nameEn": "Abjuration",
+  "parentSlug": null,
+  "order": 6956,
+  "description": "Специалист по преграждению защищается магией от магии и практикуется в защитных и охранных чарах.",
+  "body": "",
+  "details": {
+    "schoolType": "standart",
+    "schoolTypeName": "Стандартные"
+  },
+  "sections": []
+}

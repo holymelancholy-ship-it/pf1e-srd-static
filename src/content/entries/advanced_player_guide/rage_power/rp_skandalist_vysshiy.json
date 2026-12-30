@@ -1,0 +1,17 @@
+{
+  "slug": "rp_skandalist_vysshiy",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Скандалист, Высший",
+  "nameEn": "Brawler, Greater",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 68,
+  "description": "",
+  "body": "В ярости варвар ведёт себя так, как будто он имеет черту Парное оружие при нанесении ударов без оружия. Варвар должен обладать даром ярости Скандалист, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 68,
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_evil_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Коса зла",
+  "nameEn": "Scythe of Evil",
+  "parentSlug": "dom_evil",
+  "order": 7520,
+  "description": "",
+  "body": "Начиная с 8 уровня вы способны прикосновением придать оружию свойство нечестивое на количество раундов, равное 1/2 вашего уровня жреца. Вы можете применять эту силу раз в день на 8 уровне плюс еще по разу в день за каждые четыре уровня после 8.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

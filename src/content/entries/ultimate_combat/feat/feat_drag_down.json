@@ -1,0 +1,41 @@
+{
+  "slug": "feat_drag_down",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Тянуть Вниз",
+  "nameEn": "Drag Down",
+  "parentSlug": null,
+  "order": 853,
+  "description": "Если вас сбили с ног, вы можете попытаться совершить сбивание с ног против этого врага",
+  "body": "Когда вы падаете на землю, вы умеете утаскивать противника за собой.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Сбивание С Ног+."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Сбивание С Ног+](/entries/core_rulebook/feat/feat_improved_trip).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда оппонент удачно сбивает вас с ног, вы можете попытаться сбить его с ног в ответ в качестве прерывающего действия.",
+      "sections": []
+    }
+  ]
+}

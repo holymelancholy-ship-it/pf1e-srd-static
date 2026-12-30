@@ -1,0 +1,34 @@
+{
+  "slug": "feat_greater_vital_strike",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Жестокий удар++",
+  "nameEn": "Greater Vital Strike",
+  "parentSlug": "feat_improved_vital_strike",
+  "order": 312,
+  "description": "Вы наносите одной атакой четырехкратный базовый урон",
+  "body": "Вы способны совершить атаку, наносящую огромный урон.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Жестокий удар+, БМА +16"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Жестокий удар](/entries/core_rulebook/feat/feat_vital_strike), [Жестокий удар+](/entries/core_rulebook/feat/feat_improved_vital_strike), БМА +16.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Совершая одиночную атаку, вы можете нанести повышенный урон, при этом используя полный БМА. Сначала четыре раза бросьте кости для определения урона и сложите результаты, а после прибавьте к результату модификаторы за Силу, свойства оружия (вроде огненного), урон за точность (как при атаке исподтишка) и другие бонусы.\nДополнительный урон, нанесенный с использованием этой черты, не умножается при критическом ударе, а просто прибавляется.",
+      "sections": []
+    }
+  ]
+}

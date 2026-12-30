@@ -1,0 +1,281 @@
+---
+const NESTED_IN_CLASS = new Set([
+  "arcane_school",
+  "school_power",
+  "familiar",
+  "domain",
+  "subdomain",
+  "inquisition",
+  "channel_energy",
+  "animal_companion",
+  "bloodline",
+  "rage_power",
+  "rogue_talent",
+  "ranger_style",
+  "skill",
+  "feat",
+]);
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { ENTITY_TYPE_LABELS, withBase } from "../../lib/srd";
+
+export async function getStaticPaths() {
+  const books = await getCollection("books");
+  return books.map((book) => ({
+    params: { book: book.data.slug },
+    props: { book: book.data },
+  }));
+}
+
+const { book } = Astro.props;
+
+const rules = (await getCollection("rules"))
+  .filter((r) => r.data.book === book.slug)
+  .map((r) => ({
+    order: r.data.order,
+    slug: r.data.slug,
+    parentSlug: r.data.parentSlug,
+    groupLabel: r.data.subtype.trim(),
+    title: r.data.title,
+    nameEn: r.data.nameEn,
+    typeBadge: "",
+    href: withBase(`/rules/${book.slug}/${r.data.slug}`),
+  }));
+
+const entries = (await getCollection("entries"))
+  .filter(
+    (e) =>
+      e.data.book === book.slug &&
+      !NESTED_IN_CLASS.has(e.data.entityType) &&
+      !(e.data.entityType === "class_feature" && /^(dom|sub|inq|bl|ac)_/.test(e.data.slug))
+  )
+  .map((e) => ({
+    order: e.data.order,
+    slug: e.data.slug,
+    parentSlug: e.data.parentSlug,
+    groupLabel: e.data.subtype.trim() || ENTITY_TYPE_LABELS[e.data.entityType],
+    title: e.data.title,
+    nameEn: e.data.nameEn,
+    typeBadge: ENTITY_TYPE_LABELS[e.data.entityType],
+    href: withBase(`/entries/${book.slug}/${e.data.entityType}/${e.data.slug}`),
+  }));
+
+const sequence = [...rules, ...entries].sort(
+  (a, b) => a.order - b.order || a.slug.localeCompare(b.slug)
+);
+
+const slugSet = new Set(sequence.map((item) => item.slug));
+const childrenByParent = new Map<string, typeof sequence>();
+const roots: typeof sequence = [];
+
+for (const item of sequence) {
+  if (item.parentSlug && slugSet.has(item.parentSlug)) {
+    const list = childrenByParent.get(item.parentSlug) ?? [];
+    list.push(item);
+    childrenByParent.set(item.parentSlug, list);
+  } else {
+    roots.push(item);
+  }
+}
+
+const CLASS_SUB_LINKS: Record<string, Array<{ type: string; label: string; en: string }>> = {
+  barbarian: [
+    { type: "rage_power", label: "\u0414\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438", en: "Rage Powers" },
+  ],
+  wizard: [
+    { type: "arcane_school", label: "\u0428\u043a\u043e\u043b\u044b \u043c\u0430\u0433\u0438\u0438", en: "Arcane Schools" },
+    { type: "familiar", label: "\u0424\u0430\u043c\u0438\u043b\u044c\u044f\u0440\u044b", en: "Familiars" },
+  ],
+  druid: [
+    { type: "animal_companion", label: "\u0412\u0435\u0440\u043d\u044b\u0435 \u0437\u0432\u0435\u0440\u0438", en: "Animal Companions" },
+  ],
+  cleric: [
+    { type: "domain", label: "\u0421\u0444\u0435\u0440\u044b", en: "Domains" },
+    { type: "subdomain", label: "\u041f\u043e\u0434\u0441\u0444\u0435\u0440\u044b", en: "Subdomains" },
+    { type: "channel_energy", label: "\u0411\u043e\u0436\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u0430\u044f \u0441\u0438\u043b\u0430", en: "Channel Energy" },
+  ],
+  rogue: [
+    { type: "rogue_talent", label: "\u0412\u043e\u0440\u043e\u0432\u0441\u043a\u0438\u0435 \u043f\u0440\u0438\u0435\u043c\u044b", en: "Rogue Talents" },
+  ],
+  ranger: [
+    { type: "ranger_style", label: "\u0411\u043e\u0435\u0432\u044b\u0435 \u0441\u0442\u0438\u043b\u0438 \u0441\u043b\u0435\u0434\u043e\u043f\u044b\u0442\u0430", en: "Combat Styles" },
+    { type: "animal_companion", label: "\u0412\u0435\u0440\u043d\u044b\u0435 \u0437\u0432\u0435\u0440\u0438", en: "Animal Companions" },
+  ],
+  sorcerer: [
+    { type: "bloodline", label: "\u041d\u0430\u0441\u043b\u0435\u0434\u0438\u044f", en: "Bloodlines" },
+  ],
+};
+
+const rawBookEntries = (await getCollection("entries")).filter((e) => e.data.book === book.slug);
+for (const [clsSlug, subDefs] of Object.entries(CLASS_SUB_LINKS)) {
+  if (!slugSet.has(clsSlug)) continue;
+  const list = childrenByParent.get(clsSlug) ?? [];
+  let subIdx = 1;
+  for (const def of subDefs) {
+    const cnt = rawBookEntries.filter((e) => e.data.entityType === def.type).length;
+    if (cnt === 0) continue;
+    list.push({
+      order: 9900 + subIdx++,
+      slug: `${clsSlug}__sub_${def.type}`,
+      parentSlug: clsSlug,
+      groupLabel: def.label,
+      title: `${def.label} (${cnt})`,
+      nameEn: def.en,
+      typeBadge: def.label,
+      href: withBase(`/catalog/${def.type}?book=${book.slug}`),
+    });
+  }
+  if (list.length > 0) {
+    childrenByParent.set(clsSlug, list);
+  }
+}
+
+const BOOK_CATALOG_NODES: Array<{
+  type: "skill" | "feat";
+  slug: string;
+  groupLabel: string;
+  title: string;
+  en: string;
+  order: number;
+}> = [
+  {
+    type: "skill",
+    slug: "__all_skills",
+    groupLabel: "\u041d\u0430\u0432\u044b\u043a\u0438",
+    title: "\u0412\u0441\u0435 \u043d\u0430\u0432\u044b\u043a\u0438",
+    en: "All Skills",
+    order: 100,
+  },
+  {
+    type: "feat",
+    slug: "__all_feats",
+    groupLabel: "\u0427\u0435\u0440\u0442\u044b",
+    title: "\u0412\u0441\u0435 \u0447\u0435\u0440\u0442\u044b",
+    en: "All Feats",
+    order: 100,
+  },
+];
+
+for (const node of BOOK_CATALOG_NODES) {
+  const matched = rawBookEntries
+    .filter((e) => e.data.entityType === node.type)
+    .sort((a, b) => a.data.title.localeCompare(b.data.title, "ru"));
+  if (matched.length === 0) continue;
+
+  const matchedSlugs = new Set(matched.map((e) => e.data.slug));
+  const nodeChildren: typeof sequence = [];
+  for (const e of matched) {
+    const mapped = {
+      order: e.data.order,
+      slug: e.data.slug,
+      parentSlug: e.data.parentSlug,
+      groupLabel: node.groupLabel,
+      title: e.data.title,
+      nameEn: e.data.nameEn,
+      typeBadge: ENTITY_TYPE_LABELS[e.data.entityType],
+      href: withBase(`/entries/${book.slug}/${e.data.entityType}/${e.data.slug}`),
+    };
+    if (e.data.parentSlug && matchedSlugs.has(e.data.parentSlug)) {
+      const sub = childrenByParent.get(e.data.parentSlug) ?? [];
+      sub.push(mapped);
+      childrenByParent.set(e.data.parentSlug, sub);
+    } else {
+      nodeChildren.push(mapped);
+    }
+  }
+
+  roots.push({
+    order: node.order,
+    slug: node.slug,
+    parentSlug: null,
+    groupLabel: node.groupLabel,
+    title: `${node.title} (${matched.length})`,
+    nameEn: node.en,
+    typeBadge: "",
+    href: withBase(`/catalog/${node.type}?book=${book.slug}`),
+  });
+  childrenByParent.set(node.slug, nodeChildren);
+}
+
+const SECTION_ORDER: string[] = book.sectionOrder ?? [];
+
+const bySection = new Map<string, typeof sequence>();
+for (const item of roots) {
+  const label = item.groupLabel || "\u0411\u0435\u0437 \u0440\u0430\u0437\u0434\u0435\u043b\u0430";
+  const bucket = bySection.get(label) ?? [];
+  bucket.push(item);
+  bySection.set(label, bucket);
+}
+
+const runs: { label: string; items: typeof sequence }[] = Array.from(bySection.entries())
+  .map(([label, items]) => ({
+    label,
+    items: [...items].sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug)),
+  }))
+  .sort((a, b) => {
+    const ai = SECTION_ORDER.indexOf(a.label);
+    const bi = SECTION_ORDER.indexOf(b.label);
+    if (ai !== -1 || bi !== -1) {
+      return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+    }
+    return (a.items[0]?.order ?? 9999) - (b.items[0]?.order ?? 9999);
+  });
+---
+<BaseLayout title={book.title}>
+  <h1>
+    {book.title} <span class="badge">{book.abbr}</span>
+  </h1>
+  <p class="muted">{book.engTitle} | {book.year}</p>
+
+  {runs.length === 0 ? (
+    <p class="muted">В книге пока нет записей.</p>
+  ) : (
+    <div class="book-runs">
+    {runs.map((run) => (
+      <section class="card">
+        <h2>{run.label}</h2>
+        <ol>
+          {run.items.map((item) => {
+            const kids = childrenByParent.get(item.slug) ?? [];
+            return (
+              <li>
+                <a href={item.href}>{item.title}</a>
+                {item.nameEn && <span class="muted"> ({item.nameEn})</span>}
+                {item.typeBadge && <span class="badge">{item.typeBadge}</span>}
+                {kids.length > 0 && (
+                  <details class="toc-kids">
+                    <summary class="muted">({kids.length})</summary>
+                    <ul>
+                      {kids.map((child) => (
+                        <li>
+                          <a href={child.href}>{child.title}</a>
+                          {child.nameEn && <span class="muted"> ({child.nameEn})</span>}
+                          {child.typeBadge && <span class="badge">{child.typeBadge}</span>}
+                          {(childrenByParent.get(child.slug) ?? []).length > 0 && (
+                            <details class="toc-kids">
+                              <summary class="muted">({(childrenByParent.get(child.slug) ?? []).length})</summary>
+                              <ul>
+                                {(childrenByParent.get(child.slug) ?? []).map((grand) => (
+                                  <li>
+                                    <a href={grand.href}>{grand.title}</a>
+                                    {grand.nameEn && <span class="muted"> ({grand.nameEn})</span>}
+                                    {grand.typeBadge && <span class="badge">{grand.typeBadge}</span>}
+                                  </li>
+                                ))}
+                              </ul>
+                            </details>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+    ))}
+    </div>
+  )}
+</BaseLayout>

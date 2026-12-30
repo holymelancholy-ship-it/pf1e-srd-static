@@ -1,0 +1,14 @@
+{
+  "slug": "duergar_stability",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Непоколебимость",
+  "nameEn": "Stability",
+  "parentSlug": "duergar",
+  "order": 14,
+  "description": "",
+  "body": "Стоя на твёрдой почве, двергар получает +4 (народ) к ЗБМ против тарана или сбивания с ног.",
+  "details": {},
+  "sections": []
+}

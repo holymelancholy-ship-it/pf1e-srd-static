@@ -1,0 +1,17 @@
+{
+  "slug": "dom_animal_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Разговор с животными",
+  "nameEn": "Speak with Animals",
+  "parentSlug": "dom_animal",
+  "order": 7620,
+  "description": "",
+  "body": "Вы можете применять разговор с животными (см. описание одноименного заклинания) 3 + ваш уровень жреца раундов в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

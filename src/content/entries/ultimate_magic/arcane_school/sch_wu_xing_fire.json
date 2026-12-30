@@ -1,0 +1,17 @@
+{
+  "slug": "sch_wu_xing_fire",
+  "book": "ultimate_magic",
+  "entityType": "arcane_school",
+  "subtype": "У-син",
+  "title": "Школа огня",
+  "nameEn": "Wu Xing Fire",
+  "parentSlug": null,
+  "order": 6990,
+  "description": "Элементалист огня видит в окружающем его мире, элемент для сжигания, и может использовать этот огонь, чтобы уничтожить своих противников. Он также узнал, что огонь может очищать и защищать, если его правильно контролировать.",
+  "body": "",
+  "details": {
+    "schoolType": "wuXing",
+    "schoolTypeName": "У-син"
+  },
+  "sections": []
+}

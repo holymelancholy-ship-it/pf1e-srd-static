@@ -1,0 +1,17 @@
+{
+  "slug": "bard_master_na_vse_ruki",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Мастер на все руки",
+  "nameEn": "Jack-of-All-Trades",
+  "parentSlug": "bard",
+  "order": 21,
+  "description": "",
+  "body": "На 10 уровне бард получает способность применять любой навык, даже тот, которым нельзя пользоваться, не имея в нем пунктов. Начиная с 16 уровня все навыки являются для барда классовыми. На 19 уровне он может без броска кости взять результат 10 при любой провеке навыка, даже если это обычно невозможно.",
+  "details": {
+    "featureOrder": 9,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

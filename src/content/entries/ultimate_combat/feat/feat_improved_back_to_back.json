@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_back_to_back",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Спина К Спине+",
+  "nameEn": "Improved Back To Back",
+  "parentSlug": null,
+  "order": 794,
+  "description": "Дайте соседнему союзнику +2 к КБ против противников, которые взяли вас в тиски",
+  "body": "После долгих тренировок вы и союзник стали единым целым в бою в непосредственной близости друг от друга.",
+  "details": {
+    "featTypes": [
+      "Черта командной работы"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Спина к Спине, Внимание 5 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Спина к Спине](/entries/ultimate_combat/feat/feat_back_to_back), Внимание 5 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока вы находитесь рядом с союзником, который взят в тиски и также имеет эту черту, вы можете потратить быстрое действие, чтобы получить бонус +2 к КБ против всех взявших его в тиски до начала вашего следующего хода.",
+      "sections": []
+    }
+  ]
+}

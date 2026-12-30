@@ -1,0 +1,20 @@
+{
+  "slug": "inq_truth_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Истины",
+  "nameEn": "Truth Inquisition",
+  "parentSlug": null,
+  "order": 8113,
+  "description": "Чтобы найти истину, нужно добыть правду у других - дружески или враждебно.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Иомедэй",
+      "Саренрэй",
+      "Фаразма"
+    ]
+  },
+  "sections": []
+}

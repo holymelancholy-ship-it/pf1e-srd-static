@@ -1,0 +1,32 @@
+{
+  "slug": "sch_shapechange",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа метаморфоз",
+  "nameEn": "Shapechange",
+  "parentSlug": null,
+  "order": 6977,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Превращение](/entries/core_rulebook/arcane_school/sch_transmutation).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemaya_sposobnost",
+      "title": "Заменяемая способность",
+      "nameEn": "Replacement Power",
+      "body": "Следующая способность школы заменяет [Телекинетический Удар](/entries/core_rulebook/school_power/sch_transmutation_telekineticheskiy_udar_ps) способности школы Превращение.",
+      "sections": []
+    }
+  ]
+}

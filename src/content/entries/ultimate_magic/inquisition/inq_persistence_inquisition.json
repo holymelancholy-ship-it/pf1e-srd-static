@@ -1,0 +1,20 @@
+{
+  "slug": "inq_persistence_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Постоянства",
+  "nameEn": "Persistence Inquisition",
+  "parentSlug": null,
+  "order": 8110,
+  "description": "Ваше божество выбрало вас за вашу настойчивость. Вы поклялись преследовать врагов веры до конца света, если это необходимо. Вы получаете Преграда в качестве дополнительной черты.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Асмодей",
+      "Иомедэй",
+      "Ургатоа"
+    ]
+  },
+  "sections": []
+}

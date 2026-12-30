@@ -1,0 +1,14 @@
+{
+  "slug": "kobold_crafty",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Пройдоха",
+  "nameEn": "Crafty",
+  "parentSlug": "kobold",
+  "order": 16,
+  "description": "",
+  "body": "Кобольды получают +2 (народ) к проверкам Внимания, Профессии (рудокоп) и Ремесла (капканщик). Для кобольдов навыки Ремесло (капканщик) и Скрытность всегда классовые.",
+  "details": {},
+  "sections": []
+}

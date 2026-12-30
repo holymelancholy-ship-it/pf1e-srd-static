@@ -1,0 +1,16 @@
+{
+  "slug": "sorcerer_noshenie_broni_i_obraschenie_s_oruzhiem",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Ношение брони и обращение с оружием",
+  "nameEn": "Weapon and Armor Proficiency",
+  "parentSlug": "sorcerer",
+  "order": 31,
+  "description": "",
+  "body": "Чародей умеет обращаться со всем простым оружием, но не может использовать доспехи и щиты. Доспехи мешают чародеям делать жесты, необходимые для применения заклинаний, что может привести к провалу при их сотворении.",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

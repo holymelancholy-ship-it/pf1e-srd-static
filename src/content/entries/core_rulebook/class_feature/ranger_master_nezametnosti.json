@@ -1,0 +1,17 @@
+{
+  "slug": "ranger_master_nezametnosti",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Мастер незаметности",
+  "nameEn": "Improved Evasion",
+  "parentSlug": "ranger",
+  "order": 30,
+  "description": "",
+  "body": "Находясь в любой своей излюбленной местности, следопыт 17 уровня и выше может применять Скрытность, даже когда на него смотрят.",
+  "details": {
+    "featureOrder": 16,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

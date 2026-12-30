@@ -1,0 +1,41 @@
+{
+  "slug": "feat_disengaging_flourish",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Преуспеть В Выходе Из Боя",
+  "nameEn": "Disengaging Flourish",
+  "parentSlug": "feat_disengaging_feint",
+  "order": 638,
+  "description": "После успешного финта ваш стартовый квадрат не считается угрожаемым",
+  "body": "Отвлечение ваших оппонентов дает вам внеочередную возможность сделать быстрое отступление.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Финт Выхода Из Боя, Финт+."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Финт Выхода Из Боя](/entries/ultimate_combat/feat/feat_disengaging_feint), [Финт+](/entries/core_rulebook/feat/feat_improved_feint).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве основного действия сделайте проверку Блефа против каждого противника, который в данный момент угрожает вам. Если вам удастся хотя бы против одного противника, вы можете передвигаться с вашей скоростью. Это движение не провоцирует внеочередные атаки со стороны любого противника, против которого вам удался бросок.",
+      "sections": []
+    }
+  ]
+}

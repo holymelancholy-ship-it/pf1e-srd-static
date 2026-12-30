@@ -1,0 +1,41 @@
+{
+  "slug": "feat_greater_disarm",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разоружение++",
+  "nameEn": "Greater Disarm",
+  "parentSlug": "feat_improved_disarm",
+  "order": 702,
+  "description": "Выбив оружие у противника, вы отбрасываете его далеко в сторону",
+  "body": "Вы умеете выбивать оружие из рук противника так, чтобы оно отлетало далеко.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Разоружение+, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Разоружение+](/entries/core_rulebook/feat/feat_improved_disarm), БМА +6, Инт 13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам маневра разоружения. Это преимущество складывается с полученным от черты *Разоружение+*. Удачно разоружив противника, вы отшвыриваете его оружие на 15 футов в случайную сторону.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Выбитые из рук предметы падают под ноги владельцу.",
+      "sections": []
+    }
+  ]
+}

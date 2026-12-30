@@ -1,0 +1,17 @@
+{
+  "slug": "fighter_hrabrost",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Храбрость",
+  "nameEn": "Bravery",
+  "parentSlug": "fighter",
+  "order": 23,
+  "description": "",
+  "body": "Начиная со 2 уровня воин получает бонус +1 к испытаниям Воли против ужаса. Этот Бонус возрастает на 1 за каждые четыре уровня выше 2.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

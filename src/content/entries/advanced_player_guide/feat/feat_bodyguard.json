@@ -1,0 +1,41 @@
+{
+  "slug": "feat_bodyguard",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Телохранитель",
+  "nameEn": "Bodyguard",
+  "parentSlug": null,
+  "order": 843,
+  "description": "Используйте внеочередную атаку, чтобы увеличить бонус к КБ соседнего союзника",
+  "body": "Ваши быстрые удары отражают атаки врагов, направленные на ближайших союзников.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Боевые рефлексы"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Боевые рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда соседний союзник атакован, вы можете использовать внеочередную атаку, чтобы совершить действие помощь другому для улучшения КБ вашего союзника. Вы не можете использовать действие помощь другому для улучшения броска атаки вашего союзника с помощью этого навыка.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Помощь другому - это основное действие.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_shared_insight",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Общее Внимание",
+  "nameEn": "Shared insight",
+  "parentSlug": null,
+  "order": 540,
+  "description": "Дайте союзникам +2 бонус на проверки Внимания",
+  "body": "Вы ловко направляете внимание окружающих туда, куда хотите.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мдр 13, полуэльф"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Мдр 13, полуэльф.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве сопутствующего действия можно предоставить всем дружественным существам в пределах 30 футов, которые могут видеть или слышать вас, бонус +2 к проверкам Внимания на количество раундов, равное вашему модификатору Мудрости (минимум 1 раунд).",
+      "sections": []
+    }
+  ]
+}

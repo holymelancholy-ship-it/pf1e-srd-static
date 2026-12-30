@@ -1,0 +1,34 @@
+{
+  "slug": "feat_spirited_charge",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Лихой натиск",
+  "nameEn": "Spirited Charge",
+  "parentSlug": "feat_ride_by_attack",
+  "order": 414,
+  "description": "Двойной урон при атаке с разбега верхом",
+  "body": "Ваша верховая атака с разбега наносит чудовищный урон.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Удар на скаку"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Верховая езда 1 пункт, [Бой верхом](/entries/core_rulebook/feat/feat_mounted_combat), [Удар на скаку](/entries/core_rulebook/feat/feat_ride_by_attack).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Применяя атаку с разбега верхом, вы наносите двойной урон оружием ближнего боя, тройной - кавалерийской пикой.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "sub_growth_power_1",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Увеличение",
+  "nameEn": "Enlarge",
+  "parentSlug": "sub_growth",
+  "order": 7659,
+  "description": "",
+  "body": "В качестве быстрого действия вы можете увеличить себя на 1 раунд, как если бы вы были целью заклинания увеличение гуманоида. Вы можете использовать эту силу несколько раз за день, равную 3 + ваш Модификатор Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

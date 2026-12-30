@@ -1,0 +1,48 @@
+{
+  "slug": "feat_quick_reposition",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрое Перемещение",
+  "nameEn": "Quick Reposition",
+  "parentSlug": null,
+  "order": 170,
+  "description": "Можете перемещать вместо одной из ваших рукопашных атак",
+  "body": "Ваш противник становится невольным партнером по танцам, следуя вашим указаниям, пока вы сражаетесь.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Перемещение+, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), *Перемещение+*, БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В свой ход вы можете использовать один боевой маневр Перемещение вместо одной из ваших рукопашных атак. Вы должны выбрать рукопашную атаку с самым высоким базовым бонусом атаки, чтобы совершить боевой маневр Перемещение.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Боевой маневр Перемещение - основное действие.",
+      "sections": []
+    }
+  ]
+}

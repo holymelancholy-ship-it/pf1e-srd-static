@@ -1,0 +1,16 @@
+{
+  "slug": "sorcerer_fokusy",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Фокусы",
+  "nameEn": "Cantrips",
+  "parentSlug": "sorcerer",
+  "order": 31,
+  "description": "",
+  "body": "Чародеи знают некоторое количество фокусов (заклинаний 0 круга), как указано в таблице «Количество известных чародею заклинаний». Эти заклинания похожи на любые другие, но они не тратятся при применении, и их можно использовать сколько угодно раз в день.",
+  "details": {
+    "featureOrder": 4
+  },
+  "sections": []
+}

@@ -1,0 +1,539 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { ENTITY_TYPES } from "../content.config";
+
+const books = await getCollection("books");
+---
+<BaseLayout title="Studio">
+  <h1>Локальная студия /studio</h1>
+
+  <div class="card">
+    <h2>Книги (создание и пакетный импорт)</h2>
+    <div class="studio-grid">
+      <label class="field">
+        <span>slug</span>
+        <input id="bk-slug" placeholder="advanced_players_guide" />
+      </label>
+      <label class="field">
+        <span>title (RU)</span>
+        <input id="bk-title" placeholder="Руководство опытного игрока" />
+      </label>
+      <label class="field">
+        <span>engTitle</span>
+        <input id="bk-eng" placeholder="Advanced Player's Guide" />
+      </label>
+      <label class="field">
+        <span>abbr</span>
+        <input id="bk-abbr" placeholder="APG" />
+      </label>
+      <label class="field">
+        <span>group</span>
+        <input id="bk-group" placeholder="rulebook" />
+      </label>
+      <label class="field">
+        <span>year</span>
+        <input id="bk-year" type="number" placeholder="2010" />
+      </label>
+    </div>
+    <button type="button" id="bk-save">Сохранить книгу</button>
+
+    <label class="field">
+      <span>Пакетный импорт (JSON-массив или объект книги)</span>
+      <textarea id="bk-import" rows="5"></textarea>
+    </label>
+    <button type="button" class="secondary" id="bk-import-btn">Импортировать JSON книг</button>
+    <div class="status-box" id="bk-status">Готово к импорту книг.</div>
+  </div>
+
+  <div class="card">
+    <div class="field">
+      <span>Книга (фильтр списка)</span>
+      <select id="st-filter-book">
+        <option value="">— Все книги —</option>
+      </select>
+    </div>
+    <div class="field">
+      <span>Существующие файлы в src/content/</span>
+      <select id="st-existing">
+        <option value="">— Выберите файл —</option>
+      </select>
+    </div>
+    <div class="filters">
+      <button type="button" id="st-load">Загрузить</button>
+      <button type="button" class="secondary" id="st-refresh">Обновить список</button>
+      <label><input type="checkbox" id="st-show-children" /> Показывать дочерние записи (race_trait)</label>
+      <button type="button" class="secondary" id="st-new">Новая запись</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="studio-grid">
+      <label class="field">
+        <span>Режим</span>
+        <select id="st-mode">
+          <option value="rule">Правило (.md)</option>
+          <option value="entity">Сущность (.json)</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Книга</span>
+        <select id="st-book">
+          {books.map((b) => (
+            <option value={b.data.slug}>{b.data.title} ({b.data.abbr})</option>
+          ))}
+        </select>
+      </label>
+      <label class="field">
+        <span>entityType</span>
+        <select id="st-type">
+          {ENTITY_TYPES.map((t) => (
+            <option value={t}>{t}</option>
+          ))}
+        </select>
+      </label>
+      <label class="field">
+        <span>slug</span>
+        <input id="st-slug" placeholder="ability_scores" />
+        <button type="button" class="secondary" id="st-slug-gen">slug &lt;- nameEn</button>
+      </label>
+      <label class="field">
+        <span>title (RU)</span>
+        <input id="st-title" />
+      </label>
+      <label class="field">
+        <span>nameEn</span>
+        <input id="st-en" />
+      </label>
+      <label class="field">
+        <span>subtype</span>
+        <input id="st-subtype" />
+      </label>
+      <label class="field">
+        <span>order</span>
+        <input id="st-order" type="number" value="0" />
+      </label>
+      <label class="field">
+        <span>parentSlug</span>
+        <input id="st-parent" />
+      </label>
+    </div>
+
+    <label class="field">
+      <span>description</span>
+      <input id="st-desc" />
+    </label>
+
+    <label class="field">
+      <span>URL (http/https)</span>
+      <input id="st-url" type="url" placeholder="https://pathfinder.family" />
+    </label>
+    <button type="button" class="secondary" id="st-fetch">URL -&gt; Markdown</button>
+    <button type="button" class="secondary" id="st-import-race">Импорт народа (race + baseRaceTraits)</button>
+    <button type="button" class="secondary" id="st-import-class">Импорт класса (class + class_feature)</button>
+
+    <label class="field">
+      <span>HTML -&gt; Markdown</span>
+      <textarea id="st-html" rows="4"></textarea>
+    </label>
+    <button type="button" class="secondary" id="st-convert">HTML -&gt; Markdown</button>
+
+    <label class="field">
+      <span>body (Markdown)</span>
+      <textarea id="st-body" rows="8"></textarea>
+    </label>
+
+    <label class="field">
+      <span>details (JSON)</span>
+      <textarea id="st-details" rows="4">{}</textarea>
+    </label>
+
+    <label class="field">
+      <span>sections (JSON)</span>
+      <textarea id="st-sections" rows="4">[]</textarea>
+    </label>
+
+    <button type="button" id="st-save">Сохранить в src/content/</button>
+    <div class="status-box" id="st-status">OK</div>
+  </div>
+
+  <script>
+    type StudioListItem = {
+      mode: "rule" | "entity";
+      book: string;
+      bookAbbr: string;
+      entityType: string;
+      subtype: string;
+      parentSlug: string | null;
+      order: number;
+      slug: string;
+      title: string;
+      nameEn: string;
+      file: string;
+    };
+
+    const el = (id: string) =>
+      document.getElementById(id) as HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
+    const val = (id: string) => el(id).value.trim();
+    const setVal = (id: string, value: string) => {
+      el(id).value = value;
+    };
+
+    const bkStatus = document.getElementById("bk-status")!;
+    const bookSelect = document.getElementById("st-book") as HTMLSelectElement;
+    const reloadBooks = async (selectedSlug?: string) => {
+      const res = await fetch("/api/studio/books");
+      const data = await res.json();
+      if (!data.ok) return;
+      const prev = selectedSlug || bookSelect.value;
+      bookSelect.innerHTML = "";
+      for (const b of data.books) {
+        const opt = document.createElement("option");
+        opt.value = b.slug;
+        opt.textContent = `${b.title} (${b.abbr})`;
+        bookSelect.appendChild(opt);
+      }
+      if (prev) bookSelect.value = prev;
+    };
+
+    const submitBooks = async (payload: unknown, selectSlug?: string) => {
+      const res = await fetch("/api/studio/books", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      bkStatus.textContent = await res.text();
+      if (res.ok) await reloadBooks(selectSlug);
+    };
+
+    document.getElementById("bk-save")?.addEventListener("click", () => {
+      const slug = val("bk-slug");
+      submitBooks(
+        {
+          slug,
+          title: val("bk-title"),
+          engTitle: val("bk-eng"),
+          abbr: val("bk-abbr"),
+          group: val("bk-group"),
+          year: Number(val("bk-year")),
+        },
+        slug
+      );
+    });
+
+    document.getElementById("bk-import-btn")?.addEventListener("click", () => {
+      try {
+        submitBooks(JSON.parse(val("bk-import")));
+      } catch {
+        bkStatus.textContent = "Invalid JSON";
+      }
+    });
+
+    const htmlToMd = (src: string): string => {
+      const doc = new DOMParser().parseFromString(src, "text/html");
+      const walk = (node: Node): string => {
+        if (node.nodeType === Node.TEXT_NODE) return node.textContent ?? "";
+        if (node.nodeType !== Node.ELEMENT_NODE) return "";
+        const nodeEl = node as HTMLElement;
+        const inner = Array.from(nodeEl.childNodes).map(walk).join("");
+        const tag = nodeEl.tagName.toLowerCase();
+        if (tag === "h1" || tag === "h2" || tag === "h3" || tag === "h4") {
+          return `\n\n${"#".repeat(Number(tag[1]))} ${inner.trim()}\n\n`;
+        }
+        if (tag === "strong" || tag === "b") return `**${inner}**`;
+        if (tag === "em" || tag === "i") return `*${inner}*`;
+        if (tag === "li") return `- ${inner.trim()}\n`;
+        if (tag === "ul" || tag === "ol") return `\n${inner}\n`;
+        if (tag === "p") return `${inner.trim()}\n\n`;
+        if (tag === "br") return "\n";
+        return inner;
+      };
+      return walk(doc.body).replace(/\n{3,}/g, "\n\n").trim();
+    };
+
+    const status = document.getElementById("st-status")!;
+    const existingSelect = document.getElementById("st-existing") as HTMLSelectElement;
+    let listedItems: StudioListItem[] = [];
+
+    const nextOrderForBook = (bookSlug: string): string => {
+      const bookItems = listedItems.filter((item) => item.book === bookSlug);
+      if (bookItems.length === 0) return "10";
+      const maxOrder = Math.max(...bookItems.map((item) => Number(item.order) || 0));
+      return String(maxOrder + 1);
+    };
+
+    const refreshList = async () => {
+      const res = await fetch("/api/studio/list");
+      const data = await res.json();
+      if (!data.ok) {
+        status.textContent = JSON.stringify(data, null, 2);
+        return;
+      }
+      listedItems = data.items;
+      const bookFilter = document.getElementById("st-filter-book") as HTMLSelectElement | null;
+      const selectedBook = bookFilter?.value ?? "";
+      if (bookFilter) {
+        const uniqueBooks = new Map<string, string>();
+        for (const item of listedItems) {
+          if (!uniqueBooks.has(item.book)) {
+            uniqueBooks.set(item.book, `${item.bookAbbr} (${item.book})`);
+          }
+        }
+        bookFilter.innerHTML = "";
+        const allOpt = document.createElement("option");
+        allOpt.value = "";
+        allOpt.textContent = "— Все книги —";
+        bookFilter.appendChild(allOpt);
+        for (const [slug, label] of uniqueBooks.entries()) {
+          const opt = document.createElement("option");
+          opt.value = slug;
+          opt.textContent = label;
+          bookFilter.appendChild(opt);
+        }
+        if (selectedBook && uniqueBooks.has(selectedBook)) {
+          bookFilter.value = selectedBook;
+        }
+      }
+      const activeBook = bookFilter?.value ?? "";
+      const showKids = Boolean((document.getElementById("st-show-children") as HTMLInputElement | null)?.checked);
+      const visible = listedItems
+        .map((item, idx) => ({ item, idx }))
+        .filter(({ item }) => (!activeBook || item.book === activeBook) && (showKids || !item.parentSlug));
+      existingSelect.innerHTML = "";
+      const head = document.createElement("option");
+      head.value = "";
+      head.textContent = `(${visible.length} / ${listedItems.length})`;
+      existingSelect.appendChild(head);
+      visible.forEach(({ item, idx }) => {
+        const opt = document.createElement("option");
+        opt.value = String(idx);
+        const kind = item.entityType || item.mode;
+        const sub = item.subtype ? ` | ${item.subtype}` : "";
+        opt.textContent = `[${item.bookAbbr}] #${item.order} [${kind}${sub}] ${item.title} (${item.slug})`;
+        existingSelect.appendChild(opt);
+      });
+      if (existingSelect.value === "" && !val("st-slug")) {
+        setVal("st-order", nextOrderForBook(val("st-book")));
+      }
+    };
+
+    el("st-book").addEventListener("change", () => {
+      if (existingSelect.value === "") {
+        setVal("st-order", nextOrderForBook(val("st-book")));
+      }
+    });
+
+    const loadSelected = async () => {
+      if (existingSelect.value === "") return;
+      const item = listedItems[Number(existingSelect.value)];
+      if (!item) return;
+      const qs = new URLSearchParams({
+        mode: item.mode,
+        book: item.book,
+        slug: item.slug,
+        entityType: item.entityType,
+      });
+      const res = await fetch(`/api/studio/load?${qs.toString()}`);
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        status.textContent = JSON.stringify(data, null, 2);
+        return;
+      }
+      const r = data.record;
+      setVal("st-mode", r.mode);
+      syncModeFields();
+      setVal("st-book", r.book);
+      if (r.entityType) setVal("st-type", r.entityType);
+      setVal("st-slug", r.slug);
+      setVal("st-title", r.title);
+      setVal("st-en", r.nameEn ?? "");
+      setVal("st-subtype", r.subtype ?? "");
+      setVal("st-order", String(r.order ?? 0));
+      setVal("st-parent", r.parentSlug ?? "");
+      setVal("st-desc", r.description ?? "");
+      setVal("st-body", r.body ?? "");
+      setVal("st-details", JSON.stringify(r.details ?? {}, null, 2));
+      setVal("st-sections", JSON.stringify(r.sections ?? [], null, 2));
+      status.textContent = `Loaded: ${item.file}`;
+    };
+
+    document.getElementById("st-refresh")?.addEventListener("click", refreshList);
+    document.getElementById("st-show-children")?.addEventListener("change", refreshList);
+    document.getElementById("st-filter-book")?.addEventListener("change", refreshList);
+    document.getElementById("st-load")?.addEventListener("click", loadSelected);
+    existingSelect.addEventListener("change", loadSelected);
+    document.getElementById("st-new")?.addEventListener("click", () => {
+      existingSelect.value = "";
+      for (const id of ["st-slug", "st-title", "st-en", "st-subtype", "st-parent", "st-desc", "st-html", "st-body"]) {
+        setVal(id, "");
+      }
+      setVal("st-order", nextOrderForBook(val("st-book")));
+      setVal("st-details", "{}");
+      setVal("st-sections", "[]");
+    });
+    const urlToParentSlug = (rawUrl: string): string => {
+      try {
+        const parts = new URL(rawUrl).pathname.split("/").filter(Boolean);
+        if (parts.length < 2) return "";
+        return decodeURIComponent(parts[parts.length - 2])
+          .replace(/([a-z0-9])([A-Z])/g, "$1_$2")
+          .replace(/[^a-zA-Z0-9]+/g, "_")
+          .replace(/^_+|_+$/g, "")
+          .toLowerCase();
+      } catch {
+        return "";
+      }
+    };
+
+    const urlToNameEn = (rawUrl: string): string => {
+      try {
+        const parts = new URL(rawUrl).pathname.split("/").filter(Boolean);
+        const last = decodeURIComponent(parts[parts.length - 1] ?? "").replace(/\.[a-z0-9]+$/i, "");
+        return last
+          .replace(/([a-z0-9])([A-Z])/g, "$1 $2")
+          .replace(/([A-Z]+)([A-Z][a-z])/g, "$1 $2")
+          .replace(/[_-]+/g, " ")
+          .trim()
+          .split(/\s+/)
+          .filter(Boolean)
+          .map((w) => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase())
+          .join(" ");
+      } catch {
+        return "";
+      }
+    };
+
+    document.getElementById("st-import-class")?.addEventListener("click", async () => {
+      const url = val("st-url");
+      if (!url) return;
+      status.textContent = "Importing class...";
+      const res = await fetch("/api/studio/import-class", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          url,
+          book: val("st-book"),
+          order: Number(val("st-order") || 0),
+          subtype: val("st-subtype"),
+        }),
+      });
+      status.textContent = await res.text();
+      if (res.ok) await refreshList();
+    });
+
+    document.getElementById("st-import-race")?.addEventListener("click", async () => {
+      const url = val("st-url");
+      if (!url) return;
+      status.textContent = "Importing race...";
+      const res = await fetch("/api/studio/import-race", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          url,
+          book: val("st-book"),
+          order: Number(val("st-order") || 0),
+          subtype: val("st-subtype"),
+        }),
+      });
+      status.textContent = await res.text();
+      if (res.ok) await refreshList();
+    });
+
+    document.getElementById("st-fetch")?.addEventListener("click", async () => {
+      const url = val("st-url");
+      if (!url) return;
+      status.textContent = "Fetching...";
+      const res = await fetch("/api/studio/fetch", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ url }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        status.textContent = JSON.stringify(data, null, 2);
+        return;
+      }
+      if (data.title && !val("st-title")) setVal("st-title", data.title);
+      const derivedEn = urlToNameEn(url);
+      if (derivedEn && !val("st-en")) setVal("st-en", derivedEn);
+      const derivedParent = urlToParentSlug(url);
+      if (derivedParent && !val("st-parent")) setVal("st-parent", derivedParent);
+      setVal("st-body", data.body);
+      status.textContent = `Fetched: ${url}`;
+    });
+
+    document.getElementById("st-convert")?.addEventListener("click", () => {
+      setVal("st-body", htmlToMd(val("st-html")));
+    });
+    document.getElementById("st-save")?.addEventListener("click", async () => {
+      const mode = val("st-mode");
+      let details = {};
+      let sections = [];
+      try {
+        details = JSON.parse(val("st-details") || "{}");
+        sections = JSON.parse(val("st-sections") || "[]");
+      } catch {
+        status.textContent = "Invalid JSON in details/sections";
+        return;
+      }
+      const payload =
+        mode === "rule"
+          ? {
+              mode,
+              book: val("st-book"),
+              slug: val("st-slug"),
+              title: val("st-title"),
+              nameEn: val("st-en"),
+              subtype: val("st-subtype"),
+              parentSlug: val("st-parent") || null,
+              order: Number(val("st-order") || 0),
+              description: val("st-desc"),
+              sections,
+              body: val("st-body"),
+            }
+          : {
+              mode,
+              book: val("st-book"),
+              entityType: val("st-type"),
+              slug: val("st-slug"),
+              subtype: val("st-subtype"),
+              title: val("st-title"),
+              nameEn: val("st-en"),
+              parentSlug: val("st-parent") || null,
+              order: Number(val("st-order") || 0),
+              description: val("st-desc"),
+              body: val("st-body"),
+              details,
+              sections,
+            };
+      const res = await fetch("/api/studio/save", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      status.textContent = await res.text();
+      if (res.ok) await refreshList();
+    });
+
+    const syncModeFields = () => {
+      const isRule = val("st-mode") === "rule";
+      for (const id of ["st-type", "st-details"]) {
+        const field = el(id);
+        field.disabled = isRule;
+        field.closest(".field")?.classList.toggle("field-inactive", isRule);
+      }
+    };
+    el("st-mode").addEventListener("change", syncModeFields);
+    syncModeFields();
+
+    document.getElementById("st-slug-gen")?.addEventListener("click", () => {
+      const s = val("st-en")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "_")
+        .replace(/^_+|_+$/g, "");
+      if (s) setVal("st-slug", s);
+    });
+
+    refreshList();
+  </script>
+</BaseLayout>

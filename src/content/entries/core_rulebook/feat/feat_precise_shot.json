@@ -1,0 +1,34 @@
+{
+  "slug": "feat_precise_shot",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Прицельная стрельба",
+  "nameEn": "Precise Shot",
+  "parentSlug": "feat_point_blank_shot",
+  "order": 655,
+  "description": "Нет штрафов за стрельбу по противникам, вовлеченным в ближний бой",
+  "body": "Вы хорошо умеете стрелять в гущу боя.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Стрельба вблизи"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Стрельба вблизи](/entries/core_rulebook/feat/feat_point_blank_shot).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете стрелять или метать оружие в противников, вовлеченных в ближний бой, не получая штраф -4 к атаке.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "rt_nametannyy_glaz",
+  "book": "core_rulebook",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Наметанный глаз",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9533,
+  "description": "",
+  "body": "Когда владеющий этим приемом плут оказывается в 10 футах от ловушки, он тут же получает возможность заметить ее, пройдя проверку Внимания. Эту проверку совершает ведущий втайне от игрока.",
+  "details": {
+    "powerOrder": 33,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

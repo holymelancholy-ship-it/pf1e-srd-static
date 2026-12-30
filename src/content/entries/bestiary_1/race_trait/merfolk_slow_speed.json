@@ -1,0 +1,14 @@
+{
+  "slug": "merfolk_slow_speed",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Подводный",
+  "nameEn": "Slow Speed",
+  "parentSlug": "merfolk",
+  "order": 17,
+  "description": "",
+  "body": "Мерфолки обитают в воде и могут ей дышать. Их наземная скорость - 5 футов, а скорость плавания - 50 футов. Несмотря на то, что мерфолки - амфибии, им не нравится покидать воду надолго.",
+  "details": {},
+  "sections": []
+}

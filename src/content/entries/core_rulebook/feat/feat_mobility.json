@@ -1,0 +1,34 @@
+{
+  "slug": "feat_mobility",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Подвижность",
+  "nameEn": "Mobility",
+  "parentSlug": "feat_dodge",
+  "order": 610,
+  "description": "+4 КБ от внеочердных атак при перемещении",
+  "body": "Вы легко двигаетесь сквозь гущу сражения.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Уворот"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Уворот](/entries/core_rulebook/feat/feat_dodge).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +4 (уклонение) к КБ против внеочередных атак, когда двигаетесь сквозь зону досягаемости противника или покидаете ее. Во всех случаях, когда не применяется модификатор Ловкости к КБ, бонус уклонения также не применяется.\nБонусы уклонения складываются, в отличие от большинства прочих бонусов.",
+      "sections": []
+    }
+  ]
+}

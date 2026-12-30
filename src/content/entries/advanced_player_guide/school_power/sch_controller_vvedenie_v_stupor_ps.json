@@ -1,0 +1,17 @@
+{
+  "slug": "sch_controller_vvedenie_v_stupor_ps",
+  "book": "advanced_player_guide",
+  "entityType": "school_power",
+  "subtype": "Sp",
+  "title": "Введение в ступор",
+  "nameEn": "Dazing Touch",
+  "parentSlug": "sch_controller",
+  "order": 6966,
+  "description": "",
+  "body": "Проведя по живому существу атаку касанием в ближнем бою, вы повергаете его в ступор на 1 раунд. На существ, количество КЗ которых выше, чем ваш уровень волшебника, эта особенность не действует. Вы можете применять эту способность 3 + модификатор вашего Интеллекта раз в день.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

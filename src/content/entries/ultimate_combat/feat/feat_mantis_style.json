@@ -1,0 +1,42 @@
+{
+  "slug": "feat_mantis_style",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стиль Богомола",
+  "nameEn": "Mantis Style",
+  "parentSlug": null,
+  "order": 802,
+  "description": "Получите +1 к использованию Шокирующего Кулака в день и увеличьте СЛ от Шокирующего Кулака на +2",
+  "body": "Вы научились целенаправленно поражать жизненно важные области.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта стиля"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, Шокирующий Кулак, Лечение 3 ранга."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Шокирующий Кулак](/entries/core_rulebook/feat/feat_stunning_fist), Лечение 3 ранга.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете одно дополнительное использование *Шокирующего Кулака* в день. Используя этот стиль, вы получаете +2 бонус к СЛ эффектов, которые вы доставляете своим *Шокирующим Кулаком*.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "monk_ottochennye_manevry",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Отточенные маневры",
+  "nameEn": "Maneuver Training",
+  "parentSlug": "monk",
+  "order": 27,
+  "description": "",
+  "body": "Начиная с 3 уровня при расчете МБМ монаха используется его уровень в этом классе, а не БМА. На БМА, полученный от других классов, это не влияет, и он учитывается по обычным правилам.",
+  "details": {
+    "featureOrder": 9,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "rp_nyuh",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Нюх",
+  "nameEn": "Scent",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 38,
+  "description": "",
+  "body": "Варвар в ярости обретает способность нюх и может с ее помощью находить невидимых врагов.",
+  "details": {
+    "powerOrder": 38,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

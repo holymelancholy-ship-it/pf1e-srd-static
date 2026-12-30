@@ -1,0 +1,17 @@
+{
+  "slug": "bl_elemental_sec_10",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Стихийная форма",
+  "nameEn": "Elemental Body",
+  "parentSlug": "bl_elemental",
+  "order": 8529,
+  "description": "",
+  "body": "На 20 уровне все ваше тело наполняется энергией стихии. Вы становитесь невосприимчивы к атакам исподтишка, критическим ударам и урону от своего типа стихии.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

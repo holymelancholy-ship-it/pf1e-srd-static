@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_devastating_strike",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разрушительный Удар+",
+  "nameEn": "Improved Devastating Strike",
+  "parentSlug": "feat_devastating_strike",
+  "order": 710,
+  "description": "Получите бонус к броскам, чтобы подтвердить критические попадания",
+  "body": "Ярость и сила, передаваемые через вашу атаку, достаточны для того, чтобы убить меньшее существо.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Разрушительный Удар, Жестокий Удар, БМА +13."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Разрушительный Удар](/entries/ultimate_combat/feat/feat_devastating_strike), [Жестокий Удар](/entries/core_rulebook/feat/feat_vital_strike), БМА +13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы используете *Жестокий Удар*, *Жестокий Удар+* или *Жестокий Удар++*, вы получаете бонус на броски атаки, чтобы подтвердить критический удар, равный бонусу на броски урона, которые вы получаете от *Разрушительного Удара*.",
+      "sections": []
+    }
+  ]
+}

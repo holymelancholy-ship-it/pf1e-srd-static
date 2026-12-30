@@ -1,0 +1,17 @@
+{
+  "slug": "paladin_bozhestvennoe_zdorove",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Божественное здоровье",
+  "nameEn": "Divine Health",
+  "parentSlug": "paladin",
+  "order": 28,
+  "description": "",
+  "body": "На 3 уровне паладин становится невосприимчивым ко всем болезням, включая магические и сверхъестественные вроде фараоновой чумы.",
+  "details": {
+    "featureOrder": 8,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

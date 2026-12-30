@@ -1,0 +1,17 @@
+{
+  "slug": "bl_infernal_sec_10",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Мощь Преисподней",
+  "nameEn": "Power of the Pit",
+  "parentSlug": "bl_infernal",
+  "order": 8507,
+  "description": "",
+  "body": "На 20 уровне вы преисполняетесь темной силы, обретая невосприимчивость к огню и яду, устойчивость 10 к кислоте и холоду, а также способность видеть в любой темноте на расстоянии до 60 футов.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

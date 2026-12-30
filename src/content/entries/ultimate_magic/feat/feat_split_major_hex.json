@@ -1,0 +1,41 @@
+{
+  "slug": "feat_split_major_hex",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разделение Старшего Наговора",
+  "nameEn": "Split Major Hex",
+  "parentSlug": "feat_split_hex",
+  "order": 693,
+  "description": "Выбранный старший наговор может затронуть два существа",
+  "body": "Вы можете разделить эффект одного из ваших наговоров, воздействуя на другое существо, которое вы можете видеть.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Разделение Наговора, УЗ 18"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Разделение Наговора](/entries/ultimate_magic/feat/feat_split_hex), УЗ 18.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы используете один из ваших старших наговоров (не великих наговоров), который нацелен на одно существо, вы можете выбрать другое существо в пределах 30 футов от первой цели, которое также будет целью старшего наговора.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "feat_extra_rogue_talent",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительные Воровские Приемы",
+  "nameEn": "Extra rogue talent",
+  "parentSlug": null,
+  "order": 281,
+  "description": "Получите один дополнительный воровской прием",
+  "body": "Благодаря постоянной практике вы научились выполнять особые трюки.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая способность Воровской прием"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая способность Воровской прием.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете еще один воровской прием. Вы должны выполнить все предпосылки для этого воровского приема.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить *Дополнительные Воровские Приемы* несколько раз.",
+      "sections": []
+    }
+  ]
+}

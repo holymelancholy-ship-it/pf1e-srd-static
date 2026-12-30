@@ -1,0 +1,17 @@
+{
+  "slug": "ranger_kamuflyazh",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Камуфляж",
+  "nameEn": "Quarry",
+  "parentSlug": "ranger",
+  "order": 30,
+  "description": "",
+  "body": "Следопыт 12 уровня или выше может применять Скрытность, чтобы прятаться в любой своей излюбленной местности, даже если она не дает ему укрытия и нет оснований считать видимость плохой.",
+  "details": {
+    "featureOrder": 14,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

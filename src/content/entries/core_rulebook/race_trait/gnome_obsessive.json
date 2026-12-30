@@ -1,0 +1,14 @@
+{
+  "slug": "gnome_obsessive",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Увлеченность",
+  "nameEn": "Obsessive",
+  "parentSlug": "gnome",
+  "order": 23,
+  "description": "",
+  "body": "Гномы получают +2 (народ) к проверкам навыка одного Ремесла или Профессии по своему выбору.",
+  "details": {},
+  "sections": []
+}

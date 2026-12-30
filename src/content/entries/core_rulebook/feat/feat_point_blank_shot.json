@@ -1,0 +1,26 @@
+{
+  "slug": "feat_point_blank_shot",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стрельба вблизи",
+  "nameEn": "Point Blank Shot",
+  "parentSlug": null,
+  "order": 828,
+  "description": "+1 к атакам и урону по целям в радиусе 30 футов от вас",
+  "body": "Вы хорошо попадаете дистанционными атаками по ближним целям.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При атаках дистанционным оружием на расстоянии до 30 футов, вы получаете +1 к атакам и урону.",
+      "sections": []
+    }
+  ]
+}

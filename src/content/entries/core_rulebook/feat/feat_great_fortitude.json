@@ -1,0 +1,26 @@
+{
+  "slug": "feat_great_fortitude",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Внушительная стойкость",
+  "nameEn": "Great Fortitude",
+  "parentSlug": null,
+  "order": 197,
+  "description": "+2 к испытаниям Стойкости",
+  "body": "У вас повышенная сопротивляемость к отравлению ядами, болезням и иным недомоганиям.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к испытаниям Стойкости.",
+      "sections": []
+    }
+  ]
+}

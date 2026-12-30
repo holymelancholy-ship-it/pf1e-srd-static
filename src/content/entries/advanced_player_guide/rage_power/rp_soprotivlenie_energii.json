@@ -1,0 +1,18 @@
+{
+  "slug": "rp_soprotivlenie_energii",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Сопротивление Энергии",
+  "nameEn": "Energy Resistance",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 71,
+  "description": "",
+  "body": "Во время ярости варвар получает сопротивление одному типу энергии (кислоте, холоду, электричеству, огню или звуку), равному 1/2 уровня варвара (минимум 1). Тип энергии выбирается, когда выбран этот дар ярости, и его нельзя изменить. Этот дар ярости можно выбрать более одного раза. Его эффекты не складываются. Каждый раз относится к другому типу энергии.",
+  "details": {
+    "powerOrder": 71,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

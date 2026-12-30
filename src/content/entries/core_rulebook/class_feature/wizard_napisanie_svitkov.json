@@ -1,0 +1,16 @@
+{
+  "slug": "wizard_napisanie_svitkov",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Написание свитков",
+  "nameEn": "Scribe Scroll",
+  "parentSlug": "wizard",
+  "order": 24,
+  "description": "",
+  "body": "На 1 уровне волшебник получает Написание свитков в качестве дополнительной черты.",
+  "details": {
+    "featureOrder": 7
+  },
+  "sections": []
+}

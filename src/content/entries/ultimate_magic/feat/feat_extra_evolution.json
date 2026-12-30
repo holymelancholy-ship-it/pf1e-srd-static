@@ -1,0 +1,48 @@
+{
+  "slug": "feat_extra_evolution",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительные Эволюция",
+  "nameEn": "Extra Evolution",
+  "parentSlug": null,
+  "order": 291,
+  "description": "Эйдолон добавляет 1 очко к пулу эволюций",
+  "body": "У твоего эйдолона больше эволюций.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Эйдолон"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Эйдолон.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Запас Эволюции вашего эйдолона увеличивается на 1.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Эту эволюцию можно получить один раз на 1-м уровне, а затем на 5-м, 10-м, 15-м и 20-м.",
+      "sections": []
+    }
+  ]
+}

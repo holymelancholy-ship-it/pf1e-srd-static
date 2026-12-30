@@ -1,0 +1,41 @@
+{
+  "slug": "feat_eclectic",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Электик",
+  "nameEn": "Eclectic",
+  "parentSlug": null,
+  "order": 942,
+  "description": "Получите дополнительный предпочитаемый класс",
+  "body": "У вас есть талант выбирать разные профессии.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Человек"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Человек.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите дополнительный предпочитаемый класс и получайте +1 к хитпоинту или +1 к навыку каждый раз, когда вы получаете уровень в этом классе. Если вы выбираете класс, в котором у вас уже есть уровни, преимущества этой черты применяются к этим уровням.",
+      "sections": []
+    }
+  ]
+}

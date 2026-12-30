@@ -1,0 +1,18 @@
+{
+  "slug": "rp_zverinyy_plovets",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Звериный Пловец",
+  "nameEn": "Bestial Swimmer",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 17,
+  "description": "",
+  "body": "Во время ярости варвар получает естественную скорость плавания, равную его обычной скорости передвижения по земле. Варвар должен иметь дар ярости Бешеный Пловец и быть как минимум 6-го уровня, прежде чем выбирать этот дар ярости.",
+  "details": {
+    "powerOrder": 17,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

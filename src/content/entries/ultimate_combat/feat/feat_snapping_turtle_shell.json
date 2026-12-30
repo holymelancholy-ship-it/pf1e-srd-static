@@ -1,0 +1,41 @@
+{
+  "slug": "feat_snapping_turtle_shell",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Панцирь Черепахи",
+  "nameEn": "Snapping Turtle Shell",
+  "parentSlug": "feat_snapping_turtle_clutch",
+  "order": 581,
+  "description": "Бонус к КБ увеличивается на 2, и противники получают -4 при критических подтверждениях.",
+  "body": "Ваша защитная рука почти волшебна в своем умении Отражать входящие удары.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Захват Черепахи, Стиль Черепахи, Захват+, Мастер Кулачного Боя, БМА +5 или монах 5-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Захват Черепахи](/entries/ultimate_combat/feat/feat_snapping_turtle_clutch), [Стиль Черепахи](/entries/ultimate_combat/feat/feat_snapping_turtle_style), [Захват+](/entries/core_rulebook/feat/feat_improved_grapple), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), БМА +5 или монах 5-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока вы используете черту *Стиль Черепахи*, бонус щита, который дается к вашему КБ, увеличивается до +2, и ваши враги получают штраф -4 к броску критического подтверждения против вас.",
+      "sections": []
+    }
+  ]
+}

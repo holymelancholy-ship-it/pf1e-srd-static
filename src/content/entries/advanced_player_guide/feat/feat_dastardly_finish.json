@@ -1,0 +1,48 @@
+{
+  "slug": "feat_dastardly_finish",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Подлый Конец",
+  "nameEn": "Dastardly finish",
+  "parentSlug": null,
+  "order": 613,
+  "description": "Вы можете совершить Добивающий удар для Оцепеневших или Шокированных целей",
+  "body": "Вы можете воспользоваться ослабленной статистикой противника, чтобы совершить Добивающий удар.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Атака исподтишка +5d6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Атака исподтишка +5d6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете совершить Добивающий удар для Оцепеневших или Шокированных целей.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы можете добивать только Беспомощные цели.",
+      "sections": []
+    }
+  ]
+}

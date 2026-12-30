@@ -1,0 +1,52 @@
+{
+  "slug": "sub_decay",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Распада",
+  "nameEn": "Decay",
+  "parentSlug": "dom_plant",
+  "order": 7658,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Ангажан",
+      "Вораша",
+      "Гозрей",
+      "Древотёс",
+      "Зелёная Матерь",
+      "Зифус",
+      "Киф-В'Зуг",
+      "Ксамен-Дор",
+      "Леди Нанбё",
+      "Ор-Унг",
+      "Тамеде",
+      "Трелмариксиан",
+      "Шуб-Ниггурат"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_plant",
+        "title": "Сфера Растений",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Колючий доспех](/entries/core_rulebook/class_feature/dom_plant_power_2) ([Сфера Растений](/entries/core_rulebook/domain/dom_plant)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "3 - болезнь, 4 - яд, 6 - повреждение.",
+      "sections": []
+    }
+  ]
+}

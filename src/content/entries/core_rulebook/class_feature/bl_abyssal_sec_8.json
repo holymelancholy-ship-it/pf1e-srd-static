@@ -1,0 +1,17 @@
+{
+  "slug": "bl_abyssal_sec_8",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Сила Бездны",
+  "nameEn": "Strength of the Abyss",
+  "parentSlug": "bl_abyssal",
+  "order": 8505,
+  "description": "",
+  "body": "На 9 уровне вы получаете +2 (врожденый) к Силе. Этот модификатор возрастает до +4 на 13 уровне и до +6 на 17.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

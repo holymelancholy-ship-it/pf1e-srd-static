@@ -1,0 +1,17 @@
+{
+  "slug": "bl_celestial_sec_8",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Небесные крылья",
+  "nameEn": "Wings of Heaven",
+  "parentSlug": "bl_celestial",
+  "order": 8521,
+  "description": "",
+  "body": "На 9 уровне вы получаете способность ненадолго обретать перистые крылья и летать в течение количества минут в день, равного уровню чародея, со скоростью 60 и хорошей маневренностью. Эти минуты необязательно должны идти подряд, но общее время нельзя дробить на интервалы менее минуты.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

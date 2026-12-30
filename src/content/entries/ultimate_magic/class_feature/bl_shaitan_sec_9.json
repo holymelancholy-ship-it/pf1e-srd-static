@@ -1,0 +1,17 @@
+{
+  "slug": "bl_shaitan_sec_9",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Путь Стихии",
+  "nameEn": "Elemental Movement",
+  "parentSlug": "bl_shaitan",
+  "order": 8520,
+  "description": "",
+  "body": "На 15-м уровне вы получаете скорость рытья 30 футов.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

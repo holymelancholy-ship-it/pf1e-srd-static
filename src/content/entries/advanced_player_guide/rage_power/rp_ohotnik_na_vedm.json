@@ -1,0 +1,18 @@
+{
+  "slug": "rp_ohotnik_na_vedm",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Охотник На Ведьм",
+  "nameEn": "Oracle",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 44,
+  "description": "",
+  "body": "Во время ярости варвар получает +1 бонус к броскам урона против существ, обладающих заклинаниями или подобными заклинаниям способностями. Этот бонус к урону увеличивается на +1 за каждые четыре уровня, которые получил варвар. Варвар должен иметь дар ярости Суеверие, чтобы выбрать этот дар.",
+  "details": {
+    "powerOrder": 44,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "sub_martyr",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Мученичества",
+  "nameEn": "Martyr",
+  "parentSlug": "dom_nobility",
+  "order": 7731,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Абадар",
+      "Вильдейс",
+      "Граф Ранальк",
+      "Заэбос",
+      "Идерсий",
+      "Надери",
+      "Олхеон",
+      "Потерянный Принц",
+      "Рагатиэль",
+      "Смиад",
+      "Трудд",
+      "Фольгрит",
+      "Шакс"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_nobility",
+        "title": "Сфера Благородства",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Лидерство](/entries/core_rulebook/class_feature/dom_nobility_power_2) ([Сфера Благородства](/entries/core_rulebook/domain/dom_nobility)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - щит для другого, 6 - щит для другого.",
+      "sections": []
+    }
+  ]
+}

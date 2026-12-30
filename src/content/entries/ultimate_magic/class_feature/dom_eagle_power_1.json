@@ -1,0 +1,17 @@
+{
+  "slug": "dom_eagle_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Ястребиный Глаз",
+  "nameEn": "Note from Nethys",
+  "parentSlug": "dom_eagle",
+  "order": 7592,
+  "description": "",
+  "body": "В качестве быстрого действия вы можете добавить бонус, равный половине вашего уровня друида (минимум +1) к одному броску атаки дальнего боя или к броску проверки Внимания. Вы можете использовать эту способность количество раз в день, равное 3 + ваш модификатор Мудрости.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

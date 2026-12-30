@@ -1,0 +1,17 @@
+{
+  "slug": "paladin_aura_very",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Аура веры",
+  "nameEn": "Aura of Faith",
+  "parentSlug": "paladin",
+  "order": 28,
+  "description": "",
+  "body": "Начиная с 14 уровня оружие паладина считается добрым сточки зрения преодоления СУ. Любая атака, направленная на противника, находящегося в радиусе 10 футов от паладина, также считается доброй с точки зрения преодоления СУ. Эта способность действует, только пока паладин жив и в сознании.",
+  "details": {
+    "featureOrder": 15,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

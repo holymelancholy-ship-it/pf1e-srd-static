@@ -1,0 +1,41 @@
+{
+  "slug": "feat_deny_death",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Отрицание Смерти",
+  "nameEn": "Deny Death",
+  "parentSlug": null,
+  "order": 576,
+  "description": "Используйте ци, чтобы отрицать смерть",
+  "body": "Ваша энергия ци настолько сильна, что может отрицать смерть.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Запас энергии ци, Двужильный"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Запас энергии ци, [Двужильный](/entries/core_rulebook/feat/feat_endurance)",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока у вас есть 1 ци в вашем запасе энергии ци, когда вы проваливаете проверку Выносливости чтобы стабилизироваться, вы не теряете 1 хит. Если вы успешно пройдете проверку, вы можете потратить 1 ци на лечение 1d6 пунктов здоровья. Если вы бросите критические 20 на при проверке стабилизации, вы можете вместо этого потратить 1 ци на лечение 2d6 пунктов здоровья.",
+      "sections": []
+    }
+  ]
+}

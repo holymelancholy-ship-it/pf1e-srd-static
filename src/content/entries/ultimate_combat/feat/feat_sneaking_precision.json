@@ -1,0 +1,41 @@
+{
+  "slug": "feat_sneaking_precision",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Подлая Точность",
+  "nameEn": "Sneaking Precision",
+  "parentSlug": null,
+  "order": 612,
+  "description": "При второй скрытой атаке в раунде вы можете применить критическую черту",
+  "body": "Ваше знание уязвимых мест ваших врагов особенно развито.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Атака исподтишка +6d6, Критическая Точность, любая критическая черта, БМА +9."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Атака исподтишка +6d6, [Критическая Точность](/entries/core_rulebook/feat/feat_critical_focus), любая критическая черта, БМА +9.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы успешно атакуете исподтишка противника во второй раз на своем ходу, вы можете потратить быстрое действие, чтобы применить к нему эффект одной критической черты, которую вы знаете.",
+      "sections": []
+    }
+  ]
+}

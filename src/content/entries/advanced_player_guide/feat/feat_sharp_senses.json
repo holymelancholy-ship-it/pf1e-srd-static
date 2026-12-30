@@ -1,0 +1,48 @@
+{
+  "slug": "feat_sharp_senses",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Резкие Чувства",
+  "nameEn": "Sharp senses",
+  "parentSlug": null,
+  "order": 723,
+  "description": "+4 расовый бонус на проверки Внимания",
+  "body": "Ваши чувства особенно остры, даже для вашего вида.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Расовый штрих Острые Чувства"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Расовый штрих Острые Чувства.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +4 расовый бонус на проверку навыков Внимания. Это заменяет обычный бонус от расового штриха Острые чувства.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Штрих Острые чувства обычно дает расовый бонус +2 к проверкам навыков Внимания.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "sch_envy_ustoychivost",
+  "book": "rise_of_the_runelords",
+  "entityType": "school_power",
+  "subtype": "Ex",
+  "title": "Устойчивость",
+  "nameEn": "Resistance",
+  "parentSlug": "sch_envy",
+  "order": 6982,
+  "description": "",
+  "body": "При подготовке заклинаний выберите стихию - у вас появляется устойчивость 5 к ней. Вы можете менять стихию каждый день. На 11 уровне эта устойчивость возрастает до 10.\n\nНа 20 уровне она превращается в невосприимчивость к выбранной стихии.",
+  "details": {
+    "featureOrder": 0,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

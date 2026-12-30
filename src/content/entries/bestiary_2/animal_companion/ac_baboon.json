@@ -1,0 +1,22 @@
+{
+  "slug": "ac_baboon",
+  "book": "bestiary_2",
+  "entityType": "animal_companion",
+  "subtype": "Верные звери",
+  "title": "Бабуин",
+  "nameEn": "Baboon",
+  "parentSlug": null,
+  "order": 9065,
+  "description": "",
+  "body": "",
+  "details": {},
+  "sections": [
+    {
+      "id": "stats_table",
+      "title": "Параметры",
+      "nameEn": "Statistics",
+      "body": "| Параметр | Начальные параметры | Изменения на 4 уровне |\n| --- | --- | --- |\n| Размер | Небольшой | - |\n| Скорость | 30 футов | - |\n| Атака | укус (1d4) | - |\n| Характеристики | Сил 12, Лвк 15, Вын 12, Инт 2, Мдр 12, Хар 5 | Сил +2, Вын +2 |\n| Особенности | сумеречное зрение | - |",
+      "sections": []
+    }
+  ]
+}

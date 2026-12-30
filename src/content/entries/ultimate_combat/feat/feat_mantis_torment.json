@@ -1,0 +1,41 @@
+{
+  "slug": "feat_mantis_torment",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мучение Богомола",
+  "nameEn": "Mantis Torment",
+  "parentSlug": "feat_mantis_wisdom",
+  "order": 494,
+  "description": "Получите +1 к использованию Шокирующего Кулака в день, а также противник становится растерянным и ошеломленным, а затем утомленным.",
+  "body": "Ваше знание тайн анатомии позволяет вам вызывать изнурительную боль простым прикосновением.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лечение 9 рангов, Мастер Кулачного Боя, Стиль Богомола, Мудрость Богомола, Шокирующий Кулак."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лечение 9 рангов, [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Стиль Богомола](/entries/ultimate_combat/feat/feat_mantis_style), [Мудрость Богомола](/entries/ultimate_combat/feat/feat_mantis_wisdom), [Шокирующий Кулак](/entries/core_rulebook/feat/feat_stunning_fist).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете одно дополнительное использование *Шокирующего Кулака* в день. При использовании Стиля Богомола вы делаете невооруженную атаку, которая тратит два ежедневного использования вашего *Шокирующего Кулака*. Если вы попали, ваш оппонент должен успешно пройти проверку вашего *Шокирующего Кулака* или стать растерянным и ошеломлённым от мучительной боли до начала вашего следующего хода, и в этот момент противник становится утомленным.",
+      "sections": []
+    }
+  ]
+}

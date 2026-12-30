@@ -1,0 +1,14 @@
+{
+  "slug": "elf_weapon_familiarity",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Оружие эльфов",
+  "nameEn": "Weapon Familiarity",
+  "parentSlug": "elf",
+  "order": 29,
+  "description": "",
+  "body": "Все эльфы умеют пользоваться длинными и короткими луками (включая композитные), длинными мечами и рапирами; любое оружие со словом «эльфийский» в наименовании относится к категории особого оружия для представителей этого народа.",
+  "details": {},
+  "sections": []
+}

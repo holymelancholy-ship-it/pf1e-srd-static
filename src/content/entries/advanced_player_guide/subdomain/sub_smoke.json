@@ -1,0 +1,55 @@
+{
+  "slug": "sub_smoke",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Дыма",
+  "nameEn": "Smoke",
+  "parentSlug": "dom_fire",
+  "order": 7642,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Анград",
+      "Асмодей",
+      "Брай",
+      "Гастрихал",
+      "Заронгел",
+      "Леди Нанбё",
+      "Молох",
+      "Мхар",
+      "Нургал",
+      "Рубиканте",
+      "Сварожич",
+      "Сезельриан",
+      "Ферония",
+      "Флаурос",
+      "Чавазвуг",
+      "Ямацуми"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_fire",
+        "title": "Сфера Огня",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Огненный дротик](/entries/core_rulebook/class_feature/dom_fire_power_1) ([Сфера Огня](/entries/core_rulebook/domain/dom_fire)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - пиротехника, 3 - смрадное облако.",
+      "sections": []
+    }
+  ]
+}

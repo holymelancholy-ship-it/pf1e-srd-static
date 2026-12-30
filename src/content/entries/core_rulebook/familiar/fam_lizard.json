@@ -1,0 +1,16 @@
+{
+  "slug": "fam_lizard",
+  "book": "core_rulebook",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Ящерица",
+  "nameEn": "Lizard",
+  "parentSlug": null,
+  "order": 5924,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Лазания",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Лазания"
+  },
+  "sections": []
+}

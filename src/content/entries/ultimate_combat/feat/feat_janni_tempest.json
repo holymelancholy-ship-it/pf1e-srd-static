@@ -1,0 +1,41 @@
+{
+  "slug": "feat_janni_tempest",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Буря Джанна",
+  "nameEn": "Janni Tempest",
+  "parentSlug": "feat_janni_style",
+  "order": 159,
+  "description": "После успешной безоружной атаки получите +4 к проверкам боевого маневра, чтобы таранить или сбить с ног",
+  "body": "Ваша атака легко выбивает противников из равновесия.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, Стиль Джанна, Акробатика 5 рангов, Исполнение (танец) 5 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Стиль Джанна](/entries/ultimate_combat/feat/feat_janni_style), Акробатика 5 рангов, Исполнение (танец) 5 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока вы используете черту *Стиль Джанна*, всякий раз, когда вы делаете невооруженную атаку и поражаете противника, вы получаете бонус +4 к проверкам, сделанным, чтобы таранить или сбить с ног этого противника, если боевой маневр является вашей атакой, завершающей ваш ход. Вы не провоцируете внеочередную атаку у цели маневра.",
+      "sections": []
+    }
+  ]
+}

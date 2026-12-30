@@ -1,0 +1,16 @@
+{
+  "slug": "cleric_dobrye_zlye_printsipialnye_i_haotichnye_zaklinaniya",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Добрые, злые, принципиальные и хаотичные заклинания",
+  "nameEn": "Chaotic, Evil, Good, and Lawful Spells",
+  "parentSlug": "cleric",
+  "order": 26,
+  "description": "",
+  "body": "Жрец не может творить заклинания, связанные с мировоззрением, противоположным его собственному или мировоззрению его божества (если у него такое есть). Заклинания с мировоззренческим аспектом имеют соответствующий дескриптор (добро, зло, принципиальность, хаос) в своих описаниях.",
+  "details": {
+    "featureOrder": 8
+  },
+  "sections": []
+}

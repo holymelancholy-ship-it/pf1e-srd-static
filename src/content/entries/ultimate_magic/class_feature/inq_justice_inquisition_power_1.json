@@ -1,0 +1,17 @@
+{
+  "slug": "inq_justice_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Судебная Сила",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_justice_inquisition",
+  "order": 8107,
+  "description": "",
+  "body": "Если вы или союзник в радиусе 10 футов делаете критическую угрозу (не подтвержденное попадание) рукопашной или дистанционной атакой, в качестве прерывающего действия вы можете добавить +4 к броску подтверждения. Это не складывается с чертой Критическая Точность. Вы можете использовать эту способность количество раз в день, равное вашему Бонусу Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

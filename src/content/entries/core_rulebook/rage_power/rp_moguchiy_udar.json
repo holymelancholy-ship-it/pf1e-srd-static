@@ -1,0 +1,18 @@
+{
+  "slug": "rp_moguchiy_udar",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Могучий удар",
+  "nameEn": "Powerful Blow",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 34,
+  "description": "",
+  "body": "Варвар получает +1 к одной проверке урона и еще +1 за каждые четыре уровня. Этот дар требует быстрого действия и применяется перед проверкой попадания. Его можно использовать только один раз за приступ ярости.",
+  "details": {
+    "powerOrder": 34,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

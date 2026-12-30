@@ -1,0 +1,16 @@
+{
+  "slug": "fam_pig",
+  "book": "bestiary_3",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Свинья",
+  "nameEn": "Pig",
+  "parentSlug": null,
+  "order": 5921,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Дипломатии",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Дипломатии"
+  },
+  "sections": []
+}

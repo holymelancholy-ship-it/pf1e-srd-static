@@ -1,0 +1,18 @@
+{
+  "slug": "rp_neozhidannyy_udar",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Неожиданный удар",
+  "nameEn": "Unexpected Strike",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 35,
+  "description": "",
+  "body": "Варвар может совершить внеочередную атаку по противнику, вошедшему на контролируемую варваром клетку, независимо от того, дают ли правила возможность совершить такую атаку в обычном случае. Этот дар применяется только один раз за приступ ярости. Выбрать этот дар ярости варвар может не раньше 8 уровня.",
+  "details": {
+    "powerOrder": 35,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

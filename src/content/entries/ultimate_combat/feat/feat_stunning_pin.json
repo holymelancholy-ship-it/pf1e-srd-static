@@ -1,0 +1,41 @@
+{
+  "slug": "feat_stunning_pin",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Шокирующее обездвиживание",
+  "nameEn": "Stunning Pin",
+  "parentSlug": null,
+  "order": 925,
+  "description": "Используйте Шокирующий Кулак против прижатых противников",
+  "body": "Вы можете временно вывести из строя прижатого врага.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Захват+, Мастер Кулачного Боя, Шокирующий Кулак."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Захват+](/entries/core_rulebook/feat/feat_improved_grapple), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Шокирующий Кулак](/entries/core_rulebook/feat/feat_stunning_fist).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы обездвиживаете противника, вы можете потратить быстрое действие, чтобы сделать попытку *Шокирующего Кулака* против этого противника.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_ray_shield",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Отражающий Лучи Щит",
+  "nameEn": "Ray shield",
+  "parentSlug": "feat_missile_shield",
+  "order": 574,
+  "description": "Отражайте одну дальнюю касательную атаку за раунд щитом",
+  "body": "Вы даже можете отклонять лучи своим щитом.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 15, Отбивая Щитом, Разрушитель Заклинаний"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 15, [Отбивая Щитом](/entries/advanced_player_guide/feat/feat_missile_shield), [Разрушитель Заклинаний](/entries/core_rulebook/feat/feat_spellbreaker).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Для использования этой черты вы должны использовать легкий, тяжелый или башенный щит. Один раз за раунд, когда вас обычно атакуют дальней касательной атакой (включая лучи и подобные магические эффекты), вы можете отклонить ее, чтобы не получить урон. Ваш щит страдает от всех эффектов заклинания или эффекта, если это применимо.",
+      "sections": []
+    }
+  ]
+}

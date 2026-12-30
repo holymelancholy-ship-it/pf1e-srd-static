@@ -1,0 +1,41 @@
+{
+  "slug": "feat_shield_of_swings",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Размашестый щит",
+  "nameEn": "Shield of swings",
+  "parentSlug": null,
+  "order": 699,
+  "description": "Уменьшите урон двуручным оружием, чтобы получить бонус щита +4",
+  "body": "Дикое безумие атак служит укреплению вашей защиты.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Сокрушительный Удар, БМА +1"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы совершаете действие полной атаки, используя двуручное оружие, вы можете уменьшить урон на 1/2, чтобы получить +4 бонус щита к КБ и ЗБМ до начала вашего следующего хода. Снижение урона действует до начала вашего следующего хода.",
+      "sections": []
+    }
+  ]
+}

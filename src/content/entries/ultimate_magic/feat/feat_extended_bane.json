@@ -1,0 +1,41 @@
+{
+  "slug": "feat_extended_bane",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Расширенная Отповедь",
+  "nameEn": "Extended Bane",
+  "parentSlug": null,
+  "order": 717,
+  "description": "Отповедь продлевается на количество раундов, равное вашей Мудрости",
+  "body": "Ваша преданность не знает границ. Твой гнев усмирить тяжело.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Отповедь"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Отповедь.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Добавьте свой Бонус Мудрости к числу раундов в день, которое вы можете использовать свою способность Отповедь.",
+      "sections": []
+    }
+  ]
+}

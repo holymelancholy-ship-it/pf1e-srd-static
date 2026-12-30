@@ -1,0 +1,18 @@
+{
+  "slug": "rp_dalniy_natisk",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Дальний Натиск",
+  "nameEn": "Overbearing Advance",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 13,
+  "description": "",
+  "body": "Во время ярости варвар может преодолевать с помощью Вторжения, больше чем одну цель за раунд, со штрафом -2 на свой МБМ за каждую проверку Вторжения после первой. Варвар должен иметь дар Яростный Натиск, чтобы выбрать этот дар ярости. Варвар должен быть как минимум 6-го уровня, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 13,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

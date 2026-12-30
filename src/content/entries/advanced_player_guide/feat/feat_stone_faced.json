@@ -1,0 +1,41 @@
+{
+  "slug": "feat_stone_faced",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Каменное Лицо",
+  "nameEn": "Stone-faced",
+  "parentSlug": null,
+  "order": 358,
+  "description": "+4 бонус к проверкам Блефа для обмана или скрытия мотивов",
+  "body": "Скалы выражают больше, чем вы.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Дварф"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Дварф.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +4 на проверки Блефа, чтобы лгать или скрывать свои чувства или истинные мотивы, но не финтовать в бою или доставлять секретные сообщения. Кроме того, СЛ для Проницательности, чтобы подозревать вас 25, а не 20.",
+      "sections": []
+    }
+  ]
+}

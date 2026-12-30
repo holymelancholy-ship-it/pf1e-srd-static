@@ -1,0 +1,42 @@
+{
+  "slug": "feat_dramatic_display",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Драматическая Демонстрация",
+  "nameEn": "Dramatic Display",
+  "parentSlug": null,
+  "order": 296,
+  "description": "Получите +2 к проверкам Исполнения, броскам атаки и проверкам боевого маневра",
+  "body": "Ваши навыки владения оружием очевидны как для врагов, так и для зрителей.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта выступления"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Демонстрация Силы."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Демонстрация Силы](/entries/core_rulebook/feat/feat_dazzling_display).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы проводите быстрое действие, чтобы выполнить проверку боевого выступления, вы излучаете ауру внушающего страх навыка. Вы получаете бонус +2 к проверке выступления и бонус +2 ко всем броскам атаки и проверкам боевых маневров до конца вашего следующего хода.",
+      "sections": []
+    }
+  ]
+}

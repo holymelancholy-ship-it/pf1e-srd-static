@@ -1,0 +1,48 @@
+{
+  "slug": "feat_mounted_skirmisher",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Конный Боец",
+  "nameEn": "Mounted skirmisher",
+  "parentSlug": "feat_trick_riding",
+  "order": 370,
+  "description": "Совершите полную атаку, если скакун движется со своей скоростью или меньше",
+  "body": "Вы искусны в атаке со стремительно движущегося коня.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "14 пунктов в навыке Верховая езда, Трюковая езда"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "14 пунктов в навыке Верховая езда, [Бой Верхом](/entries/core_rulebook/feat/feat_mounted_combat), [Трюковая езда](/entries/advanced_player_guide/feat/feat_trick_riding)",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если ваше животное двигается с полной скоростью или меньше, вы все равно можете предпринять действие полной атаки.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Если ваше верховое животное движется более чем на 5 футов, вы можете предпринять только атаку.",
+      "sections": []
+    }
+  ]
+}

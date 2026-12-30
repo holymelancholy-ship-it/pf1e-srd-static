@@ -1,0 +1,17 @@
+{
+  "slug": "bl_destined_sec_9",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Цель близка",
+  "nameEn": "Within Reach",
+  "parentSlug": "bl_destined",
+  "order": 8530,
+  "description": "",
+  "body": "На 15 уровне судьба уверенно ведет вас. Раз в день, когда нанесенный вам урон должен убить вас, вы имеете право пройти испытание Воли со СЛ 20. При успехе вы остаетесь с -1 ПЗ и автоматически стабилизируетесь. К этому испытанию могут применяться модификаторы от способности хранимый судьбой.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_air_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Устойчивость к электричеству",
+  "nameEn": "Electricity Resistance",
+  "parentSlug": "dom_air",
+  "order": 7507,
+  "description": "",
+  "body": "На 6 уровне у вас появляется устойчивость 10 к электричеству. Она возрастает до 20 на 12 уровне. На 20 уровне вы становитесь невосприимчивы к электричеству.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "bl_djinni_sec_9",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Путь Стихии",
+  "nameEn": "Elemental Movement",
+  "parentSlug": "bl_djinni",
+  "order": 8512,
+  "description": "",
+  "body": "На 15-м уровне вы получаете скорость полета 60 футов со средней маневренностью.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

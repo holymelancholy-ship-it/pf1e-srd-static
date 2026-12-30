@@ -1,0 +1,33 @@
+{
+  "slug": "feat_scholar",
+  "book": "inner_sea_world_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Эрудит",
+  "nameEn": "Scholar",
+  "parentSlug": null,
+  "order": 946,
+  "description": "+2 бонус на два Знания",
+  "body": "Вы выпускник одного из многочисленных высших учебных заведений Внутреннего моря.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Джеймс Мэдрокс",
+        "isMain": true,
+        "alias": "https://vk.com/id538870181"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "выберите любые два навыка Знания. Вы получаете к ним бонус +2. Если у вас 10 или больше пунктов в одном из этих навыков, бонус для него увеличивается до +4.",
+      "sections": []
+    }
+  ]
+}

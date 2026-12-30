@@ -1,0 +1,17 @@
+{
+  "slug": "dom_travel_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Быстрые шаги",
+  "nameEn": "Agile Feet",
+  "parentSlug": "dom_travel",
+  "order": 7551,
+  "description": "",
+  "body": "В качестве свободного действия вы обретаете большую подвижность на один раунд. В течение него вы игнорируете участки пересеченной местности и двигаетесь через них без штрафов. Вы можете применять эту способность 3 + модификатор вашей Мудрости раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "bl_orc_warlord_reborn",
+  "book": "orcs_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Возрождённый воевода (Warlord Reborn)",
+  "nameEn": "",
+  "parentSlug": "bl_orc",
+  "order": 8522,
+  "description": "",
+  "body": "на 20 уровне вы становитесь настоящим легендарным воеводой орков. Вы получаете невосприимчивость к огню и СУ 5/-. Один раз в день вы можете творить трансформацию в качестве псевдозаклинания, используя свой уровень чародея в качестве уровня заклинателя.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_magic_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Рассеивающее прикосновение",
+  "nameEn": "Dispelling Touch",
+  "parentSlug": "dom_magic",
+  "order": 7530,
+  "description": "",
+  "body": "Начиная с 8 уровня вы можете, проведя успешную атаку касанием в ближнем бою, воздействовать на свою цель прицельным рассеиванием магии.\n\nВы можете применять эту способность раз в день на 8 уровне плюс еще по разу в день за каждые следующие четыре уровня.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

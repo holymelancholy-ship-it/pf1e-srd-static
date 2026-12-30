@@ -1,0 +1,19 @@
+{
+  "slug": "inq_zeal_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Рвения",
+  "nameEn": "Zeal Inquisition",
+  "parentSlug": null,
+  "order": 8116,
+  "description": "Инквизитор нуждается в непреклонном рвении, чтобы удостовериться, что работа его божества выполнена.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Нефис",
+      "Эрастил"
+    ]
+  },
+  "sections": []
+}

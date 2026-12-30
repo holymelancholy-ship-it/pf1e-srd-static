@@ -1,0 +1,18 @@
+{
+  "slug": "rp_moguchiy_zamah",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Могучий замах",
+  "nameEn": "Mighty Swing",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 33,
+  "description": "",
+  "body": "Варвар автоматически подтверждает критический удар. Этот дар используется в качестве прерывающего действия в тот момент, когда возникает шанс нанести критический удар. Выбрать этот дар ярости варвар может не раньше 12 уровня. Могучий замах применяется только раз за приступ ярости.",
+  "details": {
+    "powerOrder": 33,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

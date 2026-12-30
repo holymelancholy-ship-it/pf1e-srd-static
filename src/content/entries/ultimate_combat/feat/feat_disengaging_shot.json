@@ -1,0 +1,41 @@
+{
+  "slug": "feat_disengaging_shot",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Удар При Выходе Из Боя",
+  "nameEn": "Disengaging Shot",
+  "parentSlug": "feat_disengaging_feint",
+  "order": 870,
+  "description": "При использовании Финта Выхода Из Боя вы можете совершить одну атаку",
+  "body": "Вы делаете одну последнюю атаку, прежде чем быстро отступить.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Финт Выхода Из Боя, Уворот, Финт+, Подвижность."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Финт Выхода Из Боя](/entries/ultimate_combat/feat/feat_disengaging_feint), [Уворот](/entries/core_rulebook/feat/feat_dodge), [Финт+](/entries/core_rulebook/feat/feat_improved_feint), [Подвижность](/entries/core_rulebook/feat/feat_mobility).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы используете *Финт Выхода Из Боя* или *Преуспеть В Выходе Из Боя*, вы можете провести одну рукопашную атаку против одного противника, против которого вам удался финт. Этот противник лишен своего бонуса Ловкости к КБ против этой атаки.",
+      "sections": []
+    }
+  ]
+}

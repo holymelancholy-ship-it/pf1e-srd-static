@@ -1,0 +1,17 @@
+{
+  "slug": "inq_conversion_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Обращающее Слово",
+  "nameEn": "Swaying Word",
+  "parentSlug": "inq_conversion_inquisition",
+  "order": 8101,
+  "description": "",
+  "body": "На 8-м уровне один раз в день вы можете произнести слово Мудрости, вдохновленное Божеством, которое заставляет одно существо вступить в союз с вами. Цель должна быть в пределах прямой видимости и слышать вас. Если ему не удается пройти испытание Воли, на него действует подчинение гуманоида, за исключением того, что продолжительность составляет всего 1 минуту.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

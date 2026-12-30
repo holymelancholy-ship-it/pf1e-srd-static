@@ -1,0 +1,18 @@
+{
+  "slug": "rp_ustrashayuschiy_vzglyad",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Устрашающий взгляд",
+  "nameEn": "Intimidating Glare",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 83,
+  "description": "",
+  "body": "В качестве сопутствующего действия варвар может совершить проверку Запугивания против врага на соседней клетке. Если он успешно деморализует противника, тот оказывается потрясен на 1d4 раунда + 1 раунд за каждые 5 пунктов, на которые результат проверки Запугивания превысил СЛ.",
+  "details": {
+    "powerOrder": 83,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

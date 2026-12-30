@@ -1,0 +1,41 @@
+{
+  "slug": "feat_survivor",
+  "book": "inner_sea_world_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Живучий",
+  "nameEn": "Survivor",
+  "parentSlug": null,
+  "order": 314,
+  "description": "Когды вы при смерти, вы стабилизируетесь легче",
+  "body": "На вашей родине нужно быть сильным, чтобы выжить, и вас никто не назовёт слабаком, даже на фоне сородичей.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Джеймс Мэдрокс",
+        "isMain": true,
+        "alias": "https://vk.com/id538870181"
+      }
+    ],
+    "shortRequirements": "Вын 13, Двужильный, Крепкий орешек."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 13, [Двужильный](/entries/core_rulebook/feat/feat_endurance), [Крепкий орешек](/entries/core_rulebook/feat/feat_diehard).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "вы получаете бонус +5 ко всем проверкам Выносливости, сделанным для стабилизации в состоянии при смерти. Раз в день, получив критический удар или атаку исподтишка, вы можете в качестве прерывающего действия отменить урон от критического удара или атаки исподтишка, превратив эту атаку в обычное попадание.",
+      "sections": []
+    }
+  ]
+}

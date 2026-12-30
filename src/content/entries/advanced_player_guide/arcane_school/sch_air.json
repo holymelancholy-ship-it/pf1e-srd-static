@@ -1,0 +1,17 @@
+{
+  "slug": "sch_air",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Элементальные",
+  "title": "Школа воздуха",
+  "nameEn": "Air",
+  "parentSlug": null,
+  "order": 6960,
+  "description": "Элементалист воздуха использует силы ветра, неба, облаков и молнии, чтобы сбить с толку и уничтожить своих врагов, с легкостью воздуха.",
+  "body": "",
+  "details": {
+    "schoolType": "elemental",
+    "schoolTypeName": "Элементальные"
+  },
+  "sections": []
+}

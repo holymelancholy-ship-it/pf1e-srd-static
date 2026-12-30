@@ -1,0 +1,42 @@
+{
+  "slug": "feat_masterful_display",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастерская Демонстрация",
+  "nameEn": "Masterful Display",
+  "parentSlug": null,
+  "order": 459,
+  "description": "Получите преимущества двух черт выступления",
+  "body": "Вы мастерски овладели боевым выступлением и каждый раз устраиваете представление, которое заставляет толпу сходить с ума.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта выступления"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Демонстрация Силы, любые две черты выступления."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Демонстрация Силы](/entries/core_rulebook/feat/feat_dazzling_display), любые две черты выступления.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выбирайте эффекты любой из двух черт выступления. Когда вы делаете проверку боевого выступления, вы получаете преимущества этих двух черт, но вы получаете только +2 бонус на проверку боевого выступления.",
+      "sections": []
+    }
+  ]
+}

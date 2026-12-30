@@ -1,0 +1,48 @@
+{
+  "slug": "feat_mystic_stride",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мистический Шаг",
+  "nameEn": "Mystic Stride",
+  "parentSlug": null,
+  "order": 478,
+  "description": "Двигайтесь на полной скорости даже сквозь волшебные заросли",
+  "body": "Зачарованная растительность не препятствует вашему пути.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 15, Легкая Поступь, классовая черта в лесу как дома"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Ловкость 15, [Легкая Поступь](/entries/core_rulebook/feat/feat_nimble_moves), классовая черта в лесу как дома.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете двигаться с полной скоростью даже через шипы, колючки и заросшие области, которые заколдованы или магически манипулируются, чтобы препятствовать движению, даже если эти области обеспечивают состояние опутывания.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "В лесу как дома не применяется к магически созданным или заколдованным зарослям и колючкам.",
+      "sections": []
+    }
+  ]
+}

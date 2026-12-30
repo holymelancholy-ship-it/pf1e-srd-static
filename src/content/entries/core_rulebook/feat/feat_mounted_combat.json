@@ -1,0 +1,34 @@
+{
+  "slug": "feat_mounted_combat",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Бой верхом",
+  "nameEn": "Mounted Combat",
+  "parentSlug": null,
+  "order": 147,
+  "description": "Уклонение от атак проверкой Верховой езды",
+  "body": "Вы умеете управлять в бою своим скакуном.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "1 пункт в Верховой езде"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Верховая езда 1 пункт.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Один раз в раунд, когда атака по вашему скакуну успешна, вы можете пройти проверку Верховой езды (в качестве прерывающего действия), чтобы отменить попадание. Попадание отменяется, если результат этой проверки выше, чем результат проверки атаки противника.",
+      "sections": []
+    }
+  ]
+}

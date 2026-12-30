@@ -1,0 +1,18 @@
+{
+  "slug": "rp_krepost_tela",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Крепость тела",
+  "nameEn": "Internal Fortitude",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 25,
+  "description": "",
+  "body": "В ярости варвар невосприимчив к дезориентации и тошноте. Выбрать этот дар ярости варвар может не раньше 8 уровня.",
+  "details": {
+    "powerOrder": 25,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

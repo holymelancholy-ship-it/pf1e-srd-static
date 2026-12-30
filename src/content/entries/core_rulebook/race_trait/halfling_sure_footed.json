@@ -1,0 +1,14 @@
+{
+  "slug": "halfling_sure_footed",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Проворный",
+  "nameEn": "Sure-Footed",
+  "parentSlug": "halfling",
+  "order": 27,
+  "description": "",
+  "body": "Полурослики получают +2 (народ) к проверкам Акробатики и Лазания.",
+  "details": {},
+  "sections": []
+}

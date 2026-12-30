@@ -1,0 +1,18 @@
+{
+  "slug": "rp_totem_mirovogo_zmeya",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Тотемные дары ярости",
+  "title": "Тотем Мирового Змея",
+  "nameEn": "World Serpent Totem",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 13,
+  "description": "",
+  "body": "Во время ярости варвар получает +1 интуитивный бонус к КБ против потусторонних существ и аберраций. Этот бонус увеличивается на +1 для каждого дара ярости Мирового Змея, которым обладает варвар, кроме этого.",
+  "details": {
+    "powerOrder": 13,
+    "abilityType": "Su",
+    "powerGroup": "World Serpent Totem"
+  },
+  "sections": []
+}

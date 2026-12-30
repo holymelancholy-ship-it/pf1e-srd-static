@@ -1,0 +1,18 @@
+{
+  "slug": "rp_svirepyy_skakun",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Свирепый Скакун",
+  "nameEn": "Ferocious Mount",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 65,
+  "description": "",
+  "body": "Во время ярости и пока варвар верхом на скакуне его скакун также получает преимущества от Ярости (в том числе Бешеная Ярость и Сокрушительная Ярость). Пока его скакун в ярости, он должен тратить один дополнительный раунд Ярости за раунд. Он может решить не оплачивать эту стоимость, и в этом случае его скакун не будет яростным.",
+  "details": {
+    "powerOrder": 65,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

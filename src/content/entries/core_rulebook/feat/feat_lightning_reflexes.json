@@ -1,0 +1,26 @@
+{
+  "slug": "feat_lightning_reflexes",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Молниеносная реакция",
+  "nameEn": "Lightning Reflexes",
+  "parentSlug": null,
+  "order": 482,
+  "description": "+2 к испытаниям Реакции",
+  "body": "Вы быстро реагируете на опасность.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к испытаниям Реакции.",
+      "sections": []
+    }
+  ]
+}

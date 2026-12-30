@@ -1,0 +1,17 @@
+{
+  "slug": "paladin_bozhestvennaya_sila",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Божественная сила",
+  "nameEn": "Channel Positive Energy",
+  "parentSlug": "paladin",
+  "order": 28,
+  "description": "",
+  "body": "На 4 уровне паладин обретает способность проводить позитивную энергию, подобно жрецу. На применение этой способности тратится два возложения рук. Для расчета эффектов вместо уровня жреца используется его уровень паладина. Эта способность основана на Харизме.",
+  "details": {
+    "featureOrder": 10,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

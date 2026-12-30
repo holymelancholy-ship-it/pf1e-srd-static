@@ -1,0 +1,14 @@
+{
+  "slug": "tengu_senses",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Восприятие",
+  "nameEn": "Senses",
+  "parentSlug": "tengu",
+  "order": 21,
+  "description": "",
+  "body": "Тэнгу обладают сумеречным зрением.",
+  "details": {},
+  "sections": []
+}

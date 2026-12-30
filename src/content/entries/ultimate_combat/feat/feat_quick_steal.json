@@ -1,0 +1,48 @@
+{
+  "slug": "feat_quick_steal",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрая Кража",
+  "nameEn": "Quick Steal",
+  "parentSlug": null,
+  "order": 162,
+  "description": "Можете украсть вместо одной из ваших рукопашных атак",
+  "body": "Вы освобождаете противников от их вещей, даже когда наносите удары.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Кража+, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Кража+](/entries/advanced_player_guide/feat/feat_improved_steal), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В свой ход вы можете использовать один боевой маневр Кража вместо одной из ваших рукопашных атак. Вы должны выбрать рукопашную атаку с самым высоким базовым бонусом атаки, чтобы совершить боевой маневр Кража.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Боевой маневр Кража - основное действие.",
+      "sections": []
+    }
+  ]
+}

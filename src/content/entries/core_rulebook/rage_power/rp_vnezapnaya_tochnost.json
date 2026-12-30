@@ -1,0 +1,18 @@
+{
+  "slug": "rp_vnezapnaya_tochnost",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Внезапная точность",
+  "nameEn": "Surprise Accuracy",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 9,
+  "description": "",
+  "body": "Варвар получает +1 (боевой дух) к одной атаке. Этот бонус увеличивается на 1 за каждые четыре уровня варвара. Этот дар применяется в качестве быстрого действия непосредственно перед атакой. Его можно применять только один раз за приступ ярости.",
+  "details": {
+    "powerOrder": 9,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

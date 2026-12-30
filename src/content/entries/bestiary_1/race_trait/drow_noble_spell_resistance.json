@@ -1,0 +1,14 @@
+{
+  "slug": "drow_noble_spell_resistance",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Устойчивость к магии",
+  "nameEn": "Spell Resistance",
+  "parentSlug": "drow_noble",
+  "order": 3,
+  "description": "",
+  "body": "Высокорожденные дроу обладают УкМ, равной числу их уровней в классах + 11.",
+  "details": {},
+  "sections": []
+}

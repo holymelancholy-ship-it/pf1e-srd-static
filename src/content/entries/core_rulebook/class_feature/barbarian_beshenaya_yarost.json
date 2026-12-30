@@ -1,0 +1,17 @@
+{
+  "slug": "barbarian_beshenaya_yarost",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Бешеная ярость",
+  "nameEn": "Greater Rage",
+  "parentSlug": "barbarian",
+  "order": 22,
+  "description": "",
+  "body": "Начиная с 11 уровня варвар, впадая в ярость, получает бонус +6 (боевой дух) к Силе и Выносливости и +3 (боевой дух) к испытаниям Воли. Эти числа заменяют прежние соответствующие модификаторы.",
+  "details": {
+    "featureOrder": 9,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

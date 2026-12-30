@@ -1,0 +1,14 @@
+{
+  "slug": "duergar_trait_1",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "duergar_trait_1",
+  "nameEn": "",
+  "parentSlug": "duergar",
+  "order": 14,
+  "description": "",
+  "body": "Двергары используют уровни в классах - КЗ народа у них нет.",
+  "details": {},
+  "sections": []
+}

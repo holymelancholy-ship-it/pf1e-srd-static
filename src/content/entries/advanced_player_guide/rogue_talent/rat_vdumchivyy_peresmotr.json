@@ -1,0 +1,18 @@
+{
+  "slug": "rat_vdumchivyy_peresmotr",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Вдумчивый Пересмотр",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9702,
+  "description": "",
+  "body": "Один раз в день плут с этим приемом может проверять навык Знаний, Проницательности или Внимания, чтобы попытаться получить новую или лучшую информацию от броска. Это может быть сделано в любое время в тот же день, что и исходный бросок.",
+  "details": {
+    "powerOrder": 2,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

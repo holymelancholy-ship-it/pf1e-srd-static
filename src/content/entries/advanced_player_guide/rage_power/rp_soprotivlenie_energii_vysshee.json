@@ -1,0 +1,18 @@
+{
+  "slug": "rp_soprotivlenie_energii_vysshee",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Сопротивление Энергии, Высшее",
+  "nameEn": "Energy Resistance, Greater",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 72,
+  "description": "",
+  "body": "Однажды за Ярость варвар может уменьшить урон наполовину от одной атаки, против которой он имеет энергетическое сопротивление (наполовину урон, затем примените Сопротивление Энергии). Варвар должен иметь дар ярости Сопротивление Энергии, чтобы выбрать этот дар ярости. Варвар должен быть как минимум 8-го уровня, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 72,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

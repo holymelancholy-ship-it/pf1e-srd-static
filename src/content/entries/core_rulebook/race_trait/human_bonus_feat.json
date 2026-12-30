@@ -1,0 +1,14 @@
+{
+  "slug": "human_bonus_feat",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Дополнительная черта",
+  "nameEn": "Bonus Feat",
+  "parentSlug": "human",
+  "order": 25,
+  "description": "",
+  "body": "Люди получают одну дополнительную черту на 1 уровне.",
+  "details": {},
+  "sections": []
+}

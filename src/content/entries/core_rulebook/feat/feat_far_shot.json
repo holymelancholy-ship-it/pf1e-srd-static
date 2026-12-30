@@ -1,0 +1,41 @@
+{
+  "slug": "feat_far_shot",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дальний выстрел",
+  "nameEn": "Far Shot",
+  "parentSlug": "feat_point_blank_shot",
+  "order": 246,
+  "description": "Снижение штрафа за шаг дистанции",
+  "body": "Вы точнее стреляете и метаете оружие на дальние дистанции.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Стрельба вблизи"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Стрельба вблизи](/entries/core_rulebook/feat/feat_point_blank_shot).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Штраф к дистанционным атакам составдяет для вас -1 за каждый полный шаг дистанции.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Штраф -2 к дистанционным атакам за каждый полный шаг дистанции.",
+      "sections": []
+    }
+  ]
+}

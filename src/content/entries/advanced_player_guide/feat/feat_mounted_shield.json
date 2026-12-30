@@ -1,0 +1,41 @@
+{
+  "slug": "feat_mounted_shield",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Конный Щит",
+  "nameEn": "Mounted shield",
+  "parentSlug": null,
+  "order": 371,
+  "description": "Примените бонус щита к КБ скакуна",
+  "body": "Ваша защитная тактика защищает и вас, и вашего коня.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Бой Верхом, Уверенное Владение Щитом"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Бой Верхом](/entries/core_rulebook/feat/feat_mounted_combat), [Уверенное владение щитом](/entries/core_rulebook/feat/feat_shield_focus).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете добавить свой базовый бонус щита (включая бонус от черты *Уверенное владение щитом*, но не включая бонусы улучшения) к КБ вашего оседланного животного. Кроме того, вы можете добавить этот бонус, когда делаете проверку Верховой Езды, чтобы отменить удар по вашему животному, используя черту *Бой Верхом*.",
+      "sections": []
+    }
+  ]
+}

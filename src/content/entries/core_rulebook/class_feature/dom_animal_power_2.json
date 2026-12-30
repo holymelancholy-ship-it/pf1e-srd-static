@@ -1,0 +1,17 @@
+{
+  "slug": "dom_animal_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Верный зверь",
+  "nameEn": "Animal Companion",
+  "parentSlug": "dom_animal",
+  "order": 7620,
+  "description": "",
+  "body": "На 4 уровне вы получаете верного зверя. Ваш уровень друида для расчета параметров зверя соответствует вашему уровню жреца -3. Друиды, получившие эту сферу благодаря классовой особенности связи с природой, для расчета параметров верного зверя используют свой уровень друида -3.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

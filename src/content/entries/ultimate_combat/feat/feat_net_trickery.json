@@ -1,0 +1,41 @@
+{
+  "slug": "feat_net_trickery",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Обман С Сетью",
+  "nameEn": "Net Trickery",
+  "parentSlug": "feat_net_maneuvering",
+  "order": 527,
+  "description": "Можете использовать сеть, чтобы ослепить вашего оппонента",
+  "body": "Вы стали очень опытным в использовании своей сети, чтобы препятствовать своим врагам.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Обращение С Экзотическим Оружием (сеть), Адепт Сети, Маневры С Сетью, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Обращение С Экзотическим Оружием](/entries/core_rulebook/feat/feat_exotic_weapon_proficiency) (сеть), [Адепт Сети](/entries/ultimate_combat/feat/feat_net_adept), [Маневры С Сетью](/entries/ultimate_combat/feat/feat_net_maneuvering), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вместо одной из ваших ближних атак вы можете использовать свою сеть, чтобы предпринять грязный трюк и ослепить противника. Если вы опутали противника, вы можете попытаться сбить с ног этого противника, пока он находится в пределах досягаемости вашей сети или вы контролируете конец веревки своей сети. Вы также получаете бонус +2 к проверкам боевых маневров перетаскивания и перемещения, которые вы делаете, используя свою сеть.",
+      "sections": []
+    }
+  ]
+}

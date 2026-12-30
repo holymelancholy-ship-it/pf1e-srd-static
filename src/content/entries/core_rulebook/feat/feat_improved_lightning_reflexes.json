@@ -1,0 +1,34 @@
+{
+  "slug": "feat_improved_lightning_reflexes",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Молниеносная реакция+",
+  "nameEn": "Improved Lightning Reflexes",
+  "parentSlug": "feat_lightning_reflexes",
+  "order": 483,
+  "description": "Один переброс испытания Реакции в день",
+  "body": "Вы умеете уворачиваться от опасностей.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Молниеносная реакция"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Молниеносная реакция](/entries/core_rulebook/feat/feat_lightning_reflexes).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Раз в день вы можете перебросить результат испытания Реакции. Вы должны объявить, что применяете эту способность, до того, как ведущий сообщит вам последствия испытания. Вы должны использовать результат второго броска, даже если он хуже.",
+      "sections": []
+    }
+  ]
+}

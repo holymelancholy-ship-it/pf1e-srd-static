@@ -1,0 +1,66 @@
+{
+  "slug": "sub_murder",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Убийства",
+  "nameEn": "Murder",
+  "parentSlug": "dom_death",
+  "order": 7670,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Аджидс",
+      "Арлахрамас",
+      "Ачакек",
+      "Вельзевул",
+      "Гогунта",
+      "Деумус",
+      "Загреш",
+      "Зифус",
+      "Зон-Кутон",
+      "Зура",
+      "Ихидотрус",
+      "Кабрири",
+      "Кагнацо",
+      "Калма",
+      "Коросбел",
+      "Ксамен-Дор",
+      "Мэнксир",
+      "Нергал",
+      "Норгорбер",
+      "Ночной Потрошитель",
+      "Оркус",
+      "Павнури",
+      "Рузель",
+      "Ургатоа",
+      "Фарфарелло",
+      "Ханспур",
+      "Яежинг"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_death",
+        "title": "Сфера Смерти",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Объятие смерти](/entries/core_rulebook/class_feature/dom_death_power_2) ([Сфера Смерти](/entries/core_rulebook/domain/dom_death)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "3 - острое лезвие, 5 - удушье, 9 - удушье, массовое.",
+      "sections": []
+    }
+  ]
+}

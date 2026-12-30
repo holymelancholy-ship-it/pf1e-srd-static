@@ -1,0 +1,42 @@
+{
+  "slug": "feat_ruthless_opportunist",
+  "book": "inner_sea_races",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Беспощадный оппортунист",
+  "nameEn": "Ruthless Opportunist",
+  "parentSlug": null,
+  "order": 126,
+  "description": "Когда союзник с этой чертой попадает по врагу внеочередной атакой вы получаете +2 на проверки атаки против этого врага на 1 раунд.",
+  "body": "Ваша расчётливость и свирепость застают врага врасплох.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта командной работы"
+    ],
+    "helpers": [
+      {
+        "name": "Денис TaRs_WoLk Вишневский",
+        "isMain": true,
+        "alias": "https://vk.com/tars_wolk"
+      }
+    ],
+    "shortRequirements": "Человек (челиец)"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Человек (челиец)",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда союзный челиец с этой чертой наносит удар внеочередной атакой по врагу, которому угрожаете и вы, и этот союзник, вы получаете +2 (ситуативный) на проверки атаки в ближнем бою против этого врага на 1 раунд.",
+      "sections": []
+    }
+  ]
+}

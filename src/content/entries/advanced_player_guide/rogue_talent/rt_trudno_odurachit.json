@@ -1,0 +1,18 @@
+{
+  "slug": "rt_trudno_odurachit",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Трудно Одурачить",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9551,
+  "description": "",
+  "body": "Один раз в день плут с этим приемом может бросить два кубика, делая проверку Проницательности, и получить лучший результат. Он должен использовать этот прием, прежде чем проверять Проницательность. Плут может использовать эту способность один раз в день на каждые 5 уровней плута, которыми он обладает.",
+  "details": {
+    "powerOrder": 51,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

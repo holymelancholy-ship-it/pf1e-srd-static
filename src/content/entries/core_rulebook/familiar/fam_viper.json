@@ -1,0 +1,16 @@
+{
+  "slug": "fam_viper",
+  "book": "core_rulebook",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Гадюка",
+  "nameEn": "Viper",
+  "parentSlug": null,
+  "order": 5905,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Блефа",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Блефа"
+  },
+  "sections": []
+}

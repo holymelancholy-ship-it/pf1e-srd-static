@@ -1,0 +1,16 @@
+{
+  "slug": "dom_wolf_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Сбивание С Ног+",
+  "nameEn": "Description Source",
+  "parentSlug": "dom_wolf",
+  "order": 7598,
+  "description": "",
+  "body": "Вы получаете Сбивание С Ног+ в качестве дополнительной черты.",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

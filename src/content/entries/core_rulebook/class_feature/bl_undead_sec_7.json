@@ -1,0 +1,17 @@
+{
+  "slug": "bl_undead_sec_7",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Дар смерти",
+  "nameEn": "Death's Gift",
+  "parentSlug": "bl_undead",
+  "order": 8508,
+  "description": "",
+  "body": "На 3 уровне у вас появляется устойчивость 5 к холоду и СУ 5/- от несмертельного урона. На 9 уровне ваша устойчивость к холоду увеличивается до 10, а СУ от несмертельного урона до 10/-.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

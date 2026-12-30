@@ -1,0 +1,14 @@
+{
+  "slug": "elf_keen_senses",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Острые чувства",
+  "nameEn": "Keen Senses",
+  "parentSlug": "elf",
+  "order": 29,
+  "description": "",
+  "body": "Эльфы получают +2 (народ) к проверкам Внимания.",
+  "details": {},
+  "sections": []
+}

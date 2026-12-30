@@ -1,0 +1,41 @@
+{
+  "slug": "feat_arc_slinger",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дуговой Пращник",
+  "nameEn": "Arc Slinger",
+  "parentSlug": null,
+  "order": 299,
+  "description": "Уменьшает штрафы за дальнюю атаку из-за дальности на 2",
+  "body": "Вы можете вращать свою пращу таким образом, чтобы максимизировать ее эффективность.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Стрельба Вблизи, обращение с пращей или полуросличим посохом-пращей."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Стрельба Вблизи](/entries/core_rulebook/feat/feat_point_blank_shot), обращение с пращей или полуросличим посохом-пращей.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании пращи или посоха-пращи вы уменьшаете штраф на дальние броски атаки из-за дальности на 2. Бонус к урону от черты *Стрельба Вблизи* применяется на первом шаге дистанции вашей пращи (50 футов) или пращи-посоха (80 футов).",
+      "sections": []
+    }
+  ]
+}

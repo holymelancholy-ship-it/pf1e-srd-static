@@ -1,0 +1,53 @@
+{
+  "slug": "feat_greater_steal",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Кража++",
+  "nameEn": "Greater Steal",
+  "parentSlug": "feat_improved_steal",
+  "order": 381,
+  "description": "Вы хорошо приноровились снимать предметы с противников в разгаре битвы.",
+  "body": "Вы хорошо приноровились снимать предметы с противников в разгаре битвы.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "veryfnnice",
+        "isMain": true,
+        "alias": "https://vk.com/veryfnnice"
+      },
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная стойка, Кража+, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Кража+](/entries/advanced_player_guide/feat/feat_improved_steal), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +2 на проверки кражи предмета у противника. Этот бонус складывается с бонусом от черты *Кража+*. Если вы успешно украли в бою предмет у противника, то он не заметит пропажи, пока не закончится бой или пока он не попытается воспользоваться пропавшим предметом.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Существа автоматически замечают, что у них забрали предмет маневром кража.",
+      "sections": []
+    }
+  ]
+}

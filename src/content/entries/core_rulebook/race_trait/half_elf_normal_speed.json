@@ -1,0 +1,14 @@
+{
+  "slug": "half_elf_normal_speed",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Нормальная скорость",
+  "nameEn": "Normal Speed",
+  "parentSlug": "half_elf",
+  "order": 28,
+  "description": "",
+  "body": "Базовая скорость полуэльфов - 30 футов.",
+  "details": {},
+  "sections": []
+}

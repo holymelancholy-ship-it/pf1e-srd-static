@@ -1,0 +1,17 @@
+{
+  "slug": "druid_taynye_tropy",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Тайные тропы",
+  "nameEn": "Trackless Step",
+  "parentSlug": "druid",
+  "order": 980,
+  "description": "",
+  "body": "Начиная с 3 уровня друид не оставляет следов, двигаясь по природной местности, и его невозможно выследить. Он может нарочно оставить след, если захочет.",
+  "details": {
+    "featureOrder": 11,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

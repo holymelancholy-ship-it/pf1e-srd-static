@@ -1,0 +1,14 @@
+{
+  "slug": "half_orc_languages",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Languages",
+  "parentSlug": "half_orc",
+  "order": 26,
+  "description": "",
+  "body": "Полуорки начинают игру со знанием всеобщего и орочьего языков. Полуорки с высоким значением Интеллекта могут выбрать дополнительные языки из следующего списка: великаний, гнолльский, гоблинский, демонический, драконий.",
+  "details": {},
+  "sections": []
+}

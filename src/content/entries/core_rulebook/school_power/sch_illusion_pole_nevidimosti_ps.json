@@ -1,0 +1,17 @@
+{
+  "slug": "sch_illusion_pole_nevidimosti_ps",
+  "book": "core_rulebook",
+  "entityType": "school_power",
+  "subtype": "Sp",
+  "title": "Поле невидимости",
+  "nameEn": "Invisibility Field",
+  "parentSlug": "sch_illusion",
+  "order": 6951,
+  "description": "",
+  "body": "Начиная с 8 уровня вы можете в качестве быстрого действия сделаться невидимым на количество раундов в день, равное вашему уровню волшебника. Эти раунды необязательно должны идти подряд. В остальном эта способность работает как заклинание высшая невидимость.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "feat_extra_rage_power",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительные Силы Ярости",
+  "nameEn": "Extra rage power",
+  "parentSlug": null,
+  "order": 288,
+  "description": "Получите одну дополнительную силу ярости",
+  "body": "Вы открыли новую способность, которую можете использовать во время ярости.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая способность Сила ярости"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая способность Сила ярости.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете одну дополнительную силу ярости. Вы должны выполнить все предпосылки для этой силы ярости.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить *Дополнительную Силу Ярости* несколько раз.",
+      "sections": []
+    }
+  ]
+}

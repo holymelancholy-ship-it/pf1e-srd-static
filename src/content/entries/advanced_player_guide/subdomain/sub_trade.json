@@ -1,0 +1,48 @@
+{
+  "slug": "sub_trade",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Сделки",
+  "nameEn": "Trade",
+  "parentSlug": "dom_travel",
+  "order": 7653,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Абадар",
+      "Апсу",
+      "Барбатос",
+      "Кагнацо",
+      "Кофусачи",
+      "Кургесс",
+      "Нг",
+      "Роудрош",
+      "Ханспур"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_travel",
+        "title": "Сфера Путешествий",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Быстрые шаги](/entries/core_rulebook/class_feature/dom_travel_power_1) ([Сфера Путешествий](/entries/core_rulebook/domain/dom_travel)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - парящий диск, 5 - дальний перелет, 9 - врата.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "kobold_small",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Небольшой размер",
+  "nameEn": "Small",
+  "parentSlug": "kobold",
+  "order": 16,
+  "description": "",
+  "body": "Кобольды - существа небольшого размера, поэтому они получают +1 (размер) к КБ, +1 (размер) к атакам, -1 к МБМ и ЗБМ и +4 (размер) к проверкам Скрытности.",
+  "details": {},
+  "sections": []
+}

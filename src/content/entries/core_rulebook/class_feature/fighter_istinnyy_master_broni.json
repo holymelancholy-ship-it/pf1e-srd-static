@@ -1,0 +1,17 @@
+{
+  "slug": "fighter_istinnyy_master_broni",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Истинный мастер брони",
+  "nameEn": "Armor Mastery",
+  "parentSlug": "fighter",
+  "order": 23,
+  "description": "",
+  "body": "На 19 уровне у воина появляется СУ 5/-, когда он носит доспех или щит.",
+  "details": {
+    "featureOrder": 6,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

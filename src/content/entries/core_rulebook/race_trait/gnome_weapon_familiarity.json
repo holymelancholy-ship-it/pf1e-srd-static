@@ -1,0 +1,14 @@
+{
+  "slug": "gnome_weapon_familiarity",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Оружие гномов",
+  "nameEn": "Weapon Familiarity",
+  "parentSlug": "gnome",
+  "order": 23,
+  "description": "",
+  "body": "Любое оружие со словом «гномий» в наименовании относится к категории особого оружия для представителей этого народа.",
+  "details": {},
+  "sections": []
+}

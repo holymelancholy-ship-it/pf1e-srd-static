@@ -1,0 +1,48 @@
+{
+  "slug": "feat_extra_cantrips_or_orisons",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительные Фокусы Или Молитвы",
+  "nameEn": "Extra Cantrips Or Orisons",
+  "parentSlug": null,
+  "order": 289,
+  "description": "Получите 2 дополнительных фокуса или молитвы",
+  "body": "Вы мастер незначительных заклинаний.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Возможность использовать фокусы или молитвы"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Возможность использовать фокусы или молитвы.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Добавьте два фокуса к вашим известным фокусам или две молитвы к вашим молитвам.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете взять эту черту несколько раз. Каждый раз, когда вы делаете, добавьте два фокуса или две молитвы к вашим известным заклинаниям.",
+      "sections": []
+    }
+  ]
+}

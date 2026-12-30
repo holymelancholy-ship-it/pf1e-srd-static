@@ -1,0 +1,17 @@
+{
+  "slug": "dom_fire_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Устойчивость к огню",
+  "nameEn": "Fire Resistance",
+  "parentSlug": "dom_fire",
+  "order": 7540,
+  "description": "",
+  "body": "На 6 уровне у вас появляется устойчивость 10 к огню. Она возрастает до 20 на 12 уровне. На 20 уровне вы становитесь невосприимчивы к огню.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "sch_evocation_sgustok_energii_ps",
+  "book": "core_rulebook",
+  "entityType": "school_power",
+  "subtype": "Sp",
+  "title": "Сгусток энергии",
+  "nameEn": "Force Missile",
+  "parentSlug": "sch_evocation",
+  "order": 6958,
+  "description": "",
+  "body": "В качестве основного действия вы можете выпустить сгусток энергии, автоматически поражающий противника, подобно волшебной стреле. Сгусток энергии наносит 1d4 силового урона плюс урон от вашей способности магического напора. Вы можете применять эту способность 3 + модификатор вашего Интеллекта раз в день.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

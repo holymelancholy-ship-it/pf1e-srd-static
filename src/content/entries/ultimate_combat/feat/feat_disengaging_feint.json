@@ -1,0 +1,41 @@
+{
+  "slug": "feat_disengaging_feint",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Финт Выхода Из Боя",
+  "nameEn": "Disengaging Feint",
+  "parentSlug": null,
+  "order": 894,
+  "description": "Финт позволяет вам двигаться быстрее, не провоцируя внеочередных атак",
+  "body": "Вы можете обмануть противника и быстро отступить.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Финт+."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Финт+](/entries/core_rulebook/feat/feat_improved_feint).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Как основное действие, используйте Блеф, чтобы обмануть противника. Вместо того, чтобы лишить вашего противника положительного модификатора Ловкости к КБ, успешный финт позволяет вам передвигаться с вашей скоростью, не вызывая внеочередную атаку от противника, которого вы обманули, чтобы покинуть квадрат, в котором вы начинаете.",
+      "sections": []
+    }
+  ]
+}

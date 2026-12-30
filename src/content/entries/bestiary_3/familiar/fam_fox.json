@@ -1,0 +1,16 @@
+{
+  "slug": "fam_fox",
+  "book": "bestiary_3",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Лиса",
+  "nameEn": "Fox",
+  "parentSlug": null,
+  "order": 5917,
+  "description": "",
+  "body": "Хозяин получает +2 к проверкам Реакции",
+  "details": {
+    "masterBonus": "Хозяин получает +2 к проверкам Реакции"
+  },
+  "sections": []
+}

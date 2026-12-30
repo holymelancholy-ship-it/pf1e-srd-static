@@ -1,0 +1,17 @@
+{
+  "slug": "sch_fire",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Элементальные",
+  "title": "Школа огня",
+  "nameEn": "Fire",
+  "parentSlug": null,
+  "order": 6962,
+  "description": "Элементалист огня видит в окружающем его мире, элемент для сжигания, и может использовать этот огонь, чтобы уничтожить своих противников. Он также узнал, что огонь может очищать и защищать, если его правильно контролировать.",
+  "body": "",
+  "details": {
+    "schoolType": "elemental",
+    "schoolTypeName": "Элементальные"
+  },
+  "sections": []
+}

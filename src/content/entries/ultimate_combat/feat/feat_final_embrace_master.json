@@ -1,0 +1,41 @@
+{
+  "slug": "feat_final_embrace_master",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер Последнего Объятия",
+  "nameEn": "Final Embrace Master",
+  "parentSlug": "feat_final_embrace_horror",
+  "order": 450,
+  "description": "Ваша атака сдавливание наносит удвоенное количество кубиков урона",
+  "body": "Немногие существа могут пережить сокрушительный ужас вашего Последнего Объятия.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 17, Инт 3; нага, змеелюд или существа, которые имеют специальную атаку сдавливание; Последнее Объятие; Ужас Последнего Объятия; БМА +9."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 17, Инт 3; нага, змеелюд или существа, которые имеют специальную атаку сдавливание; [Последнее Объятие](/entries/ultimate_combat/feat/feat_final_embrace); [Ужас Последнего Объятия](/entries/ultimate_combat/feat/feat_final_embrace_horror); БМА +9.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Удвойте количество кубиков урона для вашей специальной атаки сдавливанием.",
+      "sections": []
+    }
+  ]
+}

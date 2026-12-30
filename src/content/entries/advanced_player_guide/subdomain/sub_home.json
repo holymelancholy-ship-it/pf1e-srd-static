@@ -1,0 +1,51 @@
+{
+  "slug": "sub_home",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Дома",
+  "nameEn": "Home",
+  "parentSlug": "dom_community",
+  "order": 7680,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Альсета",
+      "Бергельмир",
+      "Геншау",
+      "Дайкицу",
+      "Джиравиддайн",
+      "Дрета",
+      "Имбрекс",
+      "Кургесс",
+      "Фандарра",
+      "Финделадлара",
+      "Фольгрит",
+      "Эрастил"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_community",
+        "title": "Сфера Товарищества",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Единство](/entries/core_rulebook/class_feature/dom_community_power_2) ([Сфера Товарищества](/entries/core_rulebook/domain/dom_community)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - сигнал тревоги, 3 - сторожевая печать, 7 - охранные чары.",
+      "sections": []
+    }
+  ]
+}

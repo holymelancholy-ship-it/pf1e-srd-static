@@ -1,0 +1,41 @@
+{
+  "slug": "feat_fast_drinker",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрый Пьяница",
+  "nameEn": "Fast drinker",
+  "parentSlug": null,
+  "order": 178,
+  "description": "Пить как быстрое действие",
+  "body": "Вы быстро пьете спиртное, чтобы повысить Ци.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 18, Классовая способность Пьяный Ци"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 18, Классовая способность Пьяный Ци.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пить крепкий алкоголь, чтобы получить временную Ци, требует быстрого действя, а не основного.",
+      "sections": []
+    }
+  ]
+}

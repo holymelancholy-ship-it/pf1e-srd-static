@@ -1,0 +1,17 @@
+{
+  "slug": "bl_shadow_sec_9",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Обволакивающая Тьма",
+  "nameEn": "Enveloping Darkness",
+  "parentSlug": "bl_shadow",
+  "order": 8531,
+  "description": "",
+  "body": "На 15-м уровне вы можете создать область кромешной тьмы, которую вы сможете видеть без штрафа. Все существа, кроме вас, считаются опутанными в этой тьме, если не используют свободу движений или подобный эффект. Вы можете использовать эту способность один раз в день.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

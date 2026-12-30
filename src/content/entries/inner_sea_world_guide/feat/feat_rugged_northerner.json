@@ -1,0 +1,41 @@
+{
+  "slug": "feat_rugged_northerner",
+  "book": "inner_sea_world_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Закалённый северянин",
+  "nameEn": "Rugged Northerner",
+  "parentSlug": null,
+  "order": 318,
+  "description": "Уменьшены эффекты обморожения, переохлаждения и сильного холода",
+  "body": "Вы приспособились к суровым условиям, поскольку долго жили в холодном климате.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Джеймс Мэдрокс",
+        "isMain": true,
+        "alias": "https://vk.com/id538870181"
+      }
+    ],
+    "shortRequirements": "Вын 13, Выживание 1."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 13, Выживание 1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "лютый мороз вы воспринимаете как сильный холод, а сильный холод - как холодную погоду. Обычная холодная погода на вас не влияет. Кроме того, вы не испытываете эффектов утомления от обморожения и переохлаждения.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "rt_snayperskiy_glaz",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Снайперский Глаз",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9550,
+  "description": "",
+  "body": "Плут с этим приемом может применять урон Атаки Исподтишка от атак дальнего боя на противников в радиусе 30 футов, которые получают выгоду от укрытия. Противники с полным укрытием все еще неуязвимы к таким атакам.",
+  "details": {
+    "powerOrder": 50,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

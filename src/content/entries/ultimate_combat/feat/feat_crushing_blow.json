@@ -1,0 +1,41 @@
+{
+  "slug": "feat_crushing_blow",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Сокрушающий Удар",
+  "nameEn": "Crushing Blow",
+  "parentSlug": null,
+  "order": 787,
+  "description": "Шокирующий Кулак снижает КБ цели",
+  "body": "Ваше внимание позволяет вам разгромить оборону противника.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, Шокирующий Кулак."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Шокирующий Кулак](/entries/core_rulebook/feat/feat_stunning_fist).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете сделать попытку *Шокирующий Кулак* как действие полного хода. В случае успеха вместо оглушения цели вы уменьшаете КБ цели на величину, равную вашему модификатору Мудрости, на 1 минуту. Этот штраф не суммируется с другими штрафами, примененными из-за Сокрушающего Удара.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "gnome_ability_score_modifiers",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "+2 Выносливость, +2 Харизма, -2 Сила",
+  "nameEn": "+2 Constitution, +2 Charisma, –2 Strength",
+  "parentSlug": "gnome",
+  "order": 23,
+  "description": "",
+  "body": "Гномы физически слабы, но на удивление выносливы, а особый взгляд на мир делает их приятнее в общении.",
+  "details": {},
+  "sections": []
+}

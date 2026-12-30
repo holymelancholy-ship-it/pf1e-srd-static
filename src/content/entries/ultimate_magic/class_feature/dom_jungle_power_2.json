@@ -1,0 +1,17 @@
+{
+  "slug": "dom_jungle_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Чутье на ловушки",
+  "nameEn": "Note from Nethys",
+  "parentSlug": "dom_jungle",
+  "order": 7595,
+  "description": "",
+  "body": "На 3-м уровне вы получаете способность чутье на ловушки. Это идентично классовой способности плута. Ваш эффективный уровень плута равен вашему уровню друида с целью определения вашего бонуса чутья на ловушки. Бонусы чутья на ловушки суммируются из множества классов, с данной способностью.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

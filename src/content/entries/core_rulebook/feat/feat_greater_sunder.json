@@ -1,0 +1,34 @@
+{
+  "slug": "feat_greater_sunder",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разрушение++",
+  "nameEn": "Greater Sunder",
+  "parentSlug": "feat_improved_sunder",
+  "order": 705,
+  "description": "Лишний урон от разрушения приходится по врагу",
+  "body": "Разрушая оружие и доспехи противника, вы задеваете и его самого.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Разрушение+, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Разрушение+](/entries/core_rulebook/feat/feat_improved_sunder), [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), БМА +6, Сил 13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам маневра разрушения. Этот бонус складывается с полученным от черты *Разрушение+*. Если вы разрушили оружие, щит или доспех, любой лишний урон переносится на его владельца. Урон не переносится, если вы решили оставить предмет с одним пунктом прочности.",
+      "sections": []
+    }
+  ]
+}

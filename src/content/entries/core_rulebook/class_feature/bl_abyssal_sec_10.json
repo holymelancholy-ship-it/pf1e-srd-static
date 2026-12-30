@@ -1,0 +1,17 @@
+{
+  "slug": "bl_abyssal_sec_10",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Демоническая мощь",
+  "nameEn": "Demonic Might",
+  "parentSlug": "bl_abyssal",
+  "order": 8505,
+  "description": "",
+  "body": "На 20 уровне сила Бездны преисполняет вас. У вас появляется невосприимчивость к электричеству и яду, устойчивость 10 к кислоте, холоду и огню, а также телепатия, позволяющая вам общаться с любым существом, говорящим на каком-либо языке, в пределах 60 футов.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

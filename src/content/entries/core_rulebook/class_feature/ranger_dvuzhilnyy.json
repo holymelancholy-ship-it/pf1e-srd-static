@@ -1,0 +1,16 @@
+{
+  "slug": "ranger_dvuzhilnyy",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Двужильный",
+  "nameEn": "Endurance",
+  "parentSlug": "ranger",
+  "order": 30,
+  "description": "",
+  "body": "На 3 уровне следопыт получает черту Двужильный в качестве дополнительной.",
+  "details": {
+    "featureOrder": 6
+  },
+  "sections": []
+}

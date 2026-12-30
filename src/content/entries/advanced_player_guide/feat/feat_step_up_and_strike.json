@@ -1,0 +1,48 @@
+{
+  "slug": "feat_step_up_and_strike",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Шаг Вперед И Удар",
+  "nameEn": "Step up and strike",
+  "parentSlug": "feat_following_step",
+  "order": 916,
+  "description": "Проследуйте за соседним существом и атакуйте прерывающим действием",
+  "body": "Когда враг пытается уйти, вы можете следовать и атаковать.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Следующий Шаг, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Следующий Шаг](/entries/advanced_player_guide/feat/feat_following_step), [Преграда](/entries/core_rulebook/feat/feat_step_up), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы используете черты «*Преграда*» или «*Следующий Шаг*», чтобы следовать за соседним противником, вы также можете провести одну рукопашную атаку против этого противника с самым высоким базовым бонусом атаки. Эта атака считается одной из ваших внеочередных атак в раунде. Использование этой черты не учитывает количество действий, которые вы обычно можете выполнять в каждом раунде.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Обычно вы можете сделать только одно основное действие и один шаг в 5 футов каждый раунд.",
+      "sections": []
+    }
+  ]
+}

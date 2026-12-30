@@ -1,0 +1,17 @@
+{
+  "slug": "bl_shadow_sec_7",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Глаз Ночи",
+  "nameEn": "Nighteye",
+  "parentSlug": "bl_shadow",
+  "order": 8531,
+  "description": "",
+  "body": "На 3-м уровне вы получаете ночное зрение 30 футов. На 9-м уровне вы получаете ночное зрение 60 футов. Если вы уже обладаете ночным зрением, его радиус увеличивается на указанное расстояние.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

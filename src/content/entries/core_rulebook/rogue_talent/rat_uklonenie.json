@@ -1,0 +1,18 @@
+{
+  "slug": "rat_uklonenie",
+  "book": "core_rulebook",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Уклонение+",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9726,
+  "description": "",
+  "body": "Улучшение способности уклонение. Плут по-прежнему не получает урона в случае успешного прохождения испытания Реакции, а в случае провала получает только половину урона. Если плут беспомощен, уклонение+ не работает.",
+  "details": {
+    "powerOrder": 26,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

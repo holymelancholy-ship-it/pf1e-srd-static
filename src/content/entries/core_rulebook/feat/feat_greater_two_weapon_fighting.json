@@ -1,0 +1,34 @@
+{
+  "slug": "feat_greater_two_weapon_fighting",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Парное оружие++",
+  "nameEn": "Greater Two Weapon Fighting",
+  "parentSlug": "feat_improved_two_weapon_fighting",
+  "order": 586,
+  "description": "Вы способны трижды атаковать неведущей рукой",
+  "body": "Вы великолепно деретесь парным оружием.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Парное оружие+, Лвк 19, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 19, [Парное оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting), [Парное оружие+](/entries/core_rulebook/feat/feat_improved_two_weapon_fighting), БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете третью атаку в раунд оружием в неведущей руке, но со штрафом -10.",
+      "sections": []
+    }
+  ]
+}

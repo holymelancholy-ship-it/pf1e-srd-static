@@ -1,0 +1,18 @@
+{
+  "slug": "rp_totem_haosa_malyy",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Тотемные дары ярости",
+  "title": "Тотем Хаоса, Малый",
+  "nameEn": "Chaos Totem, Lesser",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 19,
+  "description": "",
+  "body": "Во время ярости варвар получает бонус отражения +1 к КБ против атак принципиальных существ и бонус сопротивляемости +1 на испытания против замешательства, безумия, полиморфа и эффектов с принципиальным дескриптором. Этот бонус увеличивается на +1 за каждый Тотем Хаоса, которым он обладает.",
+  "details": {
+    "powerOrder": 19,
+    "abilityType": "Su",
+    "powerGroup": "Chaos Totem"
+  },
+  "sections": []
+}

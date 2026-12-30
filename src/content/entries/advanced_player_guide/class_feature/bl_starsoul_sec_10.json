@@ -1,0 +1,17 @@
+{
+  "slug": "bl_starsoul_sec_10",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Звезднорожденный",
+  "nameEn": "Starborn",
+  "parentSlug": "bl_starsoul",
+  "order": 8509,
+  "description": "",
+  "body": "На 20-м уровне вы получаете невосприимчивость к холоду и слепоте, и вы можете прекрасно видеть в естественной или магической тьме. Кроме того, вы получаете быстрое лечение 1, когда вы находитесь на улице ночью.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

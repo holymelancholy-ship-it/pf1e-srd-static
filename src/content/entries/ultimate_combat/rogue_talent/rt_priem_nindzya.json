@@ -1,0 +1,18 @@
+{
+  "slug": "rt_priem_nindzya",
+  "book": "ultimate_combat",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Прием Ниндзя",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9542,
+  "description": "",
+  "body": "Плут с этим приемом может выбрать приемы из списка ниндзя. Плут может выбирать, но не может использовать приемы, требующие очки ци, если у него нет запаса ци. Плут может брать этот прием более одного раза. Плут не может выбрать прием ниндзя с тем же названием, что и воровской прием.",
+  "details": {
+    "powerOrder": 42,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

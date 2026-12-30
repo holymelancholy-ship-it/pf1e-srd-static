@@ -1,0 +1,48 @@
+{
+  "slug": "feat_armor_proficiency_medium",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Ношение средней брони",
+  "nameEn": "Armor Proficiency Medium",
+  "parentSlug": "feat_armor_proficiency_light",
+  "order": 522,
+  "description": "Вы не получаете штрафов к атакам в средней броне",
+  "body": "Вы хорошо умеете двигаться в средних доспехах.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Ношение легкой брони"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Ношение легкой брони](/entries/core_rulebook/feat/feat_armor_proficiency_light).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы облачены в доспех, который умеете носить, штраф за доспех применяется только к проверкам навыков, связанных с Силой и Ловкостью.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Если персонаж облачен в доспех, носить который не умеет, штраф за доспехи налагается на все атаки и навыки, для применения которых нужно двигаться.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Варвары, воины, друиды, жрецы, паладины и следопыты имеют на старте черту *Ношение средней брони*. Им не нужно брать ее отдельно.",
+      "sections": []
+    }
+  ]
+}

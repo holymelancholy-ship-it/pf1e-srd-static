@@ -1,0 +1,17 @@
+{
+  "slug": "sch_transmutation_telekineticheskiy_udar_ps",
+  "book": "core_rulebook",
+  "entityType": "school_power",
+  "subtype": "Sp",
+  "title": "Телекинетический удар",
+  "nameEn": "Telekinetic Fist",
+  "parentSlug": "sch_transmutation",
+  "order": 6955,
+  "description": "",
+  "body": "В качестве основного действия вы можете нанести удар телекинезом по любому противнику в радиусе 30 футов от вас. Совершив дистанционную атаку касанием, вы наносит е 1d4 дробящего урона + 1 за каждые два ваших уровня волшебника. Вы можете применять эту способность 3 + модификатор вашего Интеллекта раз в день.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

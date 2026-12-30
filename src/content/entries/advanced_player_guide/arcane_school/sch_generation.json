@@ -1,0 +1,32 @@
+{
+  "slug": "sch_generation",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа поколений",
+  "nameEn": "Generation",
+  "parentSlug": null,
+  "order": 6971,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Разрушение](/entries/core_rulebook/arcane_school/sch_evocation).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют [Магический напор](/entries/core_rulebook/school_power/sch_evocation_magicheskiy_napor_sv) и [Сгусток энергии](/entries/core_rulebook/school_power/sch_evocation_sgustok_energii_ps) способности школы Разрушения.",
+      "sections": []
+    }
+  ]
+}

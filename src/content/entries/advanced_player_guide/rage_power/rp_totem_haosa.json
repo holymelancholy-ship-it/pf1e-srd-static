@@ -1,0 +1,18 @@
+{
+  "slug": "rp_totem_haosa",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Тотемные дары ярости",
+  "title": "Тотем Хаоса",
+  "nameEn": "Chaos Totem",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 20,
+  "description": "",
+  "body": "Во время ярости тело варвара наполняется хаосом. Он получает бонус +4 к проверкам Изворотливости и имеет 25% шанс игнорировать дополнительный урон от критических ударов и скрытых атак. У варвара должен быть тотем Малый Тотем Хаоса, чтобы выбрать этот дар. Варвар должен быть как минимум 6-го уровня, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 20,
+    "abilityType": "Su",
+    "powerGroup": "Chaos Totem"
+  },
+  "sections": []
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "rp_totem_zver",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Тотемные дары ярости",
+  "title": "Тотем-Зверь",
+  "nameEn": "Beast Totem",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 11,
+  "description": "",
+  "body": "В ярости варвар получает +1 бонус к естественной броне. Этот бонус увеличивается на +1 за каждые четыре уровня варвара. У Варвара должен быть изучен навык Малый Тотем-Зверь, чтобы выбрать этот дар ярости. Варвар должен быть по крайней мере 6-го уровня, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 11,
+    "abilityType": "Su",
+    "powerGroup": "Beast Totem"
+  },
+  "sections": []
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "rp_vdohnovlyayuschaya_svirepost",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Вдохновляющая Свирепость",
+  "nameEn": "Inspiring Ferocity",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 8,
+  "description": "",
+  "body": "Во время ярости варвар может использовать действие перемещения, чтобы передать свой бонус безрассудства всем готовым союзникам, находящимся в пределах 30 футов, на количество раундов, равное его модификатору Харизмы (минимум 1). Варвар должен иметь дар Безрассудство, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 8,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

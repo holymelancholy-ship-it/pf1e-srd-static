@@ -1,0 +1,41 @@
+{
+  "slug": "feat_sin_seer",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Грех Провидца",
+  "nameEn": "Sin Seer",
+  "parentSlug": null,
+  "order": 238,
+  "description": "Получите способность обнаружения зла",
+  "body": "В отличие от других, которые дали клятву бороться против нежити, ваше восприятие нежити не делится на добро и зло.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта паладина Обнаружение нежити"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта паладина Обнаружение нежити.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете *определение мировоззрения (зло)* как классовую черту. Вы можете использовать ее или классовую черту Обнаружение Нежити, но не одновременно.",
+      "sections": []
+    }
+  ]
+}

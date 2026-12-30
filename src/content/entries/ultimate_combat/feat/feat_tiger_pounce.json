@@ -1,0 +1,41 @@
+{
+  "slug": "feat_tiger_pounce",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Выпад Тигра",
+  "nameEn": "Tiger Pounce",
+  "parentSlug": "feat_tiger_claws",
+  "order": 219,
+  "description": "Может применить штраф от Сокрушительного Удара КБ",
+  "body": "Ваши безоружные удары так же точны, как и мощны, но они оставляют вас открытыми.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, Сокрушительный Удар, Когти Тигра, Стиль Тигра, БМА +9 или монах 8-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Сокрушительный Удар](/entries/core_rulebook/feat/feat_power_attack), [Когти Тигра](/entries/ultimate_combat/feat/feat_tiger_claws), [Стиль Тигра](/entries/ultimate_combat/feat/feat_tiger_style), БМА +9 или монах 8-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании черты *Стиль Тигра* вы можете применять штраф от *Сокрушительного Удара* к вашему КБ вместо бросков атаки. Кроме того, один раз за раунд в качестве быстрого действия вы можете перемещаться на половину вашей скорости ближе к цели, которую вы ударили невооруженным ударом или совершили успешный боевой маневр против нее в этом или в прошлом ходу.",
+      "sections": []
+    }
+  ]
+}

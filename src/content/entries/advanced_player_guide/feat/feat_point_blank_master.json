@@ -1,0 +1,55 @@
+{
+  "slug": "feat_point_blank_master",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер стрельбы в упор",
+  "nameEn": "Point blank master",
+  "parentSlug": null,
+  "order": 453,
+  "description": "Не провоцируйте внеочередные атаки, стреляя из одного оружия дальнего боя",
+  "body": "Вы искусны в стрельбе из оружия дальнего боя в ближнем бою.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Привычное Оружие (дальнее)"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Привычное оружие](/entries/core_rulebook/feat/feat_weapon_specialization) дальнего боя.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите один тип оружия дальнего боя. Вы не провоцируете внеочередные атаки при стрельбе из выбранного оружия, когда вам угрожают.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Использование оружия дальнего боя под угрозой провоцирует внеочередной атаки.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Начиная с 6-го уровня, следопыт с боевым стилем стрельбы из лука может выбрать *Мастер Стрельбы В Упор* в качестве черты боевого стиля, но он должен иметь *Уверенное Владение оружием* вместо *Привычное Оружие* в выбранном оружии.",
+      "sections": []
+    }
+  ]
+}

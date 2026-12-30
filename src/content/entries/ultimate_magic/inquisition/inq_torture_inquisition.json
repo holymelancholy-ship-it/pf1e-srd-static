@@ -1,0 +1,21 @@
+{
+  "slug": "inq_torture_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Дознания",
+  "nameEn": "Torture Inquisition",
+  "parentSlug": null,
+  "order": 8112,
+  "description": "Только через боль правда и справедливость могут выйти на поверхность. И если это не сработает, по крайней мере, вы использовали Божественную месть.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Асмодей",
+      "Зон-Кутон",
+      "Калистрия",
+      "Норгорбер"
+    ]
+  },
+  "sections": []
+}

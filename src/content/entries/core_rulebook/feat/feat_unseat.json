@@ -1,0 +1,34 @@
+{
+  "slug": "feat_unseat",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Выбивание из седла",
+  "nameEn": "Unseat",
+  "parentSlug": "feat_mounted_combat",
+  "order": 214,
+  "description": "Выбивание противника из седла",
+  "body": "Вы умеете выбивать противников из седла.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Таран+, Бой верхом"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, Верховая езда 1 пункт, [Бой верхом](/entries/core_rulebook/feat/feat_mounted_combat), [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), [Таран+](/entries/core_rulebook/feat/feat_improved_bull_rush), БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Этот прием работает, когда вы успешно атакуете с разбега, верхом и с кавалерийской пикой. Если тот, в кого вы попали, тоже верхом, вы в дополнение к обычному урону немедленно предпринимаете дополнительную попытку тарана. При успехе противник вьлетает из седла и приземляется, распластавшись, рядом со своим скакуном на противоположной от вас стороне.",
+      "sections": []
+    }
+  ]
+}

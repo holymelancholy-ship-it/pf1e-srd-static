@@ -1,0 +1,35 @@
+{
+  "slug": "feat_critical_focus",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Критическая точность",
+  "nameEn": "Critical Focus",
+  "parentSlug": null,
+  "order": 385,
+  "description": "+4 к подтверждению критических ударов",
+  "body": "Вы умеете бить в уязвимые места.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Критическая"
+    ],
+    "shortRequirements": "БМА +9"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "БМА +9.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +4 (ситуативный) ко всем попыткам подтверждения критических ударов.",
+      "sections": []
+    }
+  ]
+}

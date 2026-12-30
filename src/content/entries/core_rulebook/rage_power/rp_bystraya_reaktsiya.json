@@ -1,0 +1,18 @@
+{
+  "slug": "rp_bystraya_reaktsiya",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Быстрая реакция",
+  "nameEn": "Quick Reflexes",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 7,
+  "description": "",
+  "body": "В ярости варвар может совершать одну дополнительную внеочередную атаку в раунд.",
+  "details": {
+    "powerOrder": 7,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

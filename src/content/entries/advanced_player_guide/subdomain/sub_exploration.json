@@ -1,0 +1,61 @@
+{
+  "slug": "sub_exploration",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Исследования",
+  "nameEn": "Exploration",
+  "parentSlug": "dom_travel",
+  "order": 7652,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Апсу",
+      "Граф Ранальк",
+      "Дезна",
+      "Джайдз",
+      "Дрангвит",
+      "Золс",
+      "Йог-Сотот",
+      "Кайден Кайлин",
+      "Келизандри",
+      "Келтеальд",
+      "Киндиоватос",
+      "Кофусачи",
+      "Нг",
+      "Рангинори",
+      "Сан Вуконг",
+      "Синашакти",
+      "Сокотбенот",
+      "Толк",
+      "Фолька",
+      "Ханспур",
+      "Эгирран",
+      "Элигос"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_travel",
+        "title": "Сфера Путешествий",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Быстрые шаги](/entries/core_rulebook/class_feature/dom_travel_power_1) ([Сфера Путешествий](/entries/core_rulebook/domain/dom_travel)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - поспешное отступление, 4 - поиск существа, 9 - поиск существа.",
+      "sections": []
+    }
+  ]
+}

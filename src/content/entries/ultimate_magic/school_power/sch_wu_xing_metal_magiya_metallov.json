@@ -1,0 +1,16 @@
+{
+  "slug": "sch_wu_xing_metal_magiya_metallov",
+  "book": "ultimate_magic",
+  "entityType": "school_power",
+  "subtype": "",
+  "title": "Магия Металлов",
+  "nameEn": "Metal Magic",
+  "parentSlug": "sch_wu_xing_metal",
+  "order": 6956,
+  "description": "",
+  "body": "На 1-м уровне добавьте следующие заклинания в список заклинаний волшебника в указанном круге заклинания: 3 - ледяной металл, раскаленный металл, 5 - ржавящее прикосновение, 9 - отталкивание камня и металла.",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

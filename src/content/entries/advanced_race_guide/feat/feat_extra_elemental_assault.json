@@ -1,0 +1,41 @@
+{
+  "slug": "feat_extra_elemental_assault",
+  "book": "advanced_race_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительная стихийная атака",
+  "nameEn": "Extra Elemental Assault",
+  "parentSlug": null,
+  "order": 273,
+  "description": "Стихийная атака длится ещё 2 раунда в день.",
+  "body": "Вы открыли бо́льшую силу стихий.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Сули"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сули",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Ваша способность стихийная атака длится ещё 2 раунда в день.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете брать эту черту несколько раз. Её эффекты складываются.",
+      "sections": []
+    }
+  ]
+}

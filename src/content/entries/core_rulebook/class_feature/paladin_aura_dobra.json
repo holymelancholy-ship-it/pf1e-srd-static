@@ -1,0 +1,17 @@
+{
+  "slug": "paladin_aura_dobra",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Аура добра",
+  "nameEn": "Aura of Good",
+  "parentSlug": "paladin",
+  "order": 28,
+  "description": "",
+  "body": "Сила ауры добра, исходящая от паладина (см. заклинание определение мировоззрения: добро), равна его уровню паладина.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

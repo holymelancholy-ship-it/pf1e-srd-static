@@ -1,0 +1,48 @@
+{
+  "slug": "feat_master_siege_engineer",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер-Осадный Инженер",
+  "nameEn": "Master Siege Engineer",
+  "parentSlug": "feat_siege_engineer",
+  "order": 457,
+  "description": "Экипаж может заряжать осадную машину как сопутствующее действие",
+  "body": "Вы значительно быстрее заряжаете осадную машину, а также лучше стреляете.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Осадный Инженер, Знание (инженерное дело) 10 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Осадный Инженер](/entries/ultimate_combat/feat/feat_siege_engineer), Знание (инженерное дело) 10 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы возглавляете экипаж осадного оружия, ваш экипаж может использовать сопутствующие действия для зарядки осадного оружия. Когда вы проводите действия по наведению осадного оружия, вы и ваша команда можете использовать сопутствующие действия вместо действия полного хода для прицеливания из осадного оружия.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Действие полного хода требуется для зарядки и прицеливания осадных орудий.",
+      "sections": []
+    }
+  ]
+}

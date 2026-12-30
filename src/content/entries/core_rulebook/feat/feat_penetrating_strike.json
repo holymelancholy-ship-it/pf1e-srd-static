@@ -1,0 +1,34 @@
+{
+  "slug": "feat_penetrating_strike",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Пронзающий удар",
+  "nameEn": "Penetrating Strike",
+  "parentSlug": "feat_weapon_focus",
+  "order": 671,
+  "description": "Вы игнорируете 5 пунктов СУ",
+  "body": "Ваши атаки преодолевают защиту некоторых существ.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Уверенное владение оружием, 12 уровень воина"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Уверенное владение оружием](/entries/core_rulebook/feat/feat_weapon_focus), БМА +1, 12 уровень воина, Обращение с оружием.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Ваши атаки оружием, для которого вы взяли черту *Уверенное владение оружием*, игнорируют до 5 пунктов СУ. Это не распространяется на СУ без типа (такого, как СУ 10/-).",
+      "sections": []
+    }
+  ]
+}

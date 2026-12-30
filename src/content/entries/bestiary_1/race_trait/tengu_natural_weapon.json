@@ -1,0 +1,14 @@
+{
+  "slug": "tengu_natural_weapon",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Естественное оружие",
+  "nameEn": "Natural Weapon",
+  "parentSlug": "tengu",
+  "order": 21,
+  "description": "",
+  "body": "Тэнгу могут атаковать противника укусом, нанося 1d3 урона при попадании. Это основная атака либо вспомогательная, если тэнгу вооружён рукотворным оружием.",
+  "details": {},
+  "sections": []
+}

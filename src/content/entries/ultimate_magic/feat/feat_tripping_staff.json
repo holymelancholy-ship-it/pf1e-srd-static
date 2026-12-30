@@ -1,0 +1,48 @@
+{
+  "slug": "feat_tripping_staff",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Сбивающий Посох",
+  "nameEn": "Tripping Staff",
+  "parentSlug": null,
+  "order": 736,
+  "description": "Рассматривайте боевой посох как оружие, имеющее свойство сбивающее",
+  "body": "Вы можете сбивать с ног своим боевым посохом",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Сбивание С Ног+, Уверенное Владение Оружием (боевой посох), БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Интеллект 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Сбивание С Ног+](/entries/core_rulebook/feat/feat_improved_trip), [Уверенное Владение Оружием](/entries/core_rulebook/feat/feat_weapon_focus) (боевой посох), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы обращаетесь с боевым посохом, как будто у него есть свойство сбивающее.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Если вы маг с архетипом маг с посохом, вы можете использовать Удар Заклинания в любом боевом маневре, который вы совершаете с посохом.",
+      "sections": []
+    }
+  ]
+}

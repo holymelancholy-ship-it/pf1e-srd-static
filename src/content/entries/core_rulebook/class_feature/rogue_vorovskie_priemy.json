@@ -1,0 +1,16 @@
+{
+  "slug": "rogue_vorovskie_priemy",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Воровские приемы",
+  "nameEn": "Rogue Talents",
+  "parentSlug": "rogue",
+  "order": 29,
+  "description": "",
+  "body": "Помеченные звездочкой приемы усиливают плутовские атаки исподтишка. Только один из них может применяться к любой конкретной атаке, и выбор надо делать до ее совершения.",
+  "details": {
+    "featureOrder": 5
+  },
+  "sections": []
+}

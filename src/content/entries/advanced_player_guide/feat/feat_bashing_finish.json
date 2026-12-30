@@ -1,0 +1,41 @@
+{
+  "slug": "feat_bashing_finish",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Финишный Удар",
+  "nameEn": "Bashing finish",
+  "parentSlug": null,
+  "order": 893,
+  "description": "Совершите удар щитом свободным действием после критического удара",
+  "body": "Вы сопровождаете все мощные удары вашего оружия с ударом своего щита.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Щита, Парное Оружие, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Удар щитом+](/entries/core_rulebook/feat/feat_improved_shield_bash), [Мастер щита](/entries/core_rulebook/feat/feat_shield_master), [Парное оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting), БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы наносите критический удар оружием ближнего боя, вы можете наносить удар щитом по той же цели, используя тот же бонус, что и свободное действие.",
+      "sections": []
+    }
+  ]
+}

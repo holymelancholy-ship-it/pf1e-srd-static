@@ -1,0 +1,41 @@
+{
+  "slug": "feat_missile_shield",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Отбивая Щитом",
+  "nameEn": "Missile shield",
+  "parentSlug": null,
+  "order": 568,
+  "description": "Отражайте одну дальнюю атаку за раунд щитом",
+  "body": "Вы умеете отражать дальние атаки своим щитом.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, Уверенное Владение Щитом"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Уверенное владение щитом](/entries/core_rulebook/feat/feat_shield_focus).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Для использования этой черты вы должны использовать легкий, тяжелый или башенный щит. Один раз за раунд, когда вас обычно атакуют оружием дальнего боя (не включая эффекты заклинаний, естественные атаки или массивное оружие дальнего боя), вы можете отклонять его, чтобы не получать урон, как если бы у вас была черта *Отбивание стрел*. Вы должны быть осведомлены об атаке и не бояться.",
+      "sections": []
+    }
+  ]
+}

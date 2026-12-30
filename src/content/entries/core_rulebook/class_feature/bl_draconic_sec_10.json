@@ -1,0 +1,17 @@
+{
+  "slug": "bl_draconic_sec_10",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Мощь змея",
+  "nameEn": "Power of Wyrms",
+  "parentSlug": "bl_draconic",
+  "order": 8506,
+  "description": "",
+  "body": "На 20 уровне ваше драконье наследие проявляется в полной мере. Вы получаете слепое чутье (60 футов), невосприимчивость к параличу, сну и урону от стихии, соответствующей вашему виду дракона.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "feat_greater_dirty_trick",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Грязный Трюк++",
+  "nameEn": "Greater dirty trick",
+  "parentSlug": "feat_improved_dirty_trick",
+  "order": 244,
+  "description": "Штраф за грязный трюк длится 1d4 раунда",
+  "body": "Когда вы делаете грязный трюк, вы серьезно мешаете своему врагу.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Грязный Трюк+, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Интеллект 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Грязный Трюк+](/entries/advanced_player_guide/feat/feat_improved_dirty_trick), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +2 к проверкам, сделанным для попытки грязного трюка. Этот бонус складывается с бонусом, предоставленным *Грязным Трюком+*. Всякий раз, когда вы успешно выполняете грязный трюк, штраф длится 1d4 раунда, плюс 1 раунд за каждые 5 пунктов, на которые ваша атака превышает ЗБМ цели. Кроме того, удаление условия требует от цели проведения основного действия.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Условие, налагаемое грязным трюком, длится 1 раунд плюс 1 раунд на каждые 5 пунктов, на которые ваша атака превышает ЗБМ цели. Удаление условия требует, чтобы цель потратила действие перемещения.",
+      "sections": []
+    }
+  ]
+}

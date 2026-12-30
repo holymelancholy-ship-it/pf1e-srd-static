@@ -1,0 +1,14 @@
+{
+  "slug": "duergar_ability_score_modifiers",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "+2 Выносливость, +2 Мудрость, -4 Харизма",
+  "nameEn": "Ability Score Modifiers",
+  "parentSlug": "duergar",
+  "order": 14,
+  "description": "",
+  "body": "Двергары крепки и наблюдательны, но упрямы и воинственны.",
+  "details": {},
+  "sections": []
+}

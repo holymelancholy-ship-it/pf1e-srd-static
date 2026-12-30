@@ -1,0 +1,41 @@
+{
+  "slug": "feat_hammer_the_gap",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Пробивать Брешь",
+  "nameEn": "Hammer The Gap",
+  "parentSlug": null,
+  "order": 659,
+  "description": "При полной атаке каждый удар по одному и тому же противнику наносит дополнительный урон",
+  "body": "Вы неоднократно наносите удары по одному и тому же месту, нанося все больший урон.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "БМА 6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "БМА 6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы совершаете действие полной атаки, каждый последующий удар по одному и тому же противнику наносит дополнительный урон, равный количеству предыдущих последовательных ударов по этому противнику в этом ходу. Этот урон умножается при критическом попадании.",
+      "sections": []
+    }
+  ]
+}

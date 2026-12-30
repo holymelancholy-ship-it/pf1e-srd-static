@@ -1,0 +1,17 @@
+{
+  "slug": "inq_torture_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Критическая Точность",
+  "nameEn": "Critical Precision",
+  "parentSlug": "inq_torture_inquisition",
+  "order": 8112,
+  "description": "",
+  "body": "На 8-м уровне, когда вы бросаете критическую угрозу, вы можете потратить одно использование Прикосновения Мучителя, чтобы добавить +4 к вашему критическому броску подтверждения. Это не складывается с Критическая Точность.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

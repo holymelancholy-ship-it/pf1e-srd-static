@@ -1,0 +1,15 @@
+{
+  "slug": "core_rulebook",
+  "title": "Основная книга правил",
+  "engTitle": "Core Rulebook",
+  "abbr": "CR",
+  "group": "core",
+  "year": 2009,
+  "sectionOrder": [
+    "Введение",
+    "Народы",
+    "Классы",
+    "Навыки",
+    "Ð§ÐµрÑÑ"
+  ]
+}

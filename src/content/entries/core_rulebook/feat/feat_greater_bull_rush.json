@@ -1,0 +1,41 @@
+{
+  "slug": "feat_greater_bull_rush",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Таран++",
+  "nameEn": "Greater Bull Rush",
+  "parentSlug": "feat_improved_bull_rush",
+  "order": 841,
+  "description": "Враги, которых вы тараните, провоцируют внеочередные атаки",
+  "body": "Когда вы тараните противника, он открывается для внеочередных атак.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Таран+, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Таран+](/entries/core_rulebook/feat/feat_improved_bull_rush), [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), БМА +6, Сил 13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам маневра тарана. Этот бонус складывается с полученным от черты *Таран+*. Когда протараненный противник отлетает, его передвижение открывает его для внеочередных атак ваших союзников (но не ваших атак).",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Существа, отлетевшие при таране, не провоцируют внеочередных атак.",
+      "sections": []
+    }
+  ]
+}

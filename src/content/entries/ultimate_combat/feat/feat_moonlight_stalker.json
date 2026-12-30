@@ -1,0 +1,41 @@
+{
+  "slug": "feat_moonlight_stalker",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Лунный Охотник",
+  "nameEn": "Moonlight Stalker",
+  "parentSlug": null,
+  "order": 420,
+  "description": "Получите +2 к броскам урона и атаки, когда вы скрываетесь от врага",
+  "body": "Вы новичок при использовании теней, чтобы скрыть свои атаки.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Бой Вслепую, Защитная Стойка, Блеф 3 ранга, особенность народа ночное зрение или сумеречное зрение."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Бой Вслепую](/entries/core_rulebook/feat/feat_blind_fight), [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), Блеф 3 ранга, особенность народа ночное зрение или сумеречное зрение.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока вы невидимы для оппонента, вы получаете бонус +2 к атаке и броскам урона против этого противника.",
+      "sections": []
+    }
+  ]
+}

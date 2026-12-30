@@ -1,0 +1,50 @@
+{
+  "slug": "sub_resurrection",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Воскрешения",
+  "nameEn": "Resurrection",
+  "parentSlug": "dom_healing",
+  "order": 7628,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Вильдейс",
+      "Даленидра",
+      "Иммонхиэль",
+      "Корада",
+      "Лоркан",
+      "Милани",
+      "Осолмыр",
+      "Саренрэй",
+      "Фаразма",
+      "Ци Чжун",
+      "Шей"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_healing",
+        "title": "Сфера Лечения",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Благословение целителя](/entries/core_rulebook/class_feature/dom_healing_power_2) ([Сфера Лечения](/entries/core_rulebook/domain/dom_healing)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "5 - возвращение к жизни, 7 - воскрешение, 9 - истинное воскрешение.",
+      "sections": []
+    }
+  ]
+}

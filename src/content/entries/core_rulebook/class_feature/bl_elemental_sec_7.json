@@ -1,0 +1,17 @@
+{
+  "slug": "bl_elemental_sec_7",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Устойчивость к стихии",
+  "nameEn": "Elemental Resistance",
+  "parentSlug": "bl_elemental",
+  "order": 8529,
+  "description": "",
+  "body": "На 3 уровне вы получаете устойчивость 10 к своему виду стихии. На 9 уровне эта устойчивость увеличивается до 20.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

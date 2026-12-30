@@ -1,0 +1,17 @@
+{
+  "slug": "rp_razrushitel_zaklinaniy",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Разрушитель Заклинаний",
+  "nameEn": "Spellbreaker",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 57,
+  "description": "",
+  "body": "Во время ярости варвар получает Разрушитель заклинаний в качестве дополнительной черты. Варвар должен иметь дар ярости Помеха для заклинаний и быть как минимум 12-м уровнем, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 57,
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

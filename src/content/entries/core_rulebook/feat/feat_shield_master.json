@@ -1,0 +1,34 @@
+{
+  "slug": "feat_shield_master",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер щита",
+  "nameEn": "Shield Master",
+  "parentSlug": "feat_shield_slam",
+  "order": 455,
+  "description": "Нет штрафов за бой парным оружием при атаке щитом",
+  "body": "Вы великолепно деретесь щитом.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Таран щитом, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Удар щитом+](/entries/core_rulebook/feat/feat_improved_shield_bash), [Обращение со щитом](/entries/core_rulebook/feat/feat_shield_proficiency), [Таран щитом](/entries/core_rulebook/feat/feat_shield_slam), [Парное оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting), БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы не получаете никаких штрафов на атаки щитом, если у вас в другой руке оружие. Вы добавляете свой бонус усиления от щита к атакам щитом и урону, как если бы это был бонус усиления оружия.",
+      "sections": []
+    }
+  ]
+}

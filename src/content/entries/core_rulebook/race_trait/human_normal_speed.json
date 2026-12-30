@@ -1,0 +1,14 @@
+{
+  "slug": "human_normal_speed",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Нормальная скорость",
+  "nameEn": "Normal Speed",
+  "parentSlug": "human",
+  "order": 25,
+  "description": "",
+  "body": "Базовая скорость людей - 30 футов.",
+  "details": {},
+  "sections": []
+}

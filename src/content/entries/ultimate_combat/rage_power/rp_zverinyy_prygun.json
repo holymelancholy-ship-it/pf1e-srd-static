@@ -1,0 +1,18 @@
+{
+  "slug": "rp_zverinyy_prygun",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Звериный Прыгун",
+  "nameEn": "Bestial Leaper",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 18,
+  "description": "",
+  "body": "Во время ярости варвар может предпринять сопутствующее действие, чтобы двигаться, и может совершить свое обычное основное действие в любой точке во время движения. Варвар должен иметь дар ярости Бешеный Прыгун и быть как минимум на 6-м уровне, прежде чем выбирать этот дар ярости.",
+  "details": {
+    "powerOrder": 18,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

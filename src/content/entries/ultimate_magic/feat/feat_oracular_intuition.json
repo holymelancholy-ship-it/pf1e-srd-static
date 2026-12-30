@@ -1,0 +1,41 @@
+{
+  "slug": "feat_oracular_intuition",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Пророческая Интуиция",
+  "nameEn": "Oracular Intuition",
+  "parentSlug": null,
+  "order": 675,
+  "description": "Получите бонусы к Проницательности и Колдовству для определения свойств волшебного предмета",
+  "body": "Вы очень чувствительны к магии и изменениям в поведении человека.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Таинство"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Таинство.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 бонус на проверки Проницательности и Колдовства. Если у вас есть 10 или более рангов в одном из этих умений, бонус увеличивается до +4 за это умение.",
+      "sections": []
+    }
+  ]
+}

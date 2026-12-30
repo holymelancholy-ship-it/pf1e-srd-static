@@ -1,0 +1,41 @@
+{
+  "slug": "feat_haunted_gnome_shroud",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Покров Призрачного Гнома",
+  "nameEn": "Haunted Gnome Shroud",
+  "parentSlug": "feat_haunted_gnome_assault",
+  "order": 615,
+  "description": "Получите дополнительное использование магии гномов",
+  "body": "Ваш иллюзорный облик расширяется, что затрудняет точное определение вашего местоположения.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Хар 13, особенность народа гномья магия, Призрачный гном, Нападение Призрачного Гнома, Знание (магия) 6 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Хар 13, особенность народа гномья магия, [Призрачный гном](/entries/ultimate_combat/feat/feat_haunted_gnome), [Нападение Призрачного Гнома](/entries/ultimate_combat/feat/feat_haunted_gnome_assault), Знание (магия) 6 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете одно дополнительное независимое использование своей магии гномов, подобное тому, которое дает *Нападение Призрачного Гнома*. Кроме того, пока вы находитесь под влиянием *аспекта призрачной феи*, вас также плохо видно (20% вероятность промаха из-за плохой видимости) оппоненту, пока тот не нанесет вам урон.",
+      "sections": []
+    }
+  ]
+}

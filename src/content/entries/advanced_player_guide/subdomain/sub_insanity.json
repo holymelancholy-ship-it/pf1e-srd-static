@@ -1,0 +1,59 @@
+{
+  "slug": "sub_insanity",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Психоза",
+  "nameEn": "Insanity",
+  "parentSlug": "dom_madness",
+  "order": 7602,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Аджидс",
+      "Азатот",
+      "Аличино",
+      "Гиронна",
+      "Гротус",
+      "Калкабрина",
+      "Ктулху",
+      "Лайватиниэль",
+      "Ламашту",
+      "Осе",
+      "Осолмыр",
+      "Пириас",
+      "Потерянный Принц",
+      "Сивана",
+      "Трелмариксиан",
+      "Цукиё",
+      "Чукаро",
+      "Шиваска",
+      "Шика",
+      "Экео"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_madness",
+        "title": "Сфера Безумия",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Безумное видение](/entries/core_rulebook/class_feature/dom_madness_power_1) ([Сфера Безумия](/entries/core_rulebook/domain/dom_madness)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "4 - помешательство, 6 - помешательство.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_cockatrice_strike",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Окаменяющий Удар",
+  "nameEn": "Cockatrice strike",
+  "parentSlug": null,
+  "order": 550,
+  "description": "Превратите цель в камень критическим попаданием",
+  "body": "Одним ударом вы превращаете Плоть В Камень.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Гнев Медузы, БМА +14"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер кулачного боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Кулак горгоны](/entries/core_rulebook/feat/feat_gorgons_fist), [Гнев медузы](/entries/core_rulebook/feat/feat_nedusas_wrath), БМА +14.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве полного хода вы можете нанести одиночный безоружный удар по врагу, ошеломленному, парализованному, пораженному, оглушенному или без сознания. Если эта атака является критическим ударом, цель окаменевает, если она не преуспеет в проверке Стойкости со СЛ 10 + 1/2 вашего уровня персонажа + ваш модификатор Мудрости. Это сверхъестественный эффект полиморфа.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_death_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Объятие смерти",
+  "nameEn": "Death's Embrace",
+  "parentSlug": "dom_death",
+  "order": 7569,
+  "description": "",
+  "body": "Начиная с 8 уровня негативная энергия лечит вас, а не наносит урон. Если проведение негативной энергии предназначено для исцеления нежити, вы восстанавливаете столько же потерянных ПЗ, сколько и нежить в области действия эффекта.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

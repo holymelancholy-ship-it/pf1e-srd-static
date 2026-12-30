@@ -1,0 +1,14 @@
+{
+  "slug": "drow_noble_ability_score_modifiers",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "+4 Ловкость, +2 Интеллект, +2 Мудрость, +2 Харизма, -2 Выносливость",
+  "nameEn": "Ability Score Modifiers",
+  "parentSlug": "drow_noble",
+  "order": 3,
+  "description": "",
+  "body": "Высокорожденные дроу крайне ловки, наблюдательны и величественны.",
+  "details": {},
+  "sections": []
+}

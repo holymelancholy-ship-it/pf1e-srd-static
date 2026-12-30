@@ -1,0 +1,41 @@
+{
+  "slug": "feat_teleport_tactician",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Знаток Телепортов",
+  "nameEn": "Teleport tactician",
+  "parentSlug": null,
+  "order": 342,
+  "description": "Телепортация существ провоцирует внеочередную атаку",
+  "body": "Вы очень бдительны для врагов, использующих телепортацию, чтобы приблизиться к вам или покинуть вас.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Боевые Рефлексы, Помеха Для Заклинаний, Разрушитель Заклинаний"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Боевые рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes), [Помеха для заклинаний](/entries/core_rulebook/feat/feat_disruptive), [Разрушитель заклинаний](/entries/core_rulebook/feat/feat_spellbreaker).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Любое существо, использующее эффект телепортации для входа или выхода из квадрата, которому вы угрожаете, провоцирует внеочередные атаки, даже если оно применяет защиту или использует сверхъестественную способность.",
+      "sections": []
+    }
+  ]
+}

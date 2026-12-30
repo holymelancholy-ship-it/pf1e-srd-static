@@ -1,0 +1,14 @@
+{
+  "slug": "dwarf_weapon_familiarity",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Оружие дварфов",
+  "nameEn": "Weapon Familiarity",
+  "parentSlug": "dwarf",
+  "order": 24,
+  "description": "",
+  "body": "Все дварфы умеют пользоваться боевыми топорами, боевыми молотами и тяжелыми клевцами. Любое оружие со словом «дварфийский» в наименовании относится к категории особого оружия для представителей этого народа.",
+  "details": {},
+  "sections": []
+}

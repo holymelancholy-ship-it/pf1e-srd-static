@@ -1,0 +1,18 @@
+{
+  "slug": "rp_konskiy_duh",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Конский Дух",
+  "nameEn": "Spirit Steed",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 24,
+  "description": "",
+  "body": "Во время ярости и верховой езды варвар получает СУ/магия, равное 1/2 уровня варвара. Естественное оружие скакуна считается магическим с целью преодоления Снижение Урона. У варвара должен быть дар Свирепый Скакун, чтобы выбрать этот дар ярости. Варвар должен быть как минимум 6-го уровня, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 24,
+    "abilityType": "Su",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

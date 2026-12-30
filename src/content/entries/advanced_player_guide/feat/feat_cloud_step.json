@@ -1,0 +1,41 @@
+{
+  "slug": "feat_cloud_step",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Шагая По Облакам",
+  "nameEn": "Cloud step",
+  "parentSlug": "feat_spider_step",
+  "order": 918,
+  "description": "Ходите по воздуху на половину расстояния замедленного падения",
+  "body": "Твоя поступь неземной легкости.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Шаг Паука, 12 уровень монаха"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Шаг Паука](/entries/advanced_player_guide/feat/feat_spider_step), 12 уровень монаха.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве движения, вы можете *ходить по воздуху* (как заклинание) до половины вашего расстояния медленного падения, максимум до 50 футов Вы должны достичь твердой ровной поверхности к концу своего хода, иначе вы упадете.",
+      "sections": []
+    }
+  ]
+}

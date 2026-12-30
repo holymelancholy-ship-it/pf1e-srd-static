@@ -1,0 +1,18 @@
+{
+  "slug": "rp_razgromitel",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Разгромитель",
+  "nameEn": "Smasher",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 56,
+  "description": "",
+  "body": "Один раз за Ярость, всякий раз, когда варвар совершает атаку на оставленный без присмотра объект или совершает боевой маневр, он может игнорировать твердость объекта. Эта способность должна быть использована до того, как будет произведен бросок атаки или проверка боевого маневра Разрушение.",
+  "details": {
+    "powerOrder": 56,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

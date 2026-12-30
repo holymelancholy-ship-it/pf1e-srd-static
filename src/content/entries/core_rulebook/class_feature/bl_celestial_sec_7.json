@@ -1,0 +1,17 @@
+{
+  "slug": "bl_celestial_sec_7",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Небесная устойчивость",
+  "nameEn": "Celestial Resistances",
+  "parentSlug": "bl_celestial",
+  "order": 8521,
+  "description": "",
+  "body": "На 3 уровне вы получаете устойчивость 5 к кислоте и холоду. На 9 уровне она увеличивается до 10.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

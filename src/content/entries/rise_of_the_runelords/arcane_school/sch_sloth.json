@@ -1,0 +1,32 @@
+{
+  "slug": "sch_sloth",
+  "book": "rise_of_the_runelords",
+  "entityType": "arcane_school",
+  "subtype": "Тассилонские",
+  "title": "Школа лени",
+  "nameEn": "Sloth",
+  "parentSlug": null,
+  "order": 6987,
+  "description": "Призыв агентов и приспешников для выполнения работы или создание того, что нужно и когда нужно.",
+  "body": "",
+  "details": {
+    "schoolType": "thassilonian",
+    "schoolTypeName": "Тассилонские"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[воплощение](/entries/core_rulebook/arcane_school/sch_conjuration).",
+      "sections": []
+    },
+    {
+      "id": "isklyuchennye_shkoly",
+      "title": "Исключенные школы",
+      "nameEn": "Opposed Schools",
+      "body": "[разрушение](/entries/core_rulebook/arcane_school/sch_evocation), [иллюзия](/entries/core_rulebook/arcane_school/sch_illusion).",
+      "sections": []
+    }
+  ]
+}

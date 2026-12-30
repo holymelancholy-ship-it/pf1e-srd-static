@@ -1,0 +1,18 @@
+{
+  "slug": "rp_pyanoe_shatanie",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Пьяное Шатание",
+  "nameEn": "Boasting Taunt",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 54,
+  "description": "",
+  "body": "Во время ярости варвар получает бонус Уворот +1 к КБ против внезапных атак за каждый алкогольный напиток, который он употреблял во время своей Ярости, максимум +1 на четыре уровня варвара.",
+  "details": {
+    "powerOrder": 54,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

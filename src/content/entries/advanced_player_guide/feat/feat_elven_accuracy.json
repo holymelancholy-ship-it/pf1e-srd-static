@@ -1,0 +1,41 @@
+{
+  "slug": "feat_elven_accuracy",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Эльфийская Точность",
+  "nameEn": "Elven accuracy",
+  "parentSlug": null,
+  "order": 943,
+  "description": "Перебросте шанс промаха из-за плохой видимости при выстреле из лука",
+  "body": "Ваше острое зрение облегчает сложные выстрелы.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Эльф"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Эльф.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы промахнулись из-за Плохой видимости при проведении дальнобойной атаки с длинным или коротким луком (включая составные луки), вы можете один раз перебросить свой бросок, чтобы увидеть, действительно ли вы попали.",
+      "sections": []
+    }
+  ]
+}

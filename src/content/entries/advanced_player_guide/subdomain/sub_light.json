@@ -1,0 +1,48 @@
+{
+  "slug": "sub_light",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Света",
+  "nameEn": "Light",
+  "parentSlug": "dom_sun",
+  "order": 7677,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Альдинах",
+      "Иомедэй",
+      "Исивра",
+      "Келтеальд",
+      "Лалачи",
+      "Саренрэй",
+      "Скоде",
+      "Шизуру",
+      "Яозраэль"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_sun",
+        "title": "Сфера Солнца",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Благословение солнца](/entries/core_rulebook/class_feature/dom_sun_power_1) ([Сфера Солнца](/entries/core_rulebook/domain/dom_sun)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - фейское сияние, 3 - дневной свет.",
+      "sections": []
+    }
+  ]
+}

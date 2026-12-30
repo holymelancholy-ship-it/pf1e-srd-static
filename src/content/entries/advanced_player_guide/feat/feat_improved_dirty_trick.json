@@ -1,0 +1,48 @@
+{
+  "slug": "feat_improved_dirty_trick",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Грязный Трюк+",
+  "nameEn": "Improved dirty trick",
+  "parentSlug": null,
+  "order": 243,
+  "description": "+2 бонус к попыткам грязных трюков, не провоцирует внеочередные атаки",
+  "body": "Ты умеешь применять грязные трюки на своих врагов.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Защитная Стойка"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Интеллект 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы не провоцируете внеочередную атаку при выполнении боевого маневра грязного трюка. Кроме того, вы получаете бонус +2 к проверкам, сделанным для попытки грязного трюка. Вы также получаете бонус +2 к вашей защите от боевого маневра, когда противник делает с вами грязный трюк.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы провоцируюте внеочередную атаку при выполнении боевого маневра грязного трюка.",
+      "sections": []
+    }
+  ]
+}

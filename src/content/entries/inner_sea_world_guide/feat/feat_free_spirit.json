@@ -1,0 +1,41 @@
+{
+  "slug": "feat_free_spirit",
+  "book": "inner_sea_world_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Вольный дух",
+  "nameEn": "Free Spirit",
+  "parentSlug": null,
+  "order": 205,
+  "description": "+2 бонус к испытаниям против воздействующих на разум эффектов и проверкам Изворотливости",
+  "body": "Твёрдая вера в ценность свободы защищает вас от ментальных и физических оков.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Джеймс Мэдрокс",
+        "isMain": true,
+        "alias": "https://vk.com/id538870181"
+      }
+    ],
+    "shortRequirements": "Хар 13, любое хаотичное мировоззрение."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Хар 13, любое хаотичное мировоззрение.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "вы получаете бонус +2 (боевой дух) к испытаниям против воздействующих на разум эффектов и ко всем проверкам Изворотливости или захвата при попытке освободиться от захвата или пут.",
+      "sections": []
+    }
+  ]
+}

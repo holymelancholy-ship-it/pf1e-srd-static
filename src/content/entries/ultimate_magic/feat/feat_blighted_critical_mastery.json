@@ -1,0 +1,41 @@
+{
+  "slug": "feat_blighted_critical_mastery",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер Критического Увядания",
+  "nameEn": "Blighted Critical Mastery",
+  "parentSlug": "feat_blighted_critical",
+  "order": 445,
+  "description": "Выберите порчу, наложенную при критическом ударе",
+  "body": "Вы контролируете тип порч, которые наносят критические удары противнику.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Критическое Увядание, УЗ 9"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Критическое Увядание](/entries/ultimate_magic/feat/feat_blighted_critical), Заклинатель 9-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы применяете порчу с помощью *Критического Увядания* или *Критического Увядания+*, вы можете выбирать применяемые порчи, а не определять их случайным образом.",
+      "sections": []
+    }
+  ]
+}

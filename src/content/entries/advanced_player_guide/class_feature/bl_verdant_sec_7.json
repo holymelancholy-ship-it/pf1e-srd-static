@@ -1,0 +1,17 @@
+{
+  "slug": "bl_verdant_sec_7",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Фотосинтез",
+  "nameEn": "Photosynthesis",
+  "parentSlug": "bl_verdant",
+  "order": 8526,
+  "description": "",
+  "body": "На 3-м уровне вы питаетесь сущностью природы. Ваша потребность в еде и сне уменьшается, как если бы вы носили Кольцо Сытости, и вы получаете +2 бонус народа на испытания, сделанные против эффектов яда и сна. На 9-м уровне эти бонусы увеличиваются до +4.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

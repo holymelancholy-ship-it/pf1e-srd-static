@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_sunder",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разрушение+",
+  "nameEn": "Improved Sunder",
+  "parentSlug": "feat_power_attack",
+  "order": 704,
+  "description": "+2 к попыткам разрушения, не провоцируете внеочередных атак",
+  "body": "Вы умеете повреждать оружие и доспехи своих врагов.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Сокрушительный удар"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Предпринимая боевой маневр разрушения, вы не провоцируете внеочередных атак. Кроме того, вы получаете +2 к проверкам этого маневра и +2 к ЗБМ от попыток противников разрушить ваше снаряжение.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Предпринимая маневр разрушения, вы провоцируете внеочередные атаки.",
+      "sections": []
+    }
+  ]
+}

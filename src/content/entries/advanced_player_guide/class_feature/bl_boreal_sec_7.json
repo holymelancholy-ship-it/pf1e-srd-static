@@ -1,0 +1,17 @@
+{
+  "slug": "bl_boreal_sec_7",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Ледоход",
+  "nameEn": "Icewalker",
+  "parentSlug": "bl_boreal",
+  "order": 8501,
+  "description": "",
+  "body": "На 3-м уровне вы получаете сопротивление холоду 5 и можете перемещаться по снежным и ледяным поверхностям без штрафа и не оставляя следов. На 9-м уровне вы получаете сопротивление холоду 10 и получаете Лазание по ледяным поверхностям, как если бы использовали заклинание паучьи лапы.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

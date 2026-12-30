@@ -1,0 +1,17 @@
+{
+  "slug": "bl_phoenix_restoring_flames",
+  "book": "heroes_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Восстанавливающее пламя (Restoring Flames)",
+  "nameEn": "",
+  "parentSlug": "bl_phoenix",
+  "order": 8519,
+  "description": "",
+  "body": "на 15 уровне вы можете использовать высшее восстановление один раз в день в качестве псевдозаклинания.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

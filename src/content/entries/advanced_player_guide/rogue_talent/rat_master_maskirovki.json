@@ -1,0 +1,18 @@
+{
+  "slug": "rat_master_maskirovki",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Мастер Маскировки",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9707,
+  "description": "",
+  "body": "Один раз в день плут с этим приемом получает бонус +10 к одной проверке Маскировки.",
+  "details": {
+    "powerOrder": 7,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

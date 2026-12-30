@@ -1,0 +1,26 @@
+{
+  "slug": "feat_acrobatic",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Акробат",
+  "nameEn": "Acrobatic",
+  "parentSlug": null,
+  "order": 106,
+  "description": "+2 к проверкам Акробатики и Полета",
+  "body": "Вы хорошо прыгаете и управляете телом в полете.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам *Акробатики* и Полета. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему возрастает до +4.",
+      "sections": []
+    }
+  ]
+}

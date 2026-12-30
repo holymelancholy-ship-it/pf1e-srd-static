@@ -1,0 +1,48 @@
+{
+  "slug": "feat_shield_specialization",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Специализация На Щите",
+  "nameEn": "Shield specialization",
+  "parentSlug": null,
+  "order": 791,
+  "description": "+2 бонус к КБ против критических ударов с одним типом щита",
+  "body": "Вы освоили использование одного типа щита.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Уверенное Владение Щитом, 4 уровень воина"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Обращение со щитом](/entries/core_rulebook/feat/feat_shield_proficiency) (выбранным), [Уверенное владение щитом](/entries/core_rulebook/feat/feat_shield_focus), воин 4-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите один тип щита (баклер, легкий, тяжелый или башенный щит). С выбранным щитом вы получаете бонус +2 к вашему классу брони против бросков подтверждения критического удара. Кроме того, вы можете добавить свой базовый бонус щита (включая бонус от *Уверенного владения щитом*, но не включая бонусы улучшения) к своему ЗБМ.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить эту черту несколько раз. Его эффекты не складываются. Каждый раз, когда вы берете черту, она применяется к новому типу щита.",
+      "sections": []
+    }
+  ]
+}

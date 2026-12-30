@@ -1,0 +1,32 @@
+{
+  "slug": "sch_scryer",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа провидения",
+  "nameEn": "Scryer",
+  "parentSlug": null,
+  "order": 6975,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Прорицание](/entries/core_rulebook/arcane_school/sch_divination).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemaya_sposobnost",
+      "title": "Заменяемая способность",
+      "nameEn": "Replacement Power",
+      "body": "Следующая способность школы заменяет [Совет Прорицателя](/entries/core_rulebook/school_power/sch_divination_sovet_proritsatelya_ps) способности школы Прорицание.",
+      "sections": []
+    }
+  ]
+}

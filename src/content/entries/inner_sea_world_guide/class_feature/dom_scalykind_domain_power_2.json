@@ -1,0 +1,17 @@
+{
+  "slug": "dom_scalykind_domain_power_2",
+  "book": "inner_sea_world_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Верный змей",
+  "nameEn": "Note from Nethys",
+  "parentSlug": "dom_scalykind_domain",
+  "order": 7627,
+  "description": "",
+  "body": "На 4 уровне вы получаете верного зверя. Ваш эффективный уровень друида для расчёта параметров зверя на 2 ниже вашего уровня жреца. Можно выбрать гадюку или удава.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

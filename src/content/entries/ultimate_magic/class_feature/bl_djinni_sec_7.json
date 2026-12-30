@@ -1,0 +1,17 @@
+{
+  "slug": "bl_djinni_sec_7",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Устойчивость К Стихии",
+  "nameEn": "Elemental Resistance",
+  "parentSlug": "bl_djinni",
+  "order": 8512,
+  "description": "",
+  "body": "На 3-м уровне вы получаете устойчивость к электричеству 10. На 9-м уровне устойчивость к электричеству увеличивается до 20.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

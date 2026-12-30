@@ -1,0 +1,49 @@
+{
+  "slug": "sub_purity",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Чистоты",
+  "nameEn": "Purity",
+  "parentSlug": "dom_protection",
+  "order": 7734,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Андолетта",
+      "Винлас",
+      "Джайдз",
+      "Лимниерис",
+      "Милани",
+      "Ондиссо",
+      "Соралион",
+      "Ци Чжун",
+      "Чадали",
+      "Шелин"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_protection",
+        "title": "Сфера Защиты",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Аура защиты](/entries/core_rulebook/class_feature/dom_protection_power_2) ([Сфера Защиты](/entries/core_rulebook/domain/dom_protection)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - защита от хаоса, 1 - защита от зла, 1 - защита от добра, 1 - защита от принципиальности, 3 - снятие слепоты/глухоты, 5 - покаяние.",
+      "sections": []
+    }
+  ]
+}

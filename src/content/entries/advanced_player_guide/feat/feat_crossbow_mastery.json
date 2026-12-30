@@ -1,0 +1,48 @@
+{
+  "slug": "feat_crossbow_mastery",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер Арбалета",
+  "nameEn": "Crossbow mastery",
+  "parentSlug": null,
+  "order": 434,
+  "description": "Перезаряжайте арбалет как свободное действие и совершайте полные атаки",
+  "body": "Вы можете заряжать арбалеты с ослепительной скоростью и даже стрелять в ближнем бою, практически не опасаясь расправы.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 15, Быстрая Перезарядка, Быстрый Выстрел"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 15, [Стрельба вблизи](/entries/core_rulebook/feat/feat_point_blank_shot), [Быстрая перезарядка](/entries/core_rulebook/feat/feat_rapid_reload), [Быстрый выстрел](/entries/core_rulebook/feat/feat_rapid_shot).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Время, необходимое для перезарядки любого типа арбалета, сводится к свободному действию, независимо от типа используемого арбалета. Вы можете стрелять из арбалета столько раз, сколько сможете атаковать. Перезарядка арбалета для типа арбалета, который вы выбрали, когда вы взяли *Быструю перезарядку*, больше не провоцирует внеочередные атаки.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Начиная с 6-го уровня, следопыт с боевым стилем стрельбы из лука может выбрать *Мастер Арбалета* в качестве черты боевого стиля.",
+      "sections": []
+    }
+  ]
+}

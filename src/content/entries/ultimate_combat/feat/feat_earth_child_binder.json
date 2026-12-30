@@ -1,0 +1,48 @@
+{
+  "slug": "feat_earth_child_binder",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Связующее Детей Земли",
+  "nameEn": "Earth Child Binder",
+  "parentSlug": "feat_earth_child_topple",
+  "order": 743,
+  "description": "Вы можете сбить с ног гиганте любого размера. Вы используете Шокирующий Кулак после внеочередной атаки встающего гиганта",
+  "body": "Даже величайшие гиганты ужасаются вашей технике боя.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мдр 13, дварф или гном, умение народа Умение Защищаться, Стиль Детей Земли, Повержение Детей Земли, Сбивание С Ног++, Сбивание С Ног+, Мастер Кулачного Боя, Шокирующий Кулак, Акробатика 9 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Мдр 13, дварф или гном, умение народа Умение Защищаться, [Стиль Детей Земли](/entries/ultimate_combat/feat/feat_earth_child_style), [Повержение Детей Земли](/entries/ultimate_combat/feat/feat_earth_child_topple), [Сбивание С Ног++](/entries/core_rulebook/feat/feat_greater_trip), [Сбивание С Ног+](/entries/core_rulebook/feat/feat_improved_trip), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Шокирующий Кулак](/entries/core_rulebook/feat/feat_stunning_fist), Акробатика 9 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете сбить с ног существо гигантского подтипа независимо от его размера. Когда вы используете Стиль Детей Земли, а распластанное существо гигантского подтипа встает и провоцирует у вас внеочередную атаку, если вы наносите удар без оружия, вы можете объявить, что делаете попытку *Шокирующего Кулака* после атаки. Вы получаете бонус +4 к СЛ любого эффекта *Шокирующий Кулак*, который вы доставляете таким образом.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы можете сбить противника с ног при условии, что он крупнее вас не более чем на одну категорию размера.",
+      "sections": []
+    }
+  ]
+}

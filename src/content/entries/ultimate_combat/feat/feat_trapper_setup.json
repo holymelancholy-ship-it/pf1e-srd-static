@@ -1,0 +1,41 @@
+{
+  "slug": "feat_trapper_setup",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Настройка Ловушки",
+  "nameEn": "Trapper's Setup",
+  "parentSlug": null,
+  "order": 504,
+  "description": "Вручную активируйте ловушки, чтобы получить +2 к броскам атаки и СЛ",
+  "body": "У вас есть инстинкт ожидания до подходящего момента, чтобы активировать опасность или ловушку.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Ремесло (мастер ловушек) 5 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Ремесло (мастер ловушек) 5 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы вручную запускаете ловушку против оппонентов, эта ловушка получает либо +2 ситуативный бонус на броски атаки ближнего боя, либо +2 ситуативный бонус к проверке СЛ испытания.",
+      "sections": []
+    }
+  ]
+}

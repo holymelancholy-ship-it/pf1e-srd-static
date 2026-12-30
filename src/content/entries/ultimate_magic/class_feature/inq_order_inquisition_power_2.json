@@ -1,0 +1,17 @@
+{
+  "slug": "inq_order_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Приказной Порядок",
+  "nameEn": "Commanding Order",
+  "parentSlug": "inq_order_inquisition",
+  "order": 8109,
+  "description": "",
+  "body": "На 8-м уровне вы можете использовать высший приказ, за исключением того, что он затрагивает только одну цель. Вы можете использовать эту способность количество раз в день, равное 3 + ваш Бонус Мудрости.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

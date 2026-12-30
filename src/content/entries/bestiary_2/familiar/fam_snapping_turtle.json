@@ -1,0 +1,16 @@
+{
+  "slug": "fam_snapping_turtle",
+  "book": "bestiary_2",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Каймановая черепаха",
+  "nameEn": "Snapping Turtle",
+  "parentSlug": null,
+  "order": 5909,
+  "description": "",
+  "body": "Хозяин получает +2 ко всем испытаниям Стойкости",
+  "details": {
+    "masterBonus": "Хозяин получает +2 ко всем испытаниям Стойкости"
+  },
+  "sections": []
+}

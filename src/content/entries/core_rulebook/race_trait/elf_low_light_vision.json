@@ -1,0 +1,14 @@
+{
+  "slug": "elf_low_light_vision",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Сумеречное зрение",
+  "nameEn": "Low-Light Vision",
+  "parentSlug": "elf",
+  "order": 29,
+  "description": "",
+  "body": "Эльфы видят в сумерках вдвое дальше людей.",
+  "details": {},
+  "sections": []
+}

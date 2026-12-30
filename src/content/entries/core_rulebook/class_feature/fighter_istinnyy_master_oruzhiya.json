@@ -1,0 +1,17 @@
+{
+  "slug": "fighter_istinnyy_master_oruzhiya",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Истинный мастер оружия",
+  "nameEn": "Weapon Mastery",
+  "parentSlug": "fighter",
+  "order": 23,
+  "description": "",
+  "body": "На 20 уровне воин выбирает один тип оружия (например, двуручный топор, длинный лук или длинный меч). Все критические удары этим оружием автоматически подтверждаются, а их критический множитель увеличивается на 1 (x2 превращается в x3 и т. д.).\n\nКроме того, этот тип оружия невозможно выбить у него из рук.",
+  "details": {
+    "featureOrder": 7,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "elf_normal_speed",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Нормальная скорость",
+  "nameEn": "Normal Speed",
+  "parentSlug": "elf",
+  "order": 29,
+  "description": "",
+  "body": "Базовая скорость эльфов - 30 футов.",
+  "details": {},
+  "sections": []
+}

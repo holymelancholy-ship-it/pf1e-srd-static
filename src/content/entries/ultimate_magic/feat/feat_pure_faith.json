@@ -1,0 +1,41 @@
+{
+  "slug": "feat_pure_faith",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Чистая Вера",
+  "nameEn": "Pure Faith",
+  "parentSlug": null,
+  "order": 911,
+  "description": "Получите +4 священный бонус к испытанию против яда",
+  "body": "Вы не только неуязвимы к болезням, как и большинство паладинов, но и очень устойчивы к ядам.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Божественное Здоровье"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Божественное Здоровье.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +4 священный бонус к испытанию против яда.",
+      "sections": []
+    }
+  ]
+}

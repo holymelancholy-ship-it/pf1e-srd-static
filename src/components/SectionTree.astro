@@ -1,0 +1,203 @@
+---
+function parseMdLinks(text: string): Array<{ text: string; href?: string }> {
+  const out: Array<{ text: string; href?: string }> = [];
+  const rx = /\[([^\]]+)\]\((\/[^)]+)\)/g;
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = rx.exec(text)) !== null) {
+    if (m.index > last) out.push({ text: text.slice(last, m.index) });
+    out.push({ text: m[1], href: m[2] });
+    last = rx.lastIndex;
+  }
+  if (last < text.length) out.push({ text: text.slice(last) });
+  return out;
+}
+import { withBase } from "../lib/srd";
+
+interface SectionNode {
+  id: string;
+  title: string;
+  nameEn?: string;
+  body?: string;
+  sections?: SectionNode[];
+}
+
+interface Props {
+  sections: SectionNode[];
+}
+
+interface SpanCell {
+  text: string;
+  colspan: number;
+  rowspan: number;
+  removed: boolean;
+}
+
+type Block =
+  | { kind: "paragraph"; text: string }
+  | { kind: "table"; header: SpanCell[][]; body: SpanCell[][] };
+
+interface InlineRun {
+  kind: "text" | "em" | "strong" | "link";
+  value: string;
+  href?: string;
+}
+
+function parseInlineRuns(text: string): InlineRun[] {
+  const runs: InlineRun[] = [];
+  const rx = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*/g;
+  let last = 0;
+  for (const m of text.matchAll(rx)) {
+    const idx = m.index ?? 0;
+    if (idx > last) {
+      runs.push({ kind: "text", value: text.slice(last, idx) });
+    }
+    if (m[1] !== undefined && m[2] !== undefined) {
+      runs.push({ kind: "link", value: m[1], href: withBase(m[2]) });
+    } else if (m[3] !== undefined) {
+      runs.push({ kind: "strong", value: m[3] });
+    } else if (m[4] !== undefined) {
+      runs.push({ kind: "em", value: m[4] });
+    }
+    last = idx + m[0].length;
+  }
+  if (last < text.length) {
+    runs.push({ kind: "text", value: text.slice(last) });
+  }
+  return runs;
+}
+
+function parseBlocks(raw: string): Block[] {
+  const chunks = raw.split(/\n\n+/).map((c) => c.trim()).filter(Boolean);
+  const blocks: Block[] = [];
+
+  for (const chunk of chunks) {
+    const lines = chunk.split("\n").map((ln) => ln.trim()).filter(Boolean);
+    const isTable =
+      lines.length >= 2 &&
+      lines[0].startsWith("|") &&
+      lines[1].startsWith("|") &&
+      lines[1].includes("---");
+
+    if (!isTable) {
+      blocks.push({ kind: "paragraph", text: chunk });
+      continue;
+    }
+
+    const rowLines = [lines[0], ...lines.slice(2)].filter((ln) => ln.startsWith("|"));
+    const rawRows = rowLines.map((ln) =>
+      ln
+        .replace(/^\|/, "")
+        .replace(/\|$/, "")
+        .split("|")
+        .map((c) => c.trim())
+    );
+    const width = Math.max(...rawRows.map((r) => r.length));
+    const grid: SpanCell[][] = rawRows.map((row) =>
+      Array.from({ length: width }, (_, c) => ({
+        text: row[c] ?? "",
+        colspan: 1,
+        rowspan: 1,
+        removed: false,
+      }))
+    );
+
+    for (let r = 0; r < grid.length; r++) {
+      for (let c = 0; c < width; c++) {
+        if (grid[r][c].text === "<" && c > 0) {
+          let left = c - 1;
+          while (left > 0 && grid[r][left].removed) left--;
+          if (!grid[r][left].removed) {
+            grid[r][left].colspan += 1;
+            grid[r][c].removed = true;
+          }
+        }
+      }
+    }
+
+    for (let r = 1; r < grid.length; r++) {
+      for (let c = 0; c < width; c++) {
+        if (!grid[r][c].removed && grid[r][c].text === "^") {
+          let up = r - 1;
+          while (up > 0 && grid[up][c].removed) up--;
+          if (!grid[up][c].removed) {
+            grid[up][c].rowspan += 1;
+            grid[r][c].removed = true;
+          }
+        }
+      }
+    }
+
+    const headerRows = Math.max(1, ...grid[0].map((c) => c.rowspan));
+    blocks.push({
+      kind: "table",
+      header: grid.slice(0, headerRows),
+      body: grid.slice(headerRows),
+    });
+  }
+
+  return blocks;
+}
+
+const { sections } = Astro.props;
+---
+{sections.map((section) => {
+  const blocks = section.body ? parseBlocks(section.body) : [];
+  return (
+    <section class="card" id={section.id}>
+      <h3>
+        {section.title}
+        {section.nameEn && <span class="muted"> ({section.nameEn})</span>}
+      </h3>
+      {blocks.map((blk) =>
+        blk.kind === "paragraph" ? (
+          <p>
+            {parseInlineRuns(blk.text).map((r) =>
+              r.kind === "link" ? <a href={r.href}>{r.value}</a> : r.kind === "strong" ? <strong>{r.value}</strong> : r.kind === "em" ? <em>{parseMdLinks(r.value).map((seg) => seg.href ? <a href={seg.href}>{seg.text}</a> : seg.text)}</em> : parseMdLinks(r.value).map((seg) => seg.href ? <a href={seg.href}>{seg.text}</a> : seg.text)
+            )}
+          </p>
+        ) : (
+          <table>
+            <thead>
+              {blk.header.map((row) => (
+                <tr>
+                  {row
+                    .filter((c) => !c.removed)
+                    .map((cell) => (
+                      <th
+                        colspan={cell.colspan > 1 ? cell.colspan : undefined}
+                        rowspan={cell.rowspan > 1 ? cell.rowspan : undefined}
+                      >
+                        {cell.text}
+                      </th>
+                    ))}
+                </tr>
+              ))}
+            </thead>
+            <tbody>
+              {blk.body.map((row) => (
+                <tr>
+                  {row
+                    .filter((c) => !c.removed)
+                    .map((cell) => (
+                      <td
+                        colspan={cell.colspan > 1 ? cell.colspan : undefined}
+                        rowspan={cell.rowspan > 1 ? cell.rowspan : undefined}
+                      >
+                        {cell.text}
+                      </td>
+                    ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )
+      )}
+      {section.sections && section.sections.length > 0 && (
+        <div class="tree-children">
+          <Astro.self sections={section.sections} />
+        </div>
+      )}
+    </section>
+  );
+})}

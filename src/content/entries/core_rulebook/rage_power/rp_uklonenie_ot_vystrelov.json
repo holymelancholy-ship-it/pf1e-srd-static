@@ -1,0 +1,18 @@
+{
+  "slug": "rp_uklonenie_ot_vystrelov",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Уклонение от выстрелов",
+  "nameEn": "Rolling Dodge",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 82,
+  "description": "",
+  "body": "Варвар получает +1 (уклонение) к своему КБ против дистанционных атак на количество раундов, равное его текущему модификатору Выносливости (минимум 1). Этот бонус увеличивается на 1 за каждые шесть уровней варвара. Применение этой способности является сопутствующим действием, не провоцирующим внеочередных атак.",
+  "details": {
+    "powerOrder": 82,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

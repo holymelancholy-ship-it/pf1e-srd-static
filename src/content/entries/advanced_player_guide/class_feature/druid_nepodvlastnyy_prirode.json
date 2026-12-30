@@ -1,0 +1,17 @@
+{
+  "slug": "druid_nepodvlastnyy_prirode",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Неподвластный природе",
+  "nameEn": "Resist Nature's Lure",
+  "parentSlug": "druid",
+  "order": 980,
+  "description": "",
+  "body": "Начиная с 4 уровня друид получает бонус +4 к испытаниям против псевдозаклинаний и сверхъестественных способностей фей. Этот бонус также распространяется на испытания против заклинаний, использующих или направленных на растения и растительные материалы, - вроде опутывания, увядания, шипастой поросли и коробления.",
+  "details": {
+    "featureOrder": 12,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

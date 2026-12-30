@@ -1,0 +1,48 @@
+{
+  "slug": "feat_extra_arcane_pool",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительный Магический Запас",
+  "nameEn": "Extra Arcane Pool",
+  "parentSlug": null,
+  "order": 293,
+  "description": "Магический Запас увеличивается на 2",
+  "body": "Вы узнали, как извлечь больше энергии из своего магического запаса.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Магический Запас"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Магический Запас.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Ваш магический запас увеличивается на 2.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить эту черту несколько раз. Эффект суммируется, увеличивая ваш магический запас каждый раз, когда вы берете эту черту.",
+      "sections": []
+    }
+  ]
+}

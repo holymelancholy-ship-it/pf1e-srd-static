@@ -1,0 +1,41 @@
+{
+  "slug": "feat_sunlight_summons",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Призыв Солнечного Света",
+  "nameEn": "Sunlight Summons",
+  "parentSlug": null,
+  "order": 649,
+  "description": "Призванные существа светятся и невосприимчивы к ослепляющим эффектам.",
+  "body": "Ваши призванные миньоны сияют силой солнца.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Любимая Школа Магии (Воплощение), способность сотворить призыв природного союзника"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Любимая Школа Магии](/entries/core_rulebook/feat/feat_spell_focus) (*Воплощение*), способность сотворить призыв природного союзника.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Существа, которых вы вызываете, проливают свет как заклинание *свет*. Они невосприимчивы к ослепляющим или ослеплению светом эффектам, и их естественное оружие считается магическим для преодоления снижения урона.",
+      "sections": []
+    }
+  ]
+}

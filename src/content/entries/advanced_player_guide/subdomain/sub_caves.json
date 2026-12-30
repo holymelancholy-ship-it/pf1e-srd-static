@@ -1,0 +1,56 @@
+{
+  "slug": "sub_caves",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Пещер",
+  "nameEn": "Caves",
+  "parentSlug": "dom_earth",
+  "order": 7618,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Айрзул",
+      "Бенорус",
+      "Драгигнацо",
+      "Зелёная Матерь",
+      "Зоверон",
+      "Киф-В'Зуг",
+      "Мурнат",
+      "Мхар",
+      "Налмунгдер",
+      "Ниви Ромбодазл",
+      "Оргеш",
+      "Соралион",
+      "Тораг",
+      "Фандарра",
+      "Юэлрал",
+      "Ямасот",
+      "Ямацуми"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_earth",
+        "title": "Сфера Земли",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Устойчивость к кислоте](/entries/core_rulebook/class_feature/dom_earth_power_2) ([Сфера Земли](/entries/core_rulebook/domain/dom_earth)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - создание ямы, 3 - создание ямы, 6 - создание ямы.",
+      "sections": []
+    }
+  ]
+}

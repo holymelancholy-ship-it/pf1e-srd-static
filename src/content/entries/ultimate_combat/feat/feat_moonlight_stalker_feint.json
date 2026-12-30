@@ -1,0 +1,48 @@
+{
+  "slug": "feat_moonlight_stalker_feint",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Финт Лунного Охотника",
+  "nameEn": "Moonlight Stalker Feint",
+  "parentSlug": "feat_moonlight_stalker",
+  "order": 895,
+  "description": "Сделайте проверку Блефа, чтобы скрыться от врага",
+  "body": "Вы проникаете сквозь тени так быстро, что ваш противник едва реагирует на ваши атаки.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Бой Вслепую, Защитная Стойка, Финт+, Лунный Сталкер, Блеф 6 рангов, особенность народа ночное зрение или сумеречное зрение."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Бой Вслепую](/entries/core_rulebook/feat/feat_blind_fight), [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Финт+](/entries/core_rulebook/feat/feat_improved_feint), *Лунный Сталкер*, Блеф 6 рангов, особенность народа ночное зрение или сумеречное зрение.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Один раз за раунд против оппонента, для которого вы невидимы, вы можете потратить быстрое действие, чтобы совершить проверку Блефа для финта.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Финт - основное действие.",
+      "sections": []
+    }
+  ]
+}

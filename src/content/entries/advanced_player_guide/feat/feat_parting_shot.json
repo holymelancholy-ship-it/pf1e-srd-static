@@ -1,0 +1,55 @@
+{
+  "slug": "feat_parting_shot",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Прощальный Выстрел",
+  "nameEn": "Parting shot",
+  "parentSlug": null,
+  "order": 682,
+  "description": "Сделайте дальнюю атаку при отступлении",
+  "body": "Вы опытный стрелок, способный обстреливать своих врагов, приближаясь или отступая.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Выстрел На Бегу, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Уворот](/entries/core_rulebook/feat/feat_dodge), [Подвижность](/entries/core_rulebook/feat/feat_mobility), [Стрельба вблизи](/entries/core_rulebook/feat/feat_point_blank_shot), [Выстрел на бегу](/entries/core_rulebook/feat/feat_shot_on_the_run), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Один раз за столкновение, используя действие Отступление, вы можете проводить одиночную дистанционную атаку в любой точке во время вашего движения.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы не можете атаковать при использовании действия Отступление.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Начиная с 6-го уровня, следопыт с боевым стилем стрельбы из лука может выбрать *Прощальный Выстрел* в качестве боевого стиля черта.",
+      "sections": []
+    }
+  ]
+}

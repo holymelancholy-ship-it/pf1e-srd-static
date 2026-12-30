@@ -1,0 +1,41 @@
+{
+  "slug": "feat_stone_sense",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Чувство Камня",
+  "nameEn": "Stone sense",
+  "parentSlug": "feat_improved_stonecunning",
+  "order": 912,
+  "description": "Получаете виброчувствительность 10 футов",
+  "body": "Вы можете чувствовать движение в самой земле и камнях вокруг вас.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "10 пунктов в навыке Внимание, Знание Камня+"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "10 пунктов в навыке Внимание, [Знание Камня+](/entries/advanced_player_guide/feat/feat_improved_stonecunning).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы чувствуете дрожь до 10 футов.",
+      "sections": []
+    }
+  ]
+}

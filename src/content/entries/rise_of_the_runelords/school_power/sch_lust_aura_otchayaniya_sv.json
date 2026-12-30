@@ -1,0 +1,17 @@
+{
+  "slug": "sch_lust_aura_otchayaniya_sv",
+  "book": "rise_of_the_runelords",
+  "entityType": "school_power",
+  "subtype": "Su",
+  "title": "Аура отчаяния",
+  "nameEn": "Aura of Despair",
+  "parentSlug": "sch_lust",
+  "order": 6985,
+  "description": "",
+  "body": "Начиная с 8 уровня вы можете окружить себя аурой отчаяния радиусом в 30 футов. Все враги в пределах ауры получают штраф -2 к атакам, урону, испытаниям, проверкам навыков и характеристик. Эффект длится количество раундов, равное вашему уровню волшебника. Эти раунды необязательно должны идти подряд. Это эффект, влияющий на разум.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

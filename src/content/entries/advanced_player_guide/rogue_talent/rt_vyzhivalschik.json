@@ -1,0 +1,17 @@
+{
+  "slug": "rt_vyzhivalschik",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Выживальщик",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9516,
+  "description": "",
+  "body": "Плут с этим приемом добавляет Лечение и Выживание к списку классовых навыков.",
+  "details": {
+    "powerOrder": 16,
+    "talentTier": "basic"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "bl_verdant_sec_10",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Пастырь Деревьев",
+  "nameEn": "Shepherd of the Trees",
+  "parentSlug": "bl_verdant",
+  "order": 8526,
+  "description": "",
+  "body": "На 20-м уровне ваше растительное наследие полностью проявляется. Вы получаете +4 бонус естественной брони. Вы получаете невосприимчивость к параличу, яду, полиморфу, сну и шокированию, и вы получаете виброчувствительность на 30 футов, даже когда не укоренены.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

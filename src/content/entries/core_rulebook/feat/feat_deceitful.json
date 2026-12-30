@@ -1,0 +1,26 @@
+{
+  "slug": "feat_deceitful",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Обманщик",
+  "nameEn": "Deceitful",
+  "parentSlug": null,
+  "order": 530,
+  "description": "+ 2 к проверкам Блефа и Маскировки",
+  "body": "Вы умеете обманывать людей как словом, так и внешностью.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам Блефа и Маскировки. Если у вас 10 или больше пунктов в одном из этих навыков, бонус к нему увеличивается до +4.",
+      "sections": []
+    }
+  ]
+}

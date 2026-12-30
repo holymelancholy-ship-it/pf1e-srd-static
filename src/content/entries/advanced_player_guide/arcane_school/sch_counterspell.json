@@ -1,0 +1,32 @@
+{
+  "slug": "sch_counterspell",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа отмены",
+  "nameEn": "Counterspell",
+  "parentSlug": null,
+  "order": 6967,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Преграждение](/entries/core_rulebook/arcane_school/sch_abjuration).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют [Защитное Поле](/entries/core_rulebook/school_power/sch_abjuration_zaschitnoe_pole_sv) и [Поглощение Энергии](/entries/core_rulebook/school_power/sch_abjuration_pogloschenie_energii_sv) способности школы Преграждение.",
+      "sections": []
+    }
+  ]
+}

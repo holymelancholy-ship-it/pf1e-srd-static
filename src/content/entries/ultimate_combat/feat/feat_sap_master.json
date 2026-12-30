@@ -1,0 +1,41 @@
+{
+  "slug": "feat_sap_master",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер Гири",
+  "nameEn": "Sap Master",
+  "parentSlug": "feat_sap_adept",
+  "order": 437,
+  "description": "При нанесении несмертельного урона наносите удвоенный урон от атаки исподтишка",
+  "body": "Вы нокаутируете врагов своевременной неожиданной атакой.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Атака исподтишка +3d6, Адепт Гири."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Атака исподтишка +3d6, [Адепт Гири](/entries/ultimate_combat/feat/feat_sap_adept).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы используете дробящее оружие, чтобы нанести несмертельный урон атакой исподтишка противнику, застигнутому врасплох, бросайте кубик атаки исподтишка дважды, получая в результате ваш несмертельный урон атаки исподтишка для этой атаки.",
+      "sections": []
+    }
+  ]
+}

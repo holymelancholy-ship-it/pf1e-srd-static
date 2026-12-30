@@ -1,0 +1,17 @@
+{
+  "slug": "inq_heresy_inquisition_power_0",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Праведная Инфильтрация",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_heresy_inquisition",
+  "order": 8104,
+  "description": "",
+  "body": "Вы используете ваш модификатор Мудрости вместо вашего Модификатора Харизмы при выполнении проверок Блефа и Запугивания.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

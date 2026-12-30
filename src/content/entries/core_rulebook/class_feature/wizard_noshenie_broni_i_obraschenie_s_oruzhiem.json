@@ -1,0 +1,16 @@
+{
+  "slug": "wizard_noshenie_broni_i_obraschenie_s_oruzhiem",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Ношение брони и обращение с оружием",
+  "nameEn": "Weapon and Armor Proficiency",
+  "parentSlug": "wizard",
+  "order": 24,
+  "description": "",
+  "body": "Волшебники умеют применять легкий и тяжелый арбалет, дубинку, кинжал и боевой посох, но неспособны пользоваться любой броней и щитами. Поскольку доспехи затрудняют движение, их ношение может привести к провалу заклинания с жестовыми компонентами.",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

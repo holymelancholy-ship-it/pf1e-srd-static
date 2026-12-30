@@ -1,0 +1,54 @@
+{
+  "slug": "sub_toil",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Труда",
+  "nameEn": "Toil",
+  "parentSlug": "dom_artifice",
+  "order": 7674,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Апсу",
+      "Бифронс",
+      "Дроскар",
+      "Мальтус",
+      "Маммон",
+      "Миндерхал",
+      "Осе",
+      "Сабнах",
+      "Сиксирон",
+      "Стигидвод",
+      "Тораг",
+      "Хаагенти",
+      "Эльдас",
+      "Яежинг",
+      "Ямасот"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_artifice",
+        "title": "Сфера Созидания",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Пляшущее оружие](/entries/core_rulebook/class_feature/dom_artifice_power_2) ([Сфера Созидания](/entries/core_rulebook/domain/dom_artifice)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - приказ, 5 - волна усталости, 7 - волна бессилия.",
+      "sections": []
+    }
+  ]
+}

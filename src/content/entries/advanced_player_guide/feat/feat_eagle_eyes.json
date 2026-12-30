@@ -1,0 +1,41 @@
+{
+  "slug": "feat_eagle_eyes",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Глаз Как У Орла",
+  "nameEn": "Eagle eyes",
+  "parentSlug": null,
+  "order": 231,
+  "description": "Игнорировать до -5 из-за расстояния при визуальных проверках восприятия Внимания",
+  "body": "Ваше зрение особенно острое.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мдр 13, расовый штрих Острые чувства"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Мдр 13, расовый штрих Острые чувства.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы игнорируете штрафы до -5 из-за расстояния на визуальных проверках Внимания, что позволяет вам видеть точно на гораздо больших расстояниях, чем большинству.",
+      "sections": []
+    }
+  ]
+}

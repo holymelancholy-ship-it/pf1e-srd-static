@@ -1,0 +1,18 @@
+{
+  "slug": "rp_ohranyaemaya_zhizn",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Охраняемая Жизнь",
+  "nameEn": "Guarded Life",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 45,
+  "description": "",
+  "body": "Во время ярости, если здоровье варвара падает ниже 0 единиц здоровья, 1 единица жизни со смертельным уроном за уровень варвара конвертируется в несмертельный урон. Если варвар находится в отрицательных пунктах урона из-за смертельного урона, он немедленно стабилизируется.",
+  "details": {
+    "powerOrder": 45,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

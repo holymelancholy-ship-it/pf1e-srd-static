@@ -1,0 +1,48 @@
+{
+  "slug": "feat_improved_called_shot",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Прицельный Удар+",
+  "nameEn": "Improved Called Shot",
+  "parentSlug": null,
+  "order": 657,
+  "description": "Вы умеете наносить удары прямо туда, куда хотите",
+  "body": "Вы умеете наносить удары прямо туда, куда хотите.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise)",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +2 к броскам атаки при выполнении прицельных ударов. При выполнении действия полного хода или основного действия, которое дает вам несколько атак, вы можете заменить одну атаку прицельным ударом. Вы можете делать только один прицельный удар за раунд.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы можете делать один прицельный удар за раунд как действие полного хода.",
+      "sections": []
+    }
+  ]
+}

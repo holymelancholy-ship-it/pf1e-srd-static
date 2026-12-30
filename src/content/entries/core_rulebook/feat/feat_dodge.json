@@ -1,0 +1,34 @@
+{
+  "slug": "feat_dodge",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Уворот",
+  "nameEn": "Dodge",
+  "parentSlug": null,
+  "order": 862,
+  "description": "+1 (уклонение) к КБ",
+  "body": "Вы умеете быстро уворачиваться от вражеских атак.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Лвк 13"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +1 (уклонение) к КБ. В случаях, когда ваш модификатор Ловкости не добавляется к КБ, вы теряете и преимущество этой черты.",
+      "sections": []
+    }
+  ]
+}

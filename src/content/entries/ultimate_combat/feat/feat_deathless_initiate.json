@@ -1,0 +1,41 @@
+{
+  "slug": "feat_deathless_initiate",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Бессмертный Посвященный",
+  "nameEn": "Deathless Initiate",
+  "parentSlug": null,
+  "order": 128,
+  "description": "Не ошеломлены при использовании черты Крепкий Орешек; получает +2 к броскам урона в ближнем бою",
+  "body": "Для вас грядущая смерть - это зов гнева.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Вын 13, орк или полуорк, Крепкий Орешек, Двужильный, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, Вын 13, орк или полуорк, [Крепкий Орешек](/entries/core_rulebook/feat/feat_diehard), [Двужильный](/entries/core_rulebook/feat/feat_endurance), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы не считаетесь ошеломленным, когда используете черту *Крепкий Орешек*, но если вы делаете какие-либо действия во время вашего хода, когда у вас 0 или меньше пунктов здоровья, вы получаете 1 пункт урона. Кроме того, используя черту *Крепкий Орешек*, вы получаете бонус +2 к атакам ближнего боя и броскам урона.",
+      "sections": []
+    }
+  ]
+}

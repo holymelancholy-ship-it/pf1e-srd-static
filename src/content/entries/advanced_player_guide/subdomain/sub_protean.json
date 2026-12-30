@@ -1,0 +1,43 @@
+{
+  "slug": "sub_protean",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Многообразных",
+  "nameEn": "Protean",
+  "parentSlug": "dom_chaos",
+  "order": 7688,
+  "description": "",
+  "body": "Многообразные - раса хаотически нейтральных потусторонних существ.",
+  "details": {
+    "gods": [
+      "Бесмара",
+      "Горум",
+      "Ровагуг",
+      "Сивана"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_chaos",
+        "title": "Сфера Хаоса",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Клинок хаоса](/entries/core_rulebook/class_feature/dom_chaos_power_2) ([Сфера Хаоса](/entries/core_rulebook/domain/dom_chaos)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - замешательство, низшее, 3 - марево, 6 - потусторонний слуга (только многообразные).",
+      "sections": []
+    }
+  ]
+}

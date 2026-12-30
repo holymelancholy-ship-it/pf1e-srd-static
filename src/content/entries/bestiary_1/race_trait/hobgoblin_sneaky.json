@@ -1,0 +1,14 @@
+{
+  "slug": "hobgoblin_sneaky",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Скрытный",
+  "nameEn": "Sneaky",
+  "parentSlug": "hobgoblin",
+  "order": 22,
+  "description": "",
+  "body": "Хобгоблины получают +4 (народ) к проверкам Скрытности.",
+  "details": {},
+  "sections": []
+}

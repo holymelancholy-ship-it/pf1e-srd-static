@@ -1,0 +1,17 @@
+{
+  "slug": "paladin_milost_bozhestva",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Милость божества",
+  "nameEn": "Divine Grace",
+  "parentSlug": "paladin",
+  "order": 28,
+  "description": "",
+  "body": "Начиная со 2 уровня паладин добавляет положительный модификатор своей Харизмы (если у него он есть) ко всем попыткам пройти испытания.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_desert_dweller",
+  "book": "inner_sea_world_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Пустынный житель",
+  "nameEn": "Desert Dweller",
+  "parentSlug": null,
+  "order": 686,
+  "description": "Уменьшите эффекты голода, жажды и сильной жары",
+  "body": "Вы немало времени прожили в пустыне и стали устойчивы к невыносимой жаре, голоду и жажде.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Джеймс Мэдрокс",
+        "isMain": true,
+        "alias": "https://vk.com/id538870181"
+      }
+    ],
+    "shortRequirements": "Вын 13, Выживание 1."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 13, Выживание 1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "невыносимую жару вы воспринимаете как сильную, а сильную - как обычную жару. Обычная жара на вас не влияет. Кроме того, вы получаете бонус +4 ко всем проверкам Выносливости против эффектов голода и жажды.",
+      "sections": []
+    }
+  ]
+}

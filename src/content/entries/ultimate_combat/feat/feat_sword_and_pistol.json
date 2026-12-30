@@ -1,0 +1,48 @@
+{
+  "slug": "feat_sword_and_pistol",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Меч И Пистолет",
+  "nameEn": "Sword And Pistol",
+  "parentSlug": "feat_snap_shot",
+  "order": 470,
+  "description": "Дальние атаки не провоцируют внеочередные атаки",
+  "body": "Вы без труда соединяете оружие ближнего и дальнего боя.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, Стрельба Вблизи, Быстрый Выстрел, Выстрела Навскидку, Парное Оружие, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Стрельба Вблизи](/entries/core_rulebook/feat/feat_point_blank_shot), [Быстрый Выстрел](/entries/core_rulebook/feat/feat_rapid_shot), *Выстрела Навскидку*, [Парное Оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы используете черту *Парное Оружие* и владеете оружием ближнего боя и арбалетом или огнестрельным оружием, ваши атаки с помощью арбалета или огнестрельного оружия не вызывают никаких внеочередных атак со стороны противников, которым вы угрожаете своим оружием ближнего боя.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Проведение дистанционной атаки провоцирует внеочередные атаки.",
+      "sections": []
+    }
+  ]
+}

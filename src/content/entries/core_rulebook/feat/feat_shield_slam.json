@@ -1,0 +1,34 @@
+{
+  "slug": "feat_shield_slam",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Таран щитом",
+  "nameEn": "Shield Slam",
+  "parentSlug": "feat_improved_shield_bash",
+  "order": 839,
+  "description": "Возможна попытка протаранить противника при ударе щитом",
+  "body": "Вы умеете отшвыривать противника щитом.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Удар щитом+, Парное оружие, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Удар щитом+](/entries/core_rulebook/feat/feat_improved_shield_bash), [Обращение со щитом](/entries/core_rulebook/feat/feat_shield_proficiency), [Парное оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Попав по противнику ударом щита, вы также получаете дополнительную попытку тарана, применяя результат своей проверки попадания вместо проверки маневра. При этом вы не провоцируете внеочередных атак. Те, кто не может отлететь назад из-за стены или другой преграды, падают, пролетев максимально возможное расстояние, и оказываются распластаны. Вы можете продвинуться вслед за отлетевшим, если способны сделать широкий шаг или использовать сопутствующее действие для перемещения.",
+      "sections": []
+    }
+  ]
+}

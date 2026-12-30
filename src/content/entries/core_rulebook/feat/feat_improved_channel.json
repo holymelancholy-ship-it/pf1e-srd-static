@@ -1,0 +1,34 @@
+{
+  "slug": "feat_improved_channel",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Великая божественная сила",
+  "nameEn": "Improved Channel",
+  "parentSlug": null,
+  "order": 190,
+  "description": "+2 к СЛ испытаний против проводимой вами энергии",
+  "body": "Проводимой вами энергии трудно противостоять.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Классовая особенность,позволяющая проводить энергию"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая способность, позволяющая проводить энергию.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "СЛ испытаний против проводимой вами энергии увеличивается на 2.",
+      "sections": []
+    }
+  ]
+}

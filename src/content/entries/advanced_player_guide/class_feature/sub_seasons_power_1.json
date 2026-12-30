@@ -1,0 +1,17 @@
+{
+  "slug": "sub_seasons_power_1",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Нетронутый Погодой",
+  "nameEn": "Untouched by the Seasons",
+  "parentSlug": "sub_seasons",
+  "order": 7647,
+  "description": "",
+  "body": "Касаясь существа, вы можете дать ему преимущества защиты от непогоды, которые длятся 1 час на уровень жреца. Вы можете использовать эту способность количество раз в день, равное 3 + ваш Модификатор Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

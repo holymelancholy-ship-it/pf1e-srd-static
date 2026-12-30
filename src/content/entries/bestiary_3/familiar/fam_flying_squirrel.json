@@ -1,0 +1,16 @@
+{
+  "slug": "fam_flying_squirrel",
+  "book": "bestiary_3",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Белка-летяга",
+  "nameEn": "Flying Squirrel",
+  "parentSlug": null,
+  "order": 5902,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Полёта",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Полёта"
+  },
+  "sections": []
+}

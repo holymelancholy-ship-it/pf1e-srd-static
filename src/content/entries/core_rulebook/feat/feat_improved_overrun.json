@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_overrun",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Вторжение+",
+  "nameEn": "Improved Overrun",
+  "parentSlug": "feat_power_attack",
+  "order": 210,
+  "description": "+2 к попыткам вторжения, не провоцируете внеочередных атак",
+  "body": "Вы умеете вторгаться в чужое пространство.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Сокрушительный удар"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Совершая маневр вторжения, вы не провоцируете внеочередных атак. Вы также получаете +2 к проверкам этого маневра и к ЗБМ против чужих попыток вторгнуться на вашу клетку. Кроме того, жертва вашего вторжения не может просто отскочить.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Производя маневр вторжения, вы провоцируете внеочередные атаки.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "feat_improved_counterspell",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер контрзаклинаний",
+  "nameEn": "Improved Counterspell",
+  "parentSlug": null,
+  "order": 443,
+  "description": "Вы творите контрзаклинания чарами той же школы",
+  "body": "Вы умеете нейтрализовывать одни чары другими.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вы можете применять в качестве контрзаклинаний чары той же школы и более высокого круга, чем нейтрализуемое заклинание.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете нейтрализовывать заклинание только другим таким же или специально предназначенным для нейтрадизации соответствующего заклинания.",
+      "sections": []
+    }
+  ]
+}

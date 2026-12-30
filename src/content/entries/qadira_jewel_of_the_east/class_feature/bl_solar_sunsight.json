@@ -1,0 +1,17 @@
+{
+  "slug": "bl_solar_sunsight",
+  "book": "qadira_jewel_of_the_east",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Солнечный свет (Sunsight)",
+  "nameEn": "",
+  "parentSlug": "bl_solar",
+  "order": 8528,
+  "description": "",
+  "body": "на 1 уровне вы получаете сумеречное зрение и не можете быть растеряны. Если у вас уже есть сумеречное зрение, вы получаете бонус +4 к испытаниям против ослепляющих эффектов.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

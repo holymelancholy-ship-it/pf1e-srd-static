@@ -1,0 +1,17 @@
+{
+  "slug": "sch_wu_xing_water",
+  "book": "ultimate_magic",
+  "entityType": "arcane_school",
+  "subtype": "У-син",
+  "title": "Школа воды",
+  "nameEn": "Wu Xing Water",
+  "parentSlug": null,
+  "order": 6955,
+  "description": "Элементалист воды черпает магию из глубин океана. Его сила также изменчива, сокрушая врагов могучими волнами или истощая их бесконечной эрозией.",
+  "body": "",
+  "details": {
+    "schoolType": "wuXing",
+    "schoolTypeName": "У-син"
+  },
+  "sections": []
+}

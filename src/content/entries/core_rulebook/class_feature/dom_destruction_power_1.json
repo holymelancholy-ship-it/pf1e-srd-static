@@ -1,0 +1,17 @@
+{
+  "slug": "dom_destruction_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Разрушительный удар",
+  "nameEn": "Destructive Smite",
+  "parentSlug": "dom_destruction",
+  "order": 7554,
+  "description": "",
+  "body": "Вы обретаете способность наносить особенно сильный удар в ближнем бою, добавляя к урону бонус (боевой дух), равный 1/2 уровня жреца (минимум 1). Вы должны объявить, что используете эту способность, до атаки. Вы можете применять эту способность 3 + модификатор вашей Мудрости раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

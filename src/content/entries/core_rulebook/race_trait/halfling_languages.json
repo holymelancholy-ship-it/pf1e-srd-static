@@ -1,0 +1,14 @@
+{
+  "slug": "halfling_languages",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Languages",
+  "parentSlug": "halfling",
+  "order": 27,
+  "description": "",
+  "body": "Полурослики начинают игру со знанием всеобщего и полуросличьего языков. Полурослики с высоким значением Интеллекта могут выбрать дополнительные языки из следующего списка: гномий, гоблинский, дварфийский, эльфийский.",
+  "details": {},
+  "sections": []
+}

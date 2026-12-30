@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_two_weapon_fighting",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Парное оружие+",
+  "nameEn": "Improved Two Weapon Fighting",
+  "parentSlug": "feat_two_weapon_fighting",
+  "order": 585,
+  "description": "Вы способны дважды атаковать неведущей рукой",
+  "body": "Вы хорошо умеете драться парным оружием.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Парное оружие, Лвк 17, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 17, [Парное оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете вторую атаку в раунд оружием в неведущей руке, но со штрафом -5.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы можете совершать оружием в неведущей руке только одну атаку в раунд.",
+      "sections": []
+    }
+  ]
+}

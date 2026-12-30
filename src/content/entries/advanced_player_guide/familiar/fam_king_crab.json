@@ -1,0 +1,16 @@
+{
+  "slug": "fam_king_crab",
+  "book": "advanced_player_guide",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Краб",
+  "nameEn": "King Crab",
+  "parentSlug": null,
+  "order": 5913,
+  "description": "",
+  "body": "Хозяин получает +2 к проверкам против захвата",
+  "details": {
+    "masterBonus": "Хозяин получает +2 к проверкам против захвата"
+  },
+  "sections": []
+}

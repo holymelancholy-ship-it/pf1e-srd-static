@@ -1,0 +1,48 @@
+{
+  "slug": "feat_quick_dirty_trick",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрый Грязный Трюк",
+  "nameEn": "Quick Dirty Trick",
+  "parentSlug": null,
+  "order": 175,
+  "description": "Можете выполнить грязный трюк вместо одной из ваших рукопашных атак",
+  "body": "Вы можете совершить трюк и провести атаку до того, как ваш противник станет мудрее.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Грязный Трюк+, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Грязный Трюк+](/entries/advanced_player_guide/feat/feat_improved_dirty_trick), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В свой ход вы можете использовать один боевой маневр Грязный Трюк вместо одной из ваших рукопашных атак. Вы должны выбрать рукопашную атаку с самым высоким базовым бонусом атаки, чтобы совершить боевой маневр Грязный Трюк.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Боевой маневр Грязный Трюк - основное действие.",
+      "sections": []
+    }
+  ]
+}

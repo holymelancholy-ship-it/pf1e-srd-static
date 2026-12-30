@@ -1,0 +1,41 @@
+{
+  "slug": "feat_double_slice",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Сила двух рук",
+  "nameEn": "Double Slice",
+  "parentSlug": "feat_two_weapon_fighting",
+  "order": 749,
+  "description": "Вы добавляете свой модификатор Силы к атакам неведущей рукой",
+  "body": "Вы бьете обеими руками с одинаковой силой.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Парное оружие"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 15, [Парное оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы добавляете свой модификатор Силы к урону от оружия, которое держите в неведущей руке.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы добавляете только половину своего модификатора Силы к урону от оружия, которое держите в неведушей руке.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "sch_wu_xing_earth",
+  "book": "ultimate_magic",
+  "entityType": "arcane_school",
+  "subtype": "У-син",
+  "title": "Школа земли",
+  "nameEn": "Wu Xing Earth",
+  "parentSlug": null,
+  "order": 6989,
+  "description": "Элементалист земли черпает силу из камней вокруг него, формируя ее и заставляя подчиниться своей воле. Он может использовать ее, чтобы защитить себя или заставить подняться и сокрушить врагов.",
+  "body": "",
+  "details": {
+    "schoolType": "wuXing",
+    "schoolTypeName": "У-син"
+  },
+  "sections": []
+}

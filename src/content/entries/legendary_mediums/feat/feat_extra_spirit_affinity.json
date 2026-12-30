@@ -1,0 +1,41 @@
+{
+  "slug": "feat_extra_spirit_affinity",
+  "book": "legendary_mediums",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительное сродство к духу",
+  "nameEn": "Extra Spirit Affinity",
+  "parentSlug": null,
+  "order": 276,
+  "description": "Вы получаете дополнительное свойство к духу.",
+  "body": "Вы научились контактировать с духами еще одним способом.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Классовая особенность Сродство к духу"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая особенность Сродство к духу.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете дополнительное свойство к духу.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Эту черту можно выбирать больше 1 раза.",
+      "sections": []
+    }
+  ]
+}

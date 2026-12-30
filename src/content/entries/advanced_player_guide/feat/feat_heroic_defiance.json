@@ -1,0 +1,41 @@
+{
+  "slug": "feat_heroic_defiance",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Героическое Неповиновение",
+  "nameEn": "Heroic defiance",
+  "parentSlug": null,
+  "order": 229,
+  "description": "Один раз в день откладывать наступление вредного состояния на 1 раунд",
+  "body": "Вы боретесь, когда другие упадут.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Крепкий Орешек, базовый спасбросок Стойкости +8"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Крепкий орешек](/entries/core_rulebook/feat/feat_diehard), [Двужильный](/entries/core_rulebook/feat/feat_endurance), базовое испытание Стойкости +8.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Один раз в день в качестве немедленного действия вы можете отсрочить наступление одного вредного состояния или расстройства (такого как паника, парализованность, оглушение и т. д.), включая постоянные и мгновенные состояния. Активация черты задерживает наступление условия до конца вашего следующего хода, после которого условие вступает в силу. Эта черта не влияет на урон по очкам жизни или урон от умений.",
+      "sections": []
+    }
+  ]
+}

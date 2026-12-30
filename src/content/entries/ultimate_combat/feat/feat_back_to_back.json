@@ -1,0 +1,41 @@
+{
+  "slug": "feat_back_to_back",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Спина К Спине",
+  "nameEn": "Back To Back",
+  "parentSlug": null,
+  "order": 793,
+  "description": "Получите +2 к КБ против противников, которые взяли вас в тиски",
+  "body": "Глаза твоего союзника твои, а твои - его.",
+  "details": {
+    "featTypes": [
+      "Черта командной работы"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Внимание 3 ранга."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Внимание 3 ранга.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока вы взяты в тиски и рядом союзник с этой чертой, вы получаете +2 к ситуационному бонусу КБ против атак противников, взявших вас в тиски.",
+      "sections": []
+    }
+  ]
+}

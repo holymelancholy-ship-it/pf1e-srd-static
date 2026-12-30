@@ -1,0 +1,16 @@
+{
+  "slug": "rogue_prodvinutye_priemy",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Продвинутые приемы",
+  "nameEn": "Advanced Talents",
+  "parentSlug": "rogue",
+  "order": 29,
+  "description": "",
+  "body": "",
+  "details": {
+    "featureOrder": 9
+  },
+  "sections": []
+}

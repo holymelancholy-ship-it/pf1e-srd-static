@@ -1,0 +1,41 @@
+{
+  "slug": "feat_combat_patrol",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Боевой Патруль",
+  "nameEn": "Combat patrol",
+  "parentSlug": null,
+  "order": 140,
+  "description": "Увеличение контролируемой зоны для внеочередных атак",
+  "body": "Вы проходите через поле битвы, сталкиваясь с угрозами, где бы они ни возникали.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Боевые Рефлексы, Подвижность, БМА +5"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Боевые рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes), [Подвижность](/entries/core_rulebook/feat/feat_mobility), БМА +5.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве полного действия вы можете, увеличить свою зону угрозы на 5 футов за каждые 5 пунктов своего БМА. До начала вашего следующего хода вы можете совершать внеочередные атаки против любого противника в этой области, который вызывает внеочередные атаки. Вы можете двигаться как часть этих атак, если ваше общее движение до следующего хода не превысит вашу скорость. Любое ваше движение провоцирует внеочередные атаки как обычно.",
+      "sections": []
+    }
+  ]
+}

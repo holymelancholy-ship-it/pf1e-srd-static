@@ -1,0 +1,41 @@
+{
+  "slug": "feat_fortified_armor_training",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастерство Ношения Усиленнной Брони",
+  "nameEn": "Fortified Armor Training",
+  "parentSlug": null,
+  "order": 461,
+  "description": "Разбейте броню или щит, чтобы превратить критический удар в обычный удар",
+  "body": "Вы научились позволять своей броне переносить самые страшные атаки.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Опытный с броней или щитом."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Опытный с броней или щитом.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если противник наносит критический удар против вас, вы можете превратить критический удар в обычный. Если вы это сделаете, то ваша броня или ваш щит получает состояние сломан (ваш выбор).",
+      "sections": []
+    }
+  ]
+}

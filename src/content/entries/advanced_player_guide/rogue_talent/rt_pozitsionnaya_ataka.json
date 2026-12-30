@@ -1,0 +1,18 @@
+{
+  "slug": "rt_pozitsionnaya_ataka",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Позиционная Атака",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9540,
+  "description": "",
+  "body": "Один раз в день, когда плут с этим приемом поражает существо атакой ближнего боя, он может двигаться на 30 футов, не вызывая внеочередные атаки. Движение должно заканчиваться в пространстве рядом с существом, пораженным атакой ближнего боя.",
+  "details": {
+    "powerOrder": 40,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

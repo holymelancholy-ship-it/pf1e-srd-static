@@ -1,0 +1,41 @@
+{
+  "slug": "feat_efreeti_touch",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Касание Ифрита",
+  "nameEn": "Efreeti Touch",
+  "parentSlug": "feat_efreeti_stance",
+  "order": 360,
+  "description": "Можете испустить конус огня, который может поджечь противников",
+  "body": "Ваше знание секретов палящего ветра и палящего солнца позволяет вам собирать пламя в свои руки и высвобождать их в пучину стихийного огня.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 15, Мдр 17, Стиль Ифрита, Стойка Ифрита, Стихийный Кулак, Мастер Кулачного Боя, БМА +13 или монах 11 уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 15, Мдр 17, [Стиль Ифрита](/entries/ultimate_combat/feat/feat_efreeti_style), [Стойка Ифрита](/entries/ultimate_combat/feat/feat_efreeti_stance), [Стихийный Кулак](/entries/advanced_player_guide/feat/feat_elemental_fist), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), БМА +13 или монах 11 уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании Стиля Ифрита в качестве основного действия вы можете потратить два использования *Стихийного Кулака* на то, чтобы выпустить 15-футовый конусообразный взрыв пламени. Существа, пойманные в конус, получают урон от невооруженного удара и урон от огня от вашего *Стихийного Кулака* и загораются. Успешное испытание Реакция (СЛ 10 + 1/2 уровня вашего персонажа + ваш модификатор Мудрости) уменьшает урон вдвое и предотвращает возгорание.",
+      "sections": []
+    }
+  ]
+}

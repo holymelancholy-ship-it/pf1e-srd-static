@@ -1,0 +1,41 @@
+{
+  "slug": "feat_weapon_focus",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Уверенное владение оружием",
+  "nameEn": "Weapon Focus",
+  "parentSlug": null,
+  "order": 858,
+  "description": "+1 к атакам выбранным оружием",
+  "body": "Выберите один вид оружия. Для этой черты видами оружия также считаются безоружный удар, захват и луч (если вы заклинатель).",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Обращение с оружием, БМА +1"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Обращение с выбранным оружием, БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +1 к атакам выбранным оружием.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Эту черту можно брать несколько раз. Ее преимущества не складываются. Каждый раз вам нужно выбирать новый вид оружия.",
+      "sections": []
+    }
+  ]
+}

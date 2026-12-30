@@ -1,0 +1,48 @@
+{
+  "slug": "feat_deepsight",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Глубокий Взгляд",
+  "nameEn": "Deepsight",
+  "parentSlug": null,
+  "order": 232,
+  "description": "Ваше ночное зрение имеет радиус 120 футов",
+  "body": "Ваши чувства особенно обострены в полной темноте.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Ночное зрение 60 футов"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Ночное Зрение 60 футов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Ваше Ночное Зрение имеет радиус 120 футов.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Ночное Зрение обычно работает на 60 или 90 футов.",
+      "sections": []
+    }
+  ]
+}

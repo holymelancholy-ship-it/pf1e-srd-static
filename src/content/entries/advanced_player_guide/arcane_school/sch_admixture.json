@@ -1,0 +1,32 @@
+{
+  "slug": "sch_admixture",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа примесей",
+  "nameEn": "Admixture",
+  "parentSlug": null,
+  "order": 6964,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Разрушение](/entries/core_rulebook/arcane_school/sch_evocation).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют [Сгусток Энергии](/entries/core_rulebook/school_power/sch_evocation_sgustok_energii_ps) и [Стена Стихий](/entries/core_rulebook/school_power/sch_evocation_stena_stihiy_ps) способности школы Разрушение.",
+      "sections": []
+    }
+  ]
+}

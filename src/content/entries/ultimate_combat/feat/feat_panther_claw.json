@@ -1,0 +1,41 @@
+{
+  "slug": "feat_panther_claw",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Коготь Пантеры",
+  "nameEn": "Panther Claw",
+  "parentSlug": "feat_panther_style",
+  "order": 363,
+  "description": "Ответный удар как свободное действие, а не как быстрое действие",
+  "body": "Вы наносите серию быстрых ударов по противникам, которые пытаются атаковать вас, когда вы двигаетесь.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мдр 15, Боевые Рефлексы, Мастер Кулачного Боя, Стиль Пантеры."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Мдр 15, [Боевые Рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Стиль Пантеры](/entries/ultimate_combat/feat/feat_panther_style).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании Стиля Пантеры вы можете провести свободное действие вместо того, чтобы совершать быстрое действие, чтобы нанести ответный удар без оружия. В свой ход вы можете наносить ответный удар без оружия количество раз, равное вашему модификатору Мудрости.",
+      "sections": []
+    }
+  ]
+}

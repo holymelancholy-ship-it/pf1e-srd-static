@@ -1,0 +1,14 @@
+{
+  "slug": "half_elf_adaptability",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Приспособляемость",
+  "nameEn": "Adaptability",
+  "parentSlug": "half_elf",
+  "order": 28,
+  "description": "",
+  "body": "Полуэльфы получают на 1 уровне дополнительную черту Эксперт в навыке по выбору игрока.",
+  "details": {},
+  "sections": []
+}

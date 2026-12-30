@@ -1,0 +1,18 @@
+{
+  "slug": "rat_zaputyvanie_lezviem",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Запутывание Лезвием*",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9705,
+  "description": "",
+  "body": "Когда плут с этим приемом поражает существо атакой ближнего боя, которая наносит урон Атакой Исподтишка, цель не может сделать 5-футовый шаг до начала следующего хода плута.",
+  "details": {
+    "powerOrder": 5,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

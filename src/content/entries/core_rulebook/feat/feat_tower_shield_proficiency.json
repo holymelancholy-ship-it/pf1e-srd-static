@@ -1,0 +1,48 @@
+{
+  "slug": "feat_tower_shield_proficiency",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Обращение с башенным щитом",
+  "nameEn": "Tower Shield Proficiency",
+  "parentSlug": "feat_shield_proficiency",
+  "order": 532,
+  "description": "Нет штрафов к атакам при использовании башенного щита",
+  "body": "Вы умеете драться с башенным щитом в руках.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Обращение со щитом"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Обращение со щитом](/entries/core_rulebook/feat/feat_shield_proficiency).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда у вас в руках башенный щит, штраф за доспехи от него налагается только на навыки, зависящие от Силы и Ловкости.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Если вы не умеете обращаться с щитом, штраф за доспехи от него налагается на все атаки и навыки, для применения которых нужно двигаться, включая Верховую езду.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Воины изначально имеют дополнительную черту Обращение с башенным щитом. Им не нужно брать ее отдельно.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "ranger_vyslezhivanie",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Выслеживание",
+  "nameEn": "Track",
+  "parentSlug": "ranger",
+  "order": 30,
+  "description": "",
+  "body": "Следопыт добавляет половину своего уровня (минимум 1) к проверкам Выживания при выслеживании.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

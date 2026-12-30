@@ -1,0 +1,16 @@
+{
+  "slug": "fam_monkey",
+  "book": "core_rulebook",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Обезьяна",
+  "nameEn": "Monkey",
+  "parentSlug": null,
+  "order": 5919,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Акробатики",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Акробатики"
+  },
+  "sections": []
+}

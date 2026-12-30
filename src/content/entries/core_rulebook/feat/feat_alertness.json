@@ -1,0 +1,26 @@
+{
+  "slug": "feat_alertness",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Бдительность",
+  "nameEn": "Alertness",
+  "parentSlug": null,
+  "order": 117,
+  "description": "+2 к проверкам Внимания и Проницательности",
+  "body": "Вы замечаете то, что упускают другие.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам Внимания и Проницательности. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему возрастает до +4.",
+      "sections": []
+    }
+  ]
+}

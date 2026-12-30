@@ -1,0 +1,17 @@
+{
+  "slug": "dom_plains_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Наскок",
+  "nameEn": "Note from Nethys",
+  "parentSlug": "dom_plains",
+  "order": 7593,
+  "description": "",
+  "body": "На 6-м уровне вы можете использовать специальную атаку Наскок один раз в день. Вы можете использовать ее один дополнительный раз в день на каждые 3 уровня после 6-го.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

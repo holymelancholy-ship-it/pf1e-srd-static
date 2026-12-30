@@ -1,0 +1,41 @@
+{
+  "slug": "feat_dimensional_maneuvers",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Пространственный Маневр",
+  "nameEn": "Dimensional Maneuvers",
+  "parentSlug": "feat_dimensional_dervish",
+  "order": 679,
+  "description": "Получите +4 к проверкам боевых маневров при использовании Пространственного дервиша",
+  "body": "Ваша быстрая телепортация делает ваши боевые маневры более сложными, чтобы их избежать.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Способность использовать классовую черту беспрепятственный шаг или заклинание дверь в пространстве, Пространственная Ловкость, Пространственное Нападение, Пространственный Дервиш, БМА +9."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Способность использовать классовую черту беспрепятственный шаг или заклинание *дверь в пространстве*, [Пространственная Ловкость](/entries/ultimate_combat/feat/feat_dimensional_agility), [Пространственное Нападение](/entries/ultimate_combat/feat/feat_dimensional_assault), [Пространственный Дервиш](/entries/ultimate_combat/feat/feat_dimensional_dervish), БМА +9.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании черты *Пространственный Дервиш* вы получаете бонус +4 к проверкам боевых маневров, чтобы таранить, разоружать, перемещать или сбивать с ног противника.",
+      "sections": []
+    }
+  ]
+}

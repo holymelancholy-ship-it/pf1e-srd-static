@@ -1,0 +1,18 @@
+{
+  "slug": "rp_metatel",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Метатель",
+  "nameEn": "Hurling",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 30,
+  "description": "",
+  "body": "Как Малый Метатель, но варвар может увеличить приращение дальности до 20 футов или увеличить размер объекта с метанием на одну категорию размеров. У варвара должен быть дар Малый Метатель, чтобы выбрать этот дар ярости. Варвар должен быть как минимум 8-го уровня, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 30,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

@@ -1,0 +1,578 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import SectionTree from "../../../../components/SectionTree.astro";
+import { ENTITY_TYPE_LABELS, getBookMap, withBase } from "../../../../lib/srd";
+
+export async function getStaticPaths() {
+  const entries = await getCollection("entries");
+  return entries.map((entry) => ({
+    params: {
+      book: entry.data.book,
+      type: entry.data.entityType,
+      slug: entry.data.slug,
+    },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+const bookMap = await getBookMap();
+const book = bookMap.get(data.book);
+const abbr = book?.abbr ?? data.book;
+
+const allEntries = await getCollection("entries");
+const parent = data.parentSlug
+  ? allEntries.find((e) => e.data.slug === data.parentSlug)
+  : undefined;
+const isDomainLike = data.entityType === "domain" || data.entityType === "subdomain" || data.entityType === "inquisition";
+const isBloodline = data.entityType === "bloodline";
+const domainPowers = (isDomainLike || isBloodline)
+  ? allEntries
+      .filter((e) => e.data.parentSlug === data.slug && e.data.entityType === "class_feature")
+      .sort((a, b) => {
+        const aOrd = Number((a.data.details as Record<string, unknown>)?.featureOrder ?? 999);
+        const bOrd = Number((b.data.details as Record<string, unknown>)?.featureOrder ?? 999);
+        return aOrd - bOrd;
+      })
+  : [];
+const children = allEntries.filter(
+  (e) =>
+    e.data.parentSlug === data.slug &&
+    e.data.book === data.book &&
+    !((isDomainLike || isBloodline) && e.data.entityType === "class_feature")
+);
+const domainGods = isDomainLike && Array.isArray((data.details as Record<string, unknown>)?.gods)
+  ? ((data.details as Record<string, unknown>).gods as string[])
+  : [];
+const domainSubdomains = data.entityType === "domain"
+  ? allEntries
+      .filter((e) => e.data.entityType === "subdomain" && e.data.parentSlug === data.slug)
+      .sort((a, b) => a.data.title.localeCompare(b.data.title, "ru"))
+  : [];
+const subdomainParents = data.entityType === "subdomain" && Array.isArray((data.details as Record<string, unknown>)?.parentDomains)
+  ? ((data.details as Record<string, unknown>).parentDomains as Array<{ slug: string; title: string; book: string }>)
+  : [];
+const detailPairs = Object.entries(data.details ?? {}).filter(([key]) => key !== "shortRequirements").filter(
+  ([k]) => !(isDomainLike && (k === "gods" || k === "parentDomains"))
+);
+
+const DETAIL_LABELS: Record<string, string> = {
+  maleNames: "Мужские имена",
+  femaleNames: "Женские имена",
+  alignment: "\u041c\u0438\u0440\u043e\u0432\u043e\u0437\u0437\u0440\u0435\u043d\u0438\u0435",
+  hitDie: "\u041a\u043e\u0441\u0442\u044c \u0437\u0434\u043e\u0440\u043e\u0432\u044c\u044f",
+  startingWealth: "\u041d\u0430\u0447\u0430\u043b\u044c\u043d\u043e\u0435 \u0431\u043e\u0433\u0430\u0442\u0441\u0442\u0432\u043e",
+  skillRanksPerLevel: "\u041f\u0443\u043d\u043a\u0442\u044b \u043d\u0430\u0432\u044b\u043a\u043e\u0432 \u0437\u0430 \u0443\u0440\u043e\u0432\u0435\u043d\u044c",
+  classSkills: "\u041a\u043b\u0430\u0441\u0441\u043e\u0432\u044b\u0435 \u043d\u0430\u0432\u044b\u043a\u0438",
+  featureOrder: "\u041f\u043e\u0440\u044f\u0434\u043e\u043a \u0432 \u0440\u043e\u0434\u0438\u0442\u0435\u043b\u0435",
+  abilityType: "\u0422\u0438\u043f \u0441\u043f\u043e\u0441\u043e\u0431\u043d\u043e\u0441\u0442\u0438",
+  powerOrder: "\u041f\u043e\u0440\u044f\u0434\u043e\u043a \u0432 \u0441\u043f\u0438\u0441\u043a\u0435",
+  powerGroup: "\u0412\u0438\u0434 \u0434\u0430\u0440\u0430 \u044f\u0440\u043e\u0441\u0442\u0438",
+  talentTier: "\u0421\u0442\u0443\u043f\u0435\u043d\u044c \u043f\u0440\u0438\u0435\u043c\u0430",
+  schoolType: "\u041a\u043e\u0434 \u0433\u0440\u0430\u0434\u0430\u0446\u0438\u0438",
+  schoolTypeName: "\u0413\u0440\u0430\u0434\u0430\u0446\u0438\u044f \u0448\u043a\u043e\u043b\u044b",
+  healEffect: "\u041b\u0435\u0447\u0435\u043d\u0438\u0435",
+  harmEffect: "\u041f\u043e\u0432\u0440\u0435\u0436\u0434\u0435\u043d\u0438\u0435",
+  gods: "\u0411\u043e\u0436\u0435\u0441\u0442\u0432\u0430",
+  keyAbility: "\u041a\u043b\u044e\u0447\u0435\u0432\u0430\u044f \u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0430",
+  armorCheckPenalty: "\u0428\u0442\u0440\u0430\u0444 \u0437\u0430 \u0434\u043e\u0441\u043f\u0435\u0445\u0438",
+  helpers: "\u041f\u043e\u043c\u043e\u0449\u044c \u0441 \u043f\u0435\u0440\u0435\u0432\u043e\u0434\u043e\u043c",
+  featTypes: "\u0422\u0438\u043f\u044b \u0447\u0435\u0440\u0442\u044b",
+};
+
+const CHILD_GROUP_LABELS: Record<string, string> = {
+  "race_trait:base": "Базовые штрихи народа",
+  "race_trait:alternate": "Альтернативные штрихи народа",
+};
+
+const groupMap = new Map<string, { label: string; items: typeof children }>();
+const ABILITY_BADGE: Record<string, string> = {
+  Ex: "\u042d\u043a\u0441",
+  Sp: "\u041f\u0441",
+  Su: "\u0421\u0432",
+  "Sp/Ex": "\u041f\u0441 \u0438\u043b\u0438 \u042d\u043a\u0441",
+  basic: "\u041e\u0431\u044b\u0447\u043d\u044b\u0439 (basic)",
+  advanced: "\u041f\u0440\u043e\u0434\u0432\u0438\u043d\u0443\u0442\u044b\u0439 (advanced)",
+  Standard: "\u041e\u0431\u044b\u0447\u043d\u044b\u0439 (Standard)",
+};
+
+for (const child of children) {
+  const isClassFeat = child.data.entityType === "class_feature" || child.data.entityType === "school_power";
+  const sub = isClassFeat ? "" : child.data.subtype.trim();
+  const groupKey = sub ? `${child.data.entityType}:${sub}` : child.data.entityType;
+  const fallback = sub
+    ? `${ENTITY_TYPE_LABELS[child.data.entityType]} (${sub})`
+    : ENTITY_TYPE_LABELS[child.data.entityType];
+  const label = CHILD_GROUP_LABELS[groupKey] ?? fallback;
+  const bucket = groupMap.get(groupKey) ?? { label, items: [] };
+  bucket.items.push(child);
+  groupMap.set(groupKey, bucket);
+}
+
+const childGroups = Array.from(groupMap.entries()).map(([groupKey, group]) => ({
+  label: group.label,
+  items: [...group.items].sort((a, b) => {
+    if (groupKey === "class_feature" || groupKey === "school_power") {
+      const aOrd = Number((a.data.details as Record<string, unknown>)?.featureOrder ?? 999);
+      const bOrd = Number((b.data.details as Record<string, unknown>)?.featureOrder ?? 999);
+      return aOrd - bOrd;
+    }
+    const aMod = /^[+-]\d/.test(a.data.title) ? 0 : 1;
+    const bMod = /^[+-]\d/.test(b.data.title) ? 0 : 1;
+    return aMod - bMod || a.data.title.localeCompare(b.data.title, "ru");
+  }),
+}));
+
+const typeLabel = ENTITY_TYPE_LABELS[data.entityType];
+const showSubtype = Boolean(data.subtype && data.subtype.trim() !== typeLabel);
+const bookHref = withBase(`/books/${data.book}`);
+const catalogHref = withBase(`/catalog/${data.entityType}`);
+const parentHref = parent
+  ? withBase(`/entries/${parent.data.book}/${parent.data.entityType}/${parent.data.slug}`)
+  : "";
+
+const ABILITY_VALUE_LABELS: Record<string, string> = {
+  Ex: "\u042d\u043a\u0441 (Ex)",
+  Sp: "\u041f\u0441 (Sp)",
+  Su: "\u0421\u0432 (Su)",
+  "Sp/Ex": "\u041f\u0441 \u0438\u043b\u0438 \u042d\u043a\u0441 (Sp/Ex)",
+};
+
+function buildSubGroups(parentSlug: string) {
+  const grandKids = allEntries
+    .filter((e) => e.data.parentSlug === parentSlug && e.data.book === data.book)
+    .sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title, "ru"));
+  const subGroups: Array<{ label: string; items: typeof grandKids }> = [];
+  const byLabel = new Map<string, typeof grandKids>();
+  for (const gk of grandKids) {
+    const lbl = gk.data.subtype.trim();
+    const bucket = byLabel.get(lbl);
+    if (bucket) {
+      bucket.push(gk);
+    } else {
+      const fresh = [gk];
+      byLabel.set(lbl, fresh);
+      subGroups.push({ label: lbl, items: fresh });
+    }
+  }
+  return { total: grandKids.length, subGroups };
+}
+
+interface InlineRun {
+  kind: "text" | "em" | "strong";
+  value: string;
+}
+
+function parseInlineRuns(text: string): InlineRun[] {
+  const runs: InlineRun[] = [];
+  const rx = /\*\*([^*]+)\*\*|\*([^*]+)\*/g;
+  let last = 0;
+  for (const m of text.matchAll(rx)) {
+    const idx = m.index ?? 0;
+    if (idx > last) {
+      runs.push({ kind: "text", value: text.slice(last, idx) });
+    }
+    if (m[1] !== undefined) {
+      runs.push({ kind: "strong", value: m[1] });
+    } else if (m[2] !== undefined) {
+      runs.push({ kind: "em", value: m[2] });
+    }
+    last = idx + m[0].length;
+  }
+  if (last < text.length) {
+    runs.push({ kind: "text", value: text.slice(last) });
+  }
+  return runs;
+}
+
+const domainPowerCards = domainPowers.map((pw) => {
+  const pwDetails = (pw.data.details ?? {}) as Record<string, unknown>;
+  const pwAb = ABILITY_BADGE[String(pwDetails.abilityType ?? "")] ?? "";
+  return {
+    href: withBase(`/entries/${pw.data.book}/${pw.data.entityType}/${pw.data.slug}`),
+    title: pw.data.title,
+    nameEn: pw.data.nameEn,
+    badge: pwAb,
+    paras: pw.data.body ? pw.data.body.split(/\n\n+/) : [],
+  };
+});
+
+const CLASS_CHILD_TYPES: Record<string, Array<{ type: string; label: string }>> = {
+  wizard: [
+    { type: "arcane_school", label: "\u0428\u043a\u043e\u043b\u044b \u043c\u0430\u0433\u0438\u0438" },
+    { type: "familiar", label: "\u0424\u0430\u043c\u0438\u043b\u044c\u044f\u0440\u044b" },
+  ],
+  cleric: [
+    { type: "domain", label: "\u0421\u0444\u0435\u0440\u044b" },
+    { type: "subdomain", label: "\u041f\u043e\u0434\u0441\u0444\u0435\u0440\u044b" },
+    { type: "channel_energy", label: "\u0411\u043e\u0436\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u0430\u044f \u0441\u0438\u043b\u0430" },
+  ],
+  druid: [
+    { type: "animal_companion", label: "\u0412\u0435\u0440\u043d\u044b\u0435 \u0437\u0432\u0435\u0440\u0438" },
+  ],
+  ranger: [
+    { type: "ranger_style", label: "\u0411\u043e\u0435\u0432\u044b\u0435 \u0441\u0442\u0438\u043b\u0438 \u0441\u043b\u0435\u0434\u043e\u043f\u044b\u0442\u0430" },
+    { type: "animal_companion", label: "\u0412\u0435\u0440\u043d\u044b\u0435 \u0437\u0432\u0435\u0440\u0438" },
+  ],
+  sorcerer: [
+    { type: "bloodline", label: "\u041d\u0430\u0441\u043b\u0435\u0434\u0438\u044f" },
+  ],
+  barbarian: [
+    { type: "rage_power", label: "\u0414\u0430\u0440\u044b \u044f\u0440\u043e\u0441\u0442\u0438" },
+  ],
+  rogue: [
+    { type: "rogue_talent", label: "\u0412\u043e\u0440\u043e\u0432\u0441\u043a\u0438\u0435 \u043f\u0440\u0438\u0435\u043c\u044b" },
+  ],
+};
+
+const classSubpages =
+  data.entityType === "class"
+    ? (CLASS_CHILD_TYPES[data.slug] ?? [])
+        .map((cfg) => {
+          const items = allEntries
+            .filter((e) => e.data.entityType === cfg.type && e.data.book === data.book)
+            .sort((a, b) => a.data.title.localeCompare(b.data.title, "ru"));
+          return {
+            label: cfg.label,
+            catalogHref: withBase(`/catalog/${cfg.type}?book=${data.book}`),
+            items: items.map((it) => ({
+              title: it.data.title,
+              nameEn: it.data.nameEn,
+              href: withBase(`/entries/${it.data.book}/${it.data.entityType}/${it.data.slug}`),
+            })),
+          };
+        })
+        .filter((grp) => grp.items.length > 0)
+    : [];
+
+const displaySections = data.entityType === "feat" && data.description
+  ? (() => {
+      const shortSec = {
+        id: "short_benefit",
+        title: "Краткое преимущество",
+        nameEn: "",
+        body: String(data.description),
+        sections: [],
+      };
+      const list = [...data.sections];
+      const benIdx = list.findIndex((s) => s.id === "benefit");
+      if (benIdx === -1) return [...list, shortSec];
+      list.splice(benIdx, 0, shortSec);
+      return list;
+    })()
+  : data.sections;
+
+function formatDetail(value: unknown): string {
+  if (value === null || value === undefined) return "";
+  if (typeof value === "string" && value in ABILITY_VALUE_LABELS) {
+    return ABILITY_VALUE_LABELS[value];
+  }
+  if (typeof value === "boolean") return value ? "\u0414\u0430" : "\u041d\u0435\u0442";
+  if (Array.isArray(value)) return value.map(String).join(", ");
+  if (typeof value === "object") return JSON.stringify(value);
+  return String(value);
+}
+---
+<BaseLayout title={data.title}>
+  <p class="muted">
+    <a href={bookHref}>{book?.title ?? data.book}</a>
+    {" | "}
+    <a href={catalogHref}>{typeLabel}</a>
+    {showSubtype && ` | ${ABILITY_VALUE_LABELS[data.subtype] ?? data.subtype}`}
+  </p>
+
+  <h1>
+    {data.title} <span class="badge">{abbr}</span>
+  </h1>
+  {data.nameEn && <p class="muted">{data.nameEn}</p>}
+
+  {parent && (
+    <p class="muted">
+      Родитель:{" "}
+      <a href={parentHref}>{parent.data.title}</a>
+    </p>
+  )}
+
+  {(domainGods.length > 0 || domainSubdomains.length > 0 || subdomainParents.length > 0) && (
+    <div class="card">
+      {domainGods.length > 0 && (
+        <p>
+          <strong>Божества:</strong> {domainGods.join(", ")}.
+        </p>
+      )}
+      {domainSubdomains.length > 0 && (
+        <p>
+          <strong>Связанные подсферы:</strong>{" "}
+          {domainSubdomains.map((sub, i) => (
+            <>
+              {i > 0 && ", "}
+              <a href={withBase(`/entries/${sub.data.book}/${sub.data.entityType}/${sub.data.slug}`)}>{sub.data.title}</a>
+            </>
+          ))}.
+        </p>
+      )}
+    </div>
+  )}
+
+  {data.description && data.entityType !== "subdomain" && (
+    <div class="card">
+      <p>
+        {isDomainLike && <><strong>Дарованные силы:</strong>{" "}</>}
+        {data.description}
+      </p>
+    </div>
+  )}
+
+  {data.body ? (
+    <SectionTree
+      sections={[{ id: "entry_body", title: "", nameEn: "", body: data.body, sections: [] }]}
+    />
+  ) : null}
+
+  {!isBloodline ? domainPowerCards.map((pw) => (
+    <section class="card">
+      <h3>
+        <a href={pw.href}>{pw.title}</a>
+        {pw.badge && <span> ({pw.badge})</span>}{" "}
+        {pw.nameEn && <span class="muted">({pw.nameEn})</span>}
+      </h3>
+      {pw.paras.map((para) => (
+        <p>
+          {parseInlineRuns(para).map((r) =>
+            r.kind === "strong" ? <strong>{r.value}</strong> : r.kind === "em" ? <em>{r.value}</em> : r.value
+          )}
+        </p>
+      ))}
+    </section>
+  )) : null}
+
+  {data.entityType === "class" ? (
+    <>
+      {data.sections.filter((s) => s.id === "role").length > 0 && (
+        <SectionTree sections={data.sections.filter((s) => s.id === "role")} />
+      )}
+      {detailPairs.length > 0 && (
+        <div class="card">
+          <h2>Параметры</h2>
+          {detailPairs.map(([key, val]) => (
+            <div>
+              <strong>{DETAIL_LABELS[key] ?? key}:</strong> {formatDetail(val)}
+            </div>
+          ))}
+        </div>
+      )}
+      {data.sections.filter((s) => s.id !== "role" && s.id !== "ex_members").length > 0 && (
+        <SectionTree sections={data.sections.filter((s) => s.id !== "role" && s.id !== "ex_members")} />
+      )}
+    </>
+  ) : (
+    <>
+      {data.sections.length > 0 && (
+        <>
+          {data.entityType === "arcane_school" && <h2>Способности</h2>}
+          <SectionTree sections={displaySections} />
+        </>
+      )}
+      {isBloodline ? domainPowerCards.map((pw) => (
+        <section class="card">
+          <h3>
+            <a href={pw.href}>{pw.title}</a>
+            {pw.badge && <span> ({pw.badge})</span>}{" "}
+            {pw.nameEn && <span class="muted">({pw.nameEn})</span>}
+          </h3>
+          {pw.paras.map((para) => (
+            <p>
+              {parseInlineRuns(para).map((r) =>
+                r.kind === "strong" ? <strong>{r.value}</strong> : r.kind === "em" ? <em>{r.value}</em> : r.value
+              )}
+            </p>
+          ))}
+        </section>
+      )) : null}
+      {detailPairs.length > 0 && (
+        <div class="card">
+          <h2>Параметры</h2>
+          {detailPairs.map(([key, val]) => (
+            <div>
+              <strong>{DETAIL_LABELS[key] ?? key}:</strong> {formatDetail(val)}
+            </div>
+          ))}
+        </div>
+      )}
+    </>
+  )}
+
+  {classSubpages.length > 0 ? (
+    <div class="card">
+      <h2>Дочерние разделы класса</h2>
+      {classSubpages.map((grp) => (
+        <details>
+          <summary>
+            <strong>{grp.label}</strong> ({grp.items.length}) ?{" "}
+            <a href={grp.catalogHref}>{grp.label} ({abbr})</a>
+          </summary>
+          <ul>
+            {grp.items.map((it) => (
+              <li>
+                <a href={it.href}>{it.title}</a>
+                {it.nameEn ? <span class="muted"> ({it.nameEn})</span> : null}
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </div>
+  ) : null}
+
+  {childGroups.map((group) =>
+    data.entityType === "feat" ? (
+      <div class="card">
+        <h2>Развитие ветки</h2>
+        <ul>
+          {group.items.map((child) => (
+            <li>
+              
+                <strong>{child.data.title}</strong>
+              </a>
+              {child.data.nameEn && <span class="muted"> ({child.data.nameEn})</span>}{" "}
+              <span class="badge">{bookMap.get(child.data.book)?.abbr ?? child.data.book}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ) : (
+    <div class="card">
+      <h2>{group.label}</h2>
+      {group.items.map((child) => {
+        const childHref = withBase(
+          `/entries/${child.data.book}/${child.data.entityType}/${child.data.slug}`
+        );
+        const detailsObj = child.data.details ?? {};
+        const rawAbType = String(detailsObj["abilityType"] ?? "");
+        const abilityBadge = ABILITY_BADGE[rawAbType] ?? "";
+        return (
+          <div class="child-entry">
+            <h3>
+              <a href={childHref}>{child.data.title}</a>
+              {abilityBadge && <span> ({abilityBadge})</span>}{" "}
+              {child.data.nameEn && <span class="muted">({child.data.nameEn})</span>}{" "}
+              <span class="badge">
+                {bookMap.get(child.data.book)?.abbr ?? child.data.book}
+              </span>
+            </h3>
+            {child.data.body &&
+              child.data.body.split(/\n\n+/).map((para) => (
+                <p>
+                  {parseInlineRuns(para).map((r) =>
+                    r.kind === "strong" ? <strong>{r.value}</strong> : r.kind === "em" ? <em>{r.value}</em> : r.value
+                  )}
+                </p>
+              ))}
+            {child.data.slug === "wizard_misticheskaya_svyaz" && (
+              <p>
+                <a href={withBase(`/catalog/familiar?book=${data.book}`)}>
+                  Фамильяры ({abbr})
+                </a>
+              </p>
+            )}
+            {child.data.slug === "wizard_shkola_magii" && (
+              <p>
+                <a href={withBase(`/catalog/arcane_school?book=${data.book}`)}>
+                  Школы магии ({abbr})
+                </a>
+              </p>
+            )}
+            {(child.data.nameEn === "Domains" || child.data.slug.startsWith("cleric_sfer")) && (
+              <p>
+                <a href={withBase(`/catalog/domain?book=${data.book}`)}>
+                  Сферы ({abbr})
+                </a>
+              </p>
+            )}
+            {(child.data.nameEn === "Nature Bond" || child.data.nameEn === "Hunter's Bond" || child.data.slug.startsWith("druid_prirodn") || child.data.slug.startsWith("ranger_sovmest")) && (
+              <p>
+                <a href={withBase(`/catalog/animal_companion?book=${data.book}`)}>
+                  Верные звери ({abbr})
+                </a>
+              </p>
+            )}
+            {child.data.slug === "rogue_vorovskie_priemy" && (
+              <p>
+                <a href={withBase(`/catalog/rogue_talent?book=${data.book}`)}>
+                  Воровские приемы ({abbr})
+                </a>
+              </p>
+            )}
+            {child.data.slug === "rogue_prodvinutye_priemy" && (
+              <p>
+                <a href={withBase(`/catalog/rogue_talent?book=${data.book}`)}>
+                  Продвинутые приемы ({abbr})
+                </a>
+              </p>
+            )}
+            {child.data.slug === "ranger_cherta_boevogo_stilya" && (
+              <p>
+                <a href={withBase(`/catalog/ranger_style?book=${data.book}`)}>
+                  Боевые стили ({abbr})
+                </a>
+              </p>
+            )}
+            {child.data.slug === "sorcerer_nasledie" && (
+              <p>
+                <a href={withBase(`/catalog/bloodline?book=${data.book}`)}>
+                  Наследия ({abbr})
+                </a>
+              </p>
+            )}
+            {child.data.sections.length > 0 && (
+              <div class="tree-children">
+                <SectionTree sections={child.data.sections} />
+              </div>
+            )}
+            {(() => {
+              const nested = buildSubGroups(child.data.slug);
+              if (nested.total === 0) return null;
+              return (
+                <details class="toc-kids">
+                  <summary class="muted">({nested.total})</summary>
+                  {nested.subGroups.map((sg) => (
+                    <div class="tree-children">
+                      {sg.label && <h4>{sg.label}</h4>}
+                      {sg.items.map((sub) => {
+                        const subHref = withBase(
+                          `/entries/${sub.data.book}/${sub.data.entityType}/${sub.data.slug}`
+                        );
+                        const subDetails = sub.data.details ?? {};
+                        const subAb = ABILITY_BADGE[String(subDetails["abilityType"] ?? "")] ?? "";
+                        return (
+                          <div class="child-entry">
+                            <h3>
+                              <a href={subHref}>{sub.data.title}</a>
+                              {subAb && <span> ({subAb})</span>}{" "}
+                              {sub.data.nameEn && <span class="muted">({sub.data.nameEn})</span>}{" "}
+                              <span class="badge">
+                                {bookMap.get(sub.data.book)?.abbr ?? sub.data.book}
+                              </span>
+                            </h3>
+                            {sub.data.body &&
+                              sub.data.body.split(/\n\n+/).map((para) => <p>{para}</p>)}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  ))}
+                </details>
+              );
+            })()}
+          </div>
+        );
+      })}
+    </div>
+  ))}
+  {data.entityType === "class" &&
+    data.sections.filter((s) => s.id === "ex_members").length > 0 && (
+      <SectionTree sections={data.sections.filter((s) => s.id === "ex_members")} />
+    )}
+</BaseLayout>

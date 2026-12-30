@@ -1,0 +1,17 @@
+{
+  "slug": "bl_marid_sec_7",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Устойчивость К Стихии",
+  "nameEn": "Elemental Resistance",
+  "parentSlug": "bl_marid",
+  "order": 8515,
+  "description": "",
+  "body": "На 3-м уровне вы получаете устойчивость к холоду 10. На 9-м уровне ваша устойчивость к холоду увеличивается до 20.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "inq_fervor_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Страсти",
+  "nameEn": "Fervor Inquisition",
+  "parentSlug": null,
+  "order": 8103,
+  "description": "Только страстная и праведная воля, такая как ваша, может гарантировать, что справедливоость восторжествует.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Гозрей",
+      "Кайден Кайлин",
+      "Калистрия",
+      "Шелин"
+    ]
+  },
+  "sections": []
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_devastating_strike",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разрушительный Удар",
+  "nameEn": "Devastating Strike",
+  "parentSlug": null,
+  "order": 709,
+  "description": "Наносите дополнительный урон при использовании бонуса Жестокого Удара",
+  "body": "Бросив все свои силы и решительность против врага, вы наносите удар, который невозможно игнорировать.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Жестокий Удар, БМА +9."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Жестокий Удар](/entries/core_rulebook/feat/feat_vital_strike), БМА +9.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Каждый раз, когда вы используете *Жестокий Удар*, *Жестокий Удар+* или *Жестокий Удар++*, вы получаете +2 бонус на каждый дополнительный бросок кубика урона от оружия, который дают эти черты (максимум +6). Этот бонусный урон умножается при критическом попадании.",
+      "sections": []
+    }
+  ]
+}

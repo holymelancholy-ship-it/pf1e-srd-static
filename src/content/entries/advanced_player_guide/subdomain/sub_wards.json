@@ -1,0 +1,50 @@
+{
+  "slug": "sub_wards",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Опеки",
+  "nameEn": "Wards",
+  "parentSlug": "dom_rune",
+  "order": 7662,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Бенорус",
+      "Бифронс",
+      "Гаап",
+      "Ирез",
+      "Лиссала",
+      "Магд",
+      "Магрим",
+      "Налинивати",
+      "Нефис",
+      "Сивана",
+      "Хастур"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_rune",
+        "title": "Сфера Рун",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Руна заклинания](/entries/core_rulebook/class_feature/dom_rune_power_2) ([Сфера Рун](/entries/core_rulebook/domain/dom_rune)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - мистический замок, 4 - пространственный якорь, 6 - охранные чары.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "rt_bystraya_maskirovka",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Быстрая Маскировка",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9507,
+  "description": "",
+  "body": "Плут с этим приемом может использовать находящиеся под рукой предметы и, казалось бы, безобидный материал, для создания поразительно эффективных Маскировок, уменьшая количество времени, которое требуется для создания маскировки, используя навык Маскировки.",
+  "details": {
+    "powerOrder": 7,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

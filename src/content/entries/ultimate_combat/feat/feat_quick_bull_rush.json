@@ -1,0 +1,48 @@
+{
+  "slug": "feat_quick_bull_rush",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрый Таран",
+  "nameEn": "Quick Bull Rush",
+  "parentSlug": null,
+  "order": 179,
+  "description": "Можете совершить таран вместо одной из ваших рукопашных атак",
+  "body": "Вы можете преследовать противника и атаковать.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Таран+, Сокрушительный Удар, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, [Таран+](/entries/core_rulebook/feat/feat_improved_bull_rush), [Сокрушительный Удар](/entries/core_rulebook/feat/feat_power_attack), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В свой ход вы можете выступить с одним боевым маневром Тарана вместо одной из ваших атак ближнего боя. Вы должны выбрать рукопашную атаку с самым высоким базовым бонусом атаки, чтобы совершить боевой маневр таран.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Боевой маневр таран является основным действием.",
+      "sections": []
+    }
+  ]
+}

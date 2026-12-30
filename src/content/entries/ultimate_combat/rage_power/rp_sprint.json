@@ -1,0 +1,18 @@
+{
+  "slug": "rp_sprint",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Спринт",
+  "nameEn": "Sprint",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 73,
+  "description": "",
+  "body": "Один раз за ярость варвар может использовать одно действие полного хода - Бег, чтобы перемещаться до 6 раз быстрее, или одно действие полного хода - атака с разбега, чтобы перемещаться до 3 раз быстрее. Варвар должен иметь дар ярости Резвый и быть как минимум 4-го уровня, прежде чем выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 73,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

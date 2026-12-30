@@ -1,0 +1,41 @@
+{
+  "slug": "feat_channeled_shield_wall",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Божественная Стена Щитов",
+  "nameEn": "Channeled Shield Wall",
+  "parentSlug": null,
+  "order": 143,
+  "description": "Усильте свой щит и щиты соседних с вами союзников",
+  "body": "Вы используете свою божественную силу, чтобы усилить защитные способности своего щита и союзников.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Божественная сила 3d6, обращение со щитом"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Божественная сила 3d6, [обращение со щитом](/entries/core_rulebook/feat/feat_shield_proficiency).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве быстрого действия вы можете использовать свою божественную силу, чтобы получить бонус отражения +2 при использовании щита. Этот бонус длится 1 минуту за уровень жреца или эффективный уровень жреца. Хотя вы получаете преимущества от этого бонуса, союзники с щитами также получают +2 бонус отражения, когда они находятся рядом с вами.",
+      "sections": []
+    }
+  ]
+}

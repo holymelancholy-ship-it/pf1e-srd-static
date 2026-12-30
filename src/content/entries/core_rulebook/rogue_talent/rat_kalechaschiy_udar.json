@@ -1,0 +1,18 @@
+{
+  "slug": "rat_kalechaschiy_udar",
+  "book": "core_rulebook",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Калечащий удар*",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9706,
+  "description": "",
+  "body": "Владеющий этим приемом плут может точными ударами ослаблять противников. Любой, получивший урон от его атаки исподтишка, получает также 2 пункта урона Силе.",
+  "details": {
+    "powerOrder": 6,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

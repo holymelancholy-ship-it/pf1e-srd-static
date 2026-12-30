@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_two_weapon_feint",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Финт Парным Оружием+",
+  "nameEn": "Improved Two-Weapon Feint",
+  "parentSlug": "feat_two_weapon_feint",
+  "order": 897,
+  "description": "Сделайте проверку Блефа вместо вашей первой атаки",
+  "body": "Ваше основное оружие удерживает внимание противника, позволяя второму оружию найти брешь в защите противника.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 17, Инт 13, Защитная Стойка, Парное Оружие+, Финт Парным Оружием, Парное Оружие, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 17, Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Парное Оружие+](/entries/core_rulebook/feat/feat_improved_two_weapon_fighting), [Финт Парным Оружием](/entries/ultimate_combat/feat/feat_two_weapon_feint), [Парное Оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Используя *Парное Оружие* для проведения рукопашных атак, вы можете отказаться от своей первой рукопашной атаки основной руки, чтобы сделать проверку Блефа, чтобы сделать финт. Если вы успешно финтуете, этот противник лишается бонуса Ловкости к КБ до конца вашего хода.",
+      "sections": []
+    }
+  ]
+}

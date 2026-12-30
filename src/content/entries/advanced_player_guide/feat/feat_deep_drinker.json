@@ -1,0 +1,41 @@
+{
+  "slug": "feat_deep_drinker",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Пьяный Мастер",
+  "nameEn": "Deep drinker",
+  "parentSlug": null,
+  "order": 689,
+  "description": "Получите 2 временных ци от пьяного ци",
+  "body": "Вы получаете больше Ци из своих возлияний.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 13, монах 11 уровня, классовая способность Пьяный Ци"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 13, монах 11 уровня, Классовая способность Пьяный Ци.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы получаете временный Ци от пьяного Ци, вы получаете 2 временных Ци, а не 1.",
+      "sections": []
+    }
+  ]
+}

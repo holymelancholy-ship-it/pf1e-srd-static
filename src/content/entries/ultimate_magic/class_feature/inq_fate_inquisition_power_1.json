@@ -1,0 +1,17 @@
+{
+  "slug": "inq_fate_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Предвидение",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_fate_inquisition",
+  "order": 8102,
+  "description": "",
+  "body": "Один раз в день вы можете использовать предвидение как псевдозаклинание.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

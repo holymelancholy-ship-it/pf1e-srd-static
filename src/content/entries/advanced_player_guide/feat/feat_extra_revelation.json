@@ -1,0 +1,48 @@
+{
+  "slug": "feat_extra_revelation",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительное откровение",
+  "nameEn": "Extra revelation",
+  "parentSlug": null,
+  "order": 275,
+  "description": "Получите одно дополнительное откровение",
+  "body": "Вы открыли новый аспект своей тайны.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая способность Откровение"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая способность Откровение.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете одно дополнительное откровение. Вы должны выполнить все предпосылки для этого откровения.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить *Дополнительное Откровение* несколько раз.",
+      "sections": []
+    }
+  ]
+}

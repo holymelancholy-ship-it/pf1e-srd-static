@@ -1,0 +1,16 @@
+{
+  "slug": "fam_rat",
+  "book": "core_rulebook",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Крыса",
+  "nameEn": "Rat",
+  "parentSlug": null,
+  "order": 5914,
+  "description": "",
+  "body": "Хозяин получает +2 к испытаниям Стойкости",
+  "details": {
+    "masterBonus": "Хозяин получает +2 к испытаниям Стойкости"
+  },
+  "sections": []
+}

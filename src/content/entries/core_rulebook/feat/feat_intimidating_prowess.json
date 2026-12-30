@@ -1,0 +1,26 @@
+{
+  "slug": "feat_intimidating_prowess",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Внушительный вид",
+  "nameEn": "Intimidating Prowess",
+  "parentSlug": null,
+  "order": 199,
+  "description": "Добавление модификатора Силы к проверкам Запугивания",
+  "body": "Ваша физическая мощь вызывает ужас.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "К проверкам Запугивания вы добавляете не только модификатор Харизмы, но и Силы.",
+      "sections": []
+    }
+  ]
+}

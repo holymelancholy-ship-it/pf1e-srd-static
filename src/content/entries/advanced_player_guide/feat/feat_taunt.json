@@ -1,0 +1,41 @@
+{
+  "slug": "feat_taunt",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Шпилька",
+  "nameEn": "Taunt",
+  "parentSlug": null,
+  "order": 927,
+  "description": "Деморализуйте противников Блефом вместо Запугивания",
+  "body": "Вы можете быть маленьким, но ваши замечания уменьшают размер других.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Хар 13, размер небольшой или меньше"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Хар 13, размер небольшой или меньше.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете деморализовать противников, используя Блеф, а не Запугивание (подробности см. В описании навыка Запугивание) и не получая штраф за проверку навыков за то, что он меньше вашей цели.",
+      "sections": []
+    }
+  ]
+}

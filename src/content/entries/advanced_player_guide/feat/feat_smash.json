@@ -1,0 +1,48 @@
+{
+  "slug": "feat_smash",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разгромить",
+  "nameEn": "Smash",
+  "parentSlug": null,
+  "order": 691,
+  "description": "Игнорировать 5 пунктов твердости при разбивании объекта",
+  "body": "Вы преодолеваете препятствия, разбивая их.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сокрушительный Удар, полуорк"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), полуорк.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы атакуете неодушевленный, бесхозный объект, вы игнорируете первые 5 пунктов его твердости. Вы также получаете +5 бонус на проверки Силы, чтобы выбить или сломать двери.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Преимущества этой черты не распространяются на попытки Разрушения или атаки на конструкции, а только на неодушевленные, бесхозные объекты.",
+      "sections": []
+    }
+  ]
+}

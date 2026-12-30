@@ -1,0 +1,41 @@
+{
+  "slug": "feat_gliding_steps",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Скользящий Шаг",
+  "nameEn": "Gliding Steps",
+  "parentSlug": null,
+  "order": 757,
+  "description": "Используйте ци, чтобы вызвать меньше внеочередных атак во время движения",
+  "body": "Вы катаетесь по поверхности земли, как будто скользите по льду.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Уворот, Подвижность, Легкая Поступь, запас энергии ци"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Уворот](/entries/core_rulebook/feat/feat_dodge), [Подвижность](/entries/core_rulebook/feat/feat_mobility), [Легкая Поступь](/entries/core_rulebook/feat/feat_nimble_moves), запас энергии ци.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если у вас есть хотя бы один ци в вашем запасе энергии ци, при движении вы не провоцируете внеочередные атаки, когда выходите из первого квадрата движения. Вы можете потратить 1 ци, чтобы избежать внеочередных атак в течение всего этого хода.",
+      "sections": []
+    }
+  ]
+}

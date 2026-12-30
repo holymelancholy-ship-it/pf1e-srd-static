@@ -1,0 +1,41 @@
+{
+  "slug": "feat_quick_channel",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрая Божественная Сила",
+  "nameEn": "Quick Channel",
+  "parentSlug": null,
+  "order": 161,
+  "description": "Божественная сила быстрее, если тратить больше использований",
+  "body": "Ваши божественные энергии сверкают ослепительно и быстро.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Знание (религия) 5 рангов, классовая черта Божественная Сила"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Знание (религия) 5 рангов, классовая черта Божественная Сила.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете использовать божественную силу как сопутствующее действие, тратя 2 ежедневных использования этой способности.",
+      "sections": []
+    }
+  ]
+}

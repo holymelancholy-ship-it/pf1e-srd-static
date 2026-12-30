@@ -1,0 +1,54 @@
+{
+  "slug": "sub_night",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Ночи",
+  "nameEn": "Night",
+  "parentSlug": "dom_darkness",
+  "order": 7726,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Алажра",
+      "Аполлион",
+      "Граф Ранальк",
+      "Гротус",
+      "Деумус",
+      "Зон-Кутон",
+      "Йог-Сотот",
+      "Камазотц",
+      "Келинахат",
+      "Лао Шу По",
+      "Ноктикула",
+      "Ньярлатхотеп",
+      "Танагаар",
+      "Цукиё",
+      "Ян-гант-и-тан"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_darkness",
+        "title": "Сфера Тьмы",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Прикосновение тьмы](/entries/core_rulebook/class_feature/dom_darkness_power_1) ([Сфера Тьмы](/entries/core_rulebook/domain/dom_darkness)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - сон, 6 - кошмар.",
+      "sections": []
+    }
+  ]
+}

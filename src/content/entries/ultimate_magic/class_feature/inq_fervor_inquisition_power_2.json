@@ -1,0 +1,17 @@
+{
+  "slug": "inq_fervor_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Пылкое Действие",
+  "nameEn": "Fervid Action",
+  "parentSlug": "inq_fervor_inquisition",
+  "order": 8103,
+  "description": "",
+  "body": "На 8-м уровне, раз в день, как быстрое действие, вы можете сделать одну рукопашную атаку при вашем максимальном бонусе атаки, или разыграть подготовленное заклинание инквизитора (из любого круга заклинаний на одно ниже заклинания самого высокого уровня, которое вы можете разыграть) в соответствии с чертой Быстрое заклинание.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

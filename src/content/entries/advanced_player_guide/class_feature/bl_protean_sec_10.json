@@ -1,0 +1,17 @@
+{
+  "slug": "bl_protean_sec_10",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Аватар Хаоса",
+  "nameEn": "Avatar of Chaos",
+  "parentSlug": "bl_protean",
+  "order": 8524,
+  "description": "",
+  "body": "На 20-м уровне вы пронизаны сущностью сырого хаоса. Вы получаете невосприимчивость к эффектам кислоты, окаменения и полиморфа (за исключением случаев, когда вы накладываете на себя), а также бонус +2 к СЛ испытаний и проверок, Преодолевающей Магии против существ с принципиальным подтипом.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

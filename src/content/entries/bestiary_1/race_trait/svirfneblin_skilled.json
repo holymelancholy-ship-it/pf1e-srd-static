@@ -1,0 +1,14 @@
+{
+  "slug": "svirfneblin_skilled",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Умелый",
+  "nameEn": "Skilled",
+  "parentSlug": "svirfneblin",
+  "order": 2,
+  "description": "",
+  "body": "Свирфнеблины получают +2 (народ) к проверкам Скрытности, увеличивающийся до +4 под землёй. Кроме этого, они получают +2 (народ) к проверкам Внимания и Ремесла (алхимик).",
+  "details": {},
+  "sections": []
+}

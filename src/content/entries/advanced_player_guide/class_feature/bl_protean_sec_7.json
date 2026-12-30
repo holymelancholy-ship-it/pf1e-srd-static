@@ -1,0 +1,17 @@
+{
+  "slug": "bl_protean_sec_7",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Изменчивая Сопротивляемость",
+  "nameEn": "Protean Resistances",
+  "parentSlug": "bl_protean",
+  "order": 8524,
+  "description": "",
+  "body": "На 3-м уровне вы получаете сопротивление кислоте 5 и бонус +2 к испытаниям против заклинаний или эффектов полиморфа, окаменения и превращения. На 9-м уровне вы получаете сопротивление 10 кислоте, и ваш бонус к испытаниям +4.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

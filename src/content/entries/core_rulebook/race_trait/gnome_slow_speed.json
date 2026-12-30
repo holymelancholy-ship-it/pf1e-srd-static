@@ -1,0 +1,14 @@
+{
+  "slug": "gnome_slow_speed",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Низкая скорость",
+  "nameEn": "Slow Speed",
+  "parentSlug": "gnome",
+  "order": 23,
+  "description": "",
+  "body": "Базовая скорость гномов - 20 футов.",
+  "details": {},
+  "sections": []
+}

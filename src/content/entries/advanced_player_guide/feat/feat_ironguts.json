@@ -1,0 +1,41 @@
+{
+  "slug": "feat_ironguts",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Железная Утроба",
+  "nameEn": "Ironguts",
+  "parentSlug": null,
+  "order": 308,
+  "description": "+2 к спасброскам против тошноты, дезориентации и проглатываемых ядов",
+  "body": "У тебя особенно сильный желудок.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 13; дварф, полуорк или орк"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 13; дварф, полуорк или орк.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 бонус народа на испытания против любого эффекта, вызывающего Тошноту или Дезориентацию, и против всех проглоченных ядов (но не других ядов). Кроме того, вы получаете +2 бонус на проверку навыков Выживания, чтобы найти еду для себя (и только для себя).",
+      "sections": []
+    }
+  ]
+}

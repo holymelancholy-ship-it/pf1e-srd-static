@@ -1,0 +1,41 @@
+{
+  "slug": "feat_stoic",
+  "book": "inner_sea_world_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стоик",
+  "nameEn": "Stoic",
+  "parentSlug": null,
+  "order": 821,
+  "description": "+1 к испытаниям против страха, ограниченный иммунитет к страху",
+  "body": "Вы на собственной шкуре познали, что жизнь не прощает ошибок и что страх можно победить.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Джеймс Мэдрокс",
+        "isMain": true,
+        "alias": "https://vk.com/id538870181"
+      }
+    ],
+    "shortRequirements": "Стальная воля."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Стальная воля](/entries/core_rulebook/feat/feat_iron_will).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "вы получаете бонус +1 ко всем испытаниям против эффектов ужаса. Если вы успешно проходите такое испытание, то на 24 часа становитесь невосприимчивы к последующим эффектам ужаса от того же источника.",
+      "sections": []
+    }
+  ]
+}

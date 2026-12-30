@@ -1,0 +1,17 @@
+{
+  "slug": "sub_feather_power_1",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Глаз Ястреба",
+  "nameEn": "Eyes of the Hawk",
+  "parentSlug": "sub_feather",
+  "order": 7721,
+  "description": "",
+  "body": "Вы получаете расовый бонус на проверки Внимания, равный 1/2 вашего уровня жреца (минимум +1). Кроме того, если вы можете действовать во время предбоевого раунда, вы получаете расовый бонус +2 к вашей проверке Инициативы.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

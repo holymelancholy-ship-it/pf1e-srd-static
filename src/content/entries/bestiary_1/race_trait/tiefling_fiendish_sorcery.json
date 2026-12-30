@@ -1,0 +1,14 @@
+{
+  "slug": "tiefling_fiendish_sorcery",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Магия бестий",
+  "nameEn": "Fiendish Sorcery",
+  "parentSlug": "tiefling",
+  "order": 9,
+  "description": "",
+  "body": "При применении любой классовой особенности чародеев значение Харизмы тифлингов-чародеев с демоническим или дьявольским наследием считается на 2 пункта выше.",
+  "details": {},
+  "sections": []
+}

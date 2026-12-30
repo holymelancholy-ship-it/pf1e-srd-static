@@ -1,0 +1,16 @@
+{
+  "slug": "fam_raven",
+  "book": "core_rulebook",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Ворон*",
+  "nameEn": "Raven",
+  "parentSlug": null,
+  "order": 5903,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Оценки",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Оценки"
+  },
+  "sections": []
+}

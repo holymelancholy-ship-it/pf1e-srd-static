@@ -1,0 +1,17 @@
+{
+  "slug": "bl_boreal_sec_10",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Дитя Древних Зим",
+  "nameEn": "Child of Ancient Winters",
+  "parentSlug": "bl_boreal",
+  "order": 8501,
+  "description": "",
+  "body": "На 20-м уровне вы получаете холодный подтип и становитесь невосприимчивыми к утомлению и бессилию. Кроме того, вы получаете невосприимчивость к Скрытным Атакам и критическим ударам. Эта сила заставляет вас получить уязвимость к огню.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

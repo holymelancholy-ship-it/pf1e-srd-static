@@ -1,0 +1,18 @@
+{
+  "slug": "rat_skrytyy_snayper",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Скрытый Снайпер",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9716,
+  "description": "",
+  "body": "Когда плут с этим приемом использует навык Скрытность как снайпер, он получает штраф -10 к проверке Скрытность вместо -20.",
+  "details": {
+    "powerOrder": 16,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

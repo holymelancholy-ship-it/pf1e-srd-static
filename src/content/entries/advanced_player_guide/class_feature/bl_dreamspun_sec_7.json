@@ -1,0 +1,17 @@
+{
+  "slug": "bl_dreamspun_sec_7",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Боевое Предчувствие",
+  "nameEn": "Combat Precognition",
+  "parentSlug": "bl_dreamspun",
+  "order": 8527,
+  "description": "",
+  "body": "Ваше понимание будущего дает вам преимущество в бою. На 3-м уровне и через каждые 4 уровня вы получаете +1 интуитивный бонус на проверки инициативы.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

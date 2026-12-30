@@ -1,0 +1,16 @@
+{
+  "slug": "druid_dobrye_zlye_printsipialnye_i_haotichnye_zaklinaniya",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Добрые, злые, принципиальные и хаотичные заклинания",
+  "nameEn": "Chaotic, Evil, Good, and Lawful Spells",
+  "parentSlug": "druid",
+  "order": 980,
+  "description": "",
+  "body": "Друид не может творить заклинания с мировоззрением, противоположным его собственному или мировоззрению его божества (если у него такое есть). Заклинания с мировоззренческим аспектом имеют соответствующий дескриптор (добро, зло, принципиальность, хаос) в описаниях.",
+  "details": {
+    "featureOrder": 4
+  },
+  "sections": []
+}

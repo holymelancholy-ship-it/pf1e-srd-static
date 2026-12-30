@@ -1,0 +1,41 @@
+{
+  "slug": "feat_sociable",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Общительный",
+  "nameEn": "Sociable",
+  "parentSlug": null,
+  "order": 543,
+  "description": "Дайте собзникам +2 бонус к проверке Дипломатии.",
+  "body": "У вас есть способ помочь другим поладить.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Хар 13, полуэльф"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Хар 13, полуэльф.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве сопутствующего действия, вы предоставляете всем дружественным существам в пределах 30 футов, которые могут видеть или слышать вас (включая вас), бонус +2 к проверкам Дипломатии на количество раундов, равное вашему модификатору Харизмы (минимум 1 раунд).",
+      "sections": []
+    }
+  ]
+}

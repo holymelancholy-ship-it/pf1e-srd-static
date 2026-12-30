@@ -1,0 +1,14 @@
+{
+  "slug": "merfolk_low_light_vision",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Сумеречное зрение",
+  "nameEn": "Low-Light Vision",
+  "parentSlug": "merfolk",
+  "order": 17,
+  "description": "",
+  "body": "Мерфолки видят в сумерках вдвое дальше людей.",
+  "details": {},
+  "sections": []
+}

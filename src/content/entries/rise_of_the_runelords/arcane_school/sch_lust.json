@@ -1,0 +1,32 @@
+{
+  "slug": "sch_lust",
+  "book": "rise_of_the_runelords",
+  "entityType": "arcane_school",
+  "subtype": "Тассилонские",
+  "title": "Школа похоти",
+  "nameEn": "Lust",
+  "parentSlug": null,
+  "order": 6985,
+  "description": "Магический контроль над другими существами ради удовлетворения своих желаний и манипуляция чужими разумом, чувствами и волей.",
+  "body": "",
+  "details": {
+    "schoolType": "thassilonian",
+    "schoolTypeName": "Тассилонские"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[очарование](/entries/core_rulebook/arcane_school/sch_enchantment).",
+      "sections": []
+    },
+    {
+      "id": "isklyuchennye_shkoly",
+      "title": "Исключенные школы",
+      "nameEn": "Opposed Schools",
+      "body": "[некромантия](/entries/core_rulebook/arcane_school/sch_necromancy), [превращение](/entries/core_rulebook/arcane_school/sch_transmutation).",
+      "sections": []
+    }
+  ]
+}

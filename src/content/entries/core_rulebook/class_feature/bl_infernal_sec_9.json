@@ -1,0 +1,17 @@
+{
+  "slug": "bl_infernal_sec_9",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Черные крылья",
+  "nameEn": "On Dark Wings",
+  "parentSlug": "bl_infernal",
+  "order": 8507,
+  "description": "",
+  "body": "На 15 уровне вы можете в качестве основного действия отращивать кожистые крылья, как у летучей мыши, позволяющие летать со скоростью 60 футов и средней маневренностью. Эти крылья можно убрать (свободное действие).",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "dom_monkey_power_0",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Фамильяр",
+  "nameEn": "Description Source",
+  "parentSlug": "dom_monkey",
+  "order": 7596,
+  "description": "",
+  "body": "Вы получаете фамильяр обезьяну. Ваш эффективный уровень волшебника для этой способности равен вашему уровню друида. Ваш друидский уровень складывается с уровнями других классов, которые так же имеют фамильяров при определении полномочий вашего фамильяра.",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

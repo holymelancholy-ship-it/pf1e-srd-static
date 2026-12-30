@@ -1,0 +1,17 @@
+{
+  "slug": "sub_trade_power_1",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Сладкоголосый Торговец",
+  "nameEn": "Silver-Tongued Haggler",
+  "parentSlug": "sub_trade",
+  "order": 7653,
+  "description": "",
+  "body": "Всякий раз, когда вы делаете проверку Блефа, Дипломатии или Проницательности, вы можете в качестве свободного действия дать себе бонус на бросок, равный 1/2 вашего уровня жреца (минимум +1). Вы можете использовать эту способность количество раз в день, равное 3 + ваш Модификатор Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

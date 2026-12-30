@@ -1,0 +1,17 @@
+{
+  "slug": "sch_wu_xing_metal_zheleznaya_kozha_sv",
+  "book": "ultimate_magic",
+  "entityType": "school_power",
+  "subtype": "Su",
+  "title": "Железная Кожа",
+  "nameEn": "Iron Skin",
+  "parentSlug": "sch_wu_xing_metal",
+  "order": 6956,
+  "description": "",
+  "body": "Вы получаете +2 бонус брони к классу брони на 10 минут; этот бонус увеличивается на +1 за каждые 5 уровней заклинателя (максимум +6 на 20-м уровне). Вы можете использовать эту способность количество раз в день, равное 3 + ваш Бонус Интеллекта.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

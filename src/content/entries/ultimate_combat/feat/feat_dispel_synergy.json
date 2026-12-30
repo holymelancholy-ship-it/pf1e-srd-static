@@ -1,0 +1,41 @@
+{
+  "slug": "feat_dispel_synergy",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Синергия Рассеивания",
+  "nameEn": "Dispel Synergy",
+  "parentSlug": null,
+  "order": 753,
+  "description": "Цель рассеивания магии получает -2 штраф к спасброскам",
+  "body": "Срывая магическую защиту противника, вы оставляете своего врага уязвимым, мешая ему противостоять вашим заклинаниям.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Колдовство 5 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Колдовство 5 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы успешно рассеиваете происходящий в данный момент магический эффект противника, этот противник получает штраф -2 к испытаниям против ваших заклинаний до конца вашего следующего хода.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "feat_extra_discovery",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительные Открытия",
+  "nameEn": "Extra discovery",
+  "parentSlug": null,
+  "order": 287,
+  "description": "Получите одно дополнительное открытие",
+  "body": "Вы сделали новое алхимическое открытие.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая способность Открытие"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая способность Открытие.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете еще одно открытие. Вы должны выполнить все предпосылки для этого открытия.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить *Дополнительное Открытие* несколько раз.",
+      "sections": []
+    }
+  ]
+}

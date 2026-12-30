@@ -1,0 +1,18 @@
+{
+  "slug": "rp_sumerechnoe_zrenie",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Сумеречное зрение",
+  "nameEn": "Low-Light Vision",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 78,
+  "description": "",
+  "body": "Когда варвар находится в ярости, его чувства обостряются и он обретает сумеречное зрение.",
+  "details": {
+    "powerOrder": 78,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

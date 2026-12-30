@@ -1,0 +1,41 @@
+{
+  "slug": "feat_knockout_artist",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер Нокаута",
+  "nameEn": "Knockout Artist",
+  "parentSlug": null,
+  "order": 449,
+  "description": "Получите +2 урона за каждую атаку исподтишка при нанесении несмертельного урона",
+  "body": "Вы можете использовать разрушительные удары.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Атака исподтишка, Мастер Кулачного Боя."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Атака исподтишка, [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы используете свой невооруженный удар, чтобы нанести несмертельный урон и урон атаки исподтишка противнику, который оказался без своего бонуса Ловкости к КБ, вы получаете +1 бонус урона за каждую кость урона атаки исподтишка.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_smell_fear",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Запах Страха",
+  "nameEn": "Smell fear",
+  "parentSlug": "feat_keen_scent",
+  "order": 322,
+  "description": "+4 к проверкам Внимания для определения напуганных существ",
+  "body": "Вы можете уловить на ветру кислый запах страха.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Острый Нюх, полуорк или орк"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Острый Нюх](/entries/advanced_player_guide/feat/feat_keen_scent), полуорк или орк.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +4 к проверкам Внимания, чтобы обнаружить Потрясенных, Испуганых, Паникующих существ, используя нюх. Вы можете заменить свой навык Внимания вместо Проницательности, если у субъекта есть одно из предыдущих условий или он пытается каким-то образом скрыть свой страх.",
+      "sections": []
+    }
+  ]
+}

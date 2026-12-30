@@ -1,0 +1,17 @@
+{
+  "slug": "rat_priemy_mastera",
+  "book": "ultimate_combat",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Приемы мастера",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9713,
+  "description": "",
+  "body": "Плут может выбрать прием ниндзя из списка мастерских приемов вместо воровских приемов. Плут не может выбрать прием ниндзя, имеющий то же название, что и воровской прием. Плут может выбирать, но не может использовать приемы, требующие очки ци, если у него нет запаса ци.",
+  "details": {
+    "powerOrder": 13,
+    "talentTier": "advanced"
+  },
+  "sections": []
+}

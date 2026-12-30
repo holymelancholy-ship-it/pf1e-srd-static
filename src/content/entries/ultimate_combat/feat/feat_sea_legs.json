@@ -1,0 +1,41 @@
+{
+  "slug": "feat_sea_legs",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Морская Походка",
+  "nameEn": "Sea Legs",
+  "parentSlug": null,
+  "order": 486,
+  "description": "Получите +2 к проверкам Акробатики, Лазания и Плавания",
+  "body": "У вас есть инстинкты моряка для передвижения по морским судам.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Профессия (матрос) 5 разрядов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Профессия (матрос) 5 разрядов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +2 к проверкам Акробатики, Лазания и Плавания.",
+      "sections": []
+    }
+  ]
+}

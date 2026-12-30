@@ -1,0 +1,14 @@
+{
+  "slug": "merfolk_languages",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Languages",
+  "parentSlug": "merfolk",
+  "order": 17,
+  "description": "",
+  "body": "Мерфолки начинают игру со знанием всеобщего языка и аквана. Мерфолки с высоким значением Интеллекта могут выбрать дополнительные языки из следующего списка: аболетский, акло, драконий, сахваджинский, сильван и эльфийский.",
+  "details": {},
+  "sections": []
+}

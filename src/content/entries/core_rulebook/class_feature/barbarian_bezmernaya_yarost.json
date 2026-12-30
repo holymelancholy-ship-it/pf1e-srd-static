@@ -1,0 +1,17 @@
+{
+  "slug": "barbarian_bezmernaya_yarost",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Безмерная ярость",
+  "nameEn": "Tireless Rage",
+  "parentSlug": "barbarian",
+  "order": 22,
+  "description": "",
+  "body": "Начиная с 17 уровня варвар не утомляется после приступа ярости.",
+  "details": {
+    "featureOrder": 11,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

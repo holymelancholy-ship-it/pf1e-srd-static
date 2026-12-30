@@ -1,0 +1,48 @@
+{
+  "slug": "feat_passing_trick",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Беглый Трюк",
+  "nameEn": "Passing Trick",
+  "parentSlug": null,
+  "order": 119,
+  "description": "Успешная проверка Акробатики позволяет вам делать финт",
+  "body": "Проскользнув мимо врага, вы получаете шанс его обмануть.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Уворот, Финт+, Подвижность, размер Небольшой или меньше."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Уворот](/entries/core_rulebook/feat/feat_dodge), [Финт+](/entries/core_rulebook/feat/feat_improved_feint), [Подвижность](/entries/core_rulebook/feat/feat_mobility), размер Небольшой или меньше.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы делаете успешную проверку Акробатики, чтобы пройти через пространство противника, вы можете потратить быстрое действие, чтобы сделать проверку Блефа против этого противника для финта в бою.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Если у вас есть черта *Между Ног*, а противник крупнее, чем вы, вы получаете +2 бонус на проверку Блефа, которую позволяет эта черта.",
+      "sections": []
+    }
+  ]
+}

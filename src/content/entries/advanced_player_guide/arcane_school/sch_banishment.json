@@ -1,0 +1,32 @@
+{
+  "slug": "sch_banishment",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа изгнания",
+  "nameEn": "Banishment",
+  "parentSlug": null,
+  "order": 6965,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Преграждение](/entries/core_rulebook/arcane_school/sch_abjuration).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют [Поглощение Энергии](/entries/core_rulebook/school_power/sch_abjuration_pogloschenie_energii_sv) и [Защитное Поле](/entries/core_rulebook/school_power/sch_abjuration_zaschitnoe_pole_sv) способности школы Преграждение.",
+      "sections": []
+    }
+  ]
+}

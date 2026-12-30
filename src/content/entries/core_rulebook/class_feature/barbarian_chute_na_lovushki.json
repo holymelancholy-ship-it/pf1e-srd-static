@@ -1,0 +1,17 @@
+{
+  "slug": "barbarian_chute_na_lovushki",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Чутье на ловушки",
+  "nameEn": "Trap Sense",
+  "parentSlug": "barbarian",
+  "order": 22,
+  "description": "",
+  "body": "На 3 уровне варвар получает +1 к испытаниям Реакции против ловушек и бонус +1 (уклонение) к КБ от атак ловушек. Эти бонусы увеличиваются на 1 за каждые три уровня варвара после 3 (на уровнях 6, 9, 12, 15 и 18). Преимущества чутья на довушки, полученные от разных классов, складываются.",
+  "details": {
+    "featureOrder": 6,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

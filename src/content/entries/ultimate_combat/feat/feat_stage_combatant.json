@@ -1,0 +1,48 @@
+{
+  "slug": "feat_stage_combatant",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Сценический Боец",
+  "nameEn": "Stage Combatant",
+  "parentSlug": null,
+  "order": 833,
+  "description": "Без штрафа наносите несмертельный урон",
+  "body": "Вы мастер сценических и нелетальных боев.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Уверенное Владение Оружием, БМА +5"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Уверенное Владение Оружием](/entries/core_rulebook/feat/feat_weapon_focus), БМА +5",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы совершаете атаку оружием, в котором есть *Уверенное Владение Оружием*, вы не получаете штрафа за бросок атаки, когда пытаетесь совершить атаку, которая не наносит никакого урона или несмертельный урон.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "При совершении атак, которые не наносят урон или несмертельный урон, вы получаете штраф -4 к броскам атаки.",
+      "sections": []
+    }
+  ]
+}

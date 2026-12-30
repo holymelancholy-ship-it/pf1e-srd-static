@@ -1,0 +1,41 @@
+{
+  "slug": "feat_felling_smash",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Валящий Разгром",
+  "nameEn": "Felling Smash",
+  "parentSlug": null,
+  "order": 184,
+  "description": "Сбейте с ног противника при Сокрушительном Ударе",
+  "body": "Вы делаете все возможное, чтобы нанести сокрушительный удар, пытаясь сокрушить противника на землю.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Сил 13, Защитная Стойка, Сбивание С Ног+, Сокрушительный Удар, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, Сил 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Сбивание С Ног+](/entries/core_rulebook/feat/feat_improved_trip), [Сокрушительный Удар](/entries/core_rulebook/feat/feat_power_attack), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы используете действие атаки, чтобы совершить одиночную рукопашную атаку со своим самым высоким базовом бонусом атаки при использовании *Сокрушительного Удара*, и вы попали в противника, вы можете провести быстрое действие, чтобы предпринять боевой маневр сбивания с ног против этого противника.",
+      "sections": []
+    }
+  ]
+}

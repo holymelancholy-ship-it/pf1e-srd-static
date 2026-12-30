@@ -1,0 +1,17 @@
+{
+  "slug": "monk_nepokolebimyy_razum",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Непоколебимый разум",
+  "nameEn": "Still Mind",
+  "parentSlug": "monk",
+  "order": 27,
+  "description": "",
+  "body": "Монах 3 уровня и выше получает +2 к испытаниям против заклинаний и иных эффектов школы очарования.",
+  "details": {
+    "featureOrder": 10,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "sch_creation",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа создания",
+  "nameEn": "Creation",
+  "parentSlug": null,
+  "order": 6968,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Воплощение](/entries/core_rulebook/arcane_school/sch_conjuration).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют [Кислотный Дротик](/entries/core_rulebook/school_power/sch_conjuration_kislotnyy_drotik_ps) и [Шаги Сквозь Пространство](/entries/core_rulebook/school_power/sch_conjuration_shagi_skvoz_prostranstvo_ps) способности школы Воплощение.",
+      "sections": []
+    }
+  ]
+}

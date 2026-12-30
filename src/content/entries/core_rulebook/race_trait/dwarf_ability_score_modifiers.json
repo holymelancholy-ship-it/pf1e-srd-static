@@ -1,0 +1,14 @@
+{
+  "slug": "dwarf_ability_score_modifiers",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "+2 Выносливость, +2 Мудрость, -2 Харизма",
+  "nameEn": "+2 Constitution, +2 Wisdom, –2 Charisma",
+  "parentSlug": "dwarf",
+  "order": 24,
+  "description": "",
+  "body": "Дварфы - народ крепкий и мудрый, хотя и грубоватый.",
+  "details": {},
+  "sections": []
+}

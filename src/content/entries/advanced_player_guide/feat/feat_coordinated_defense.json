@@ -1,0 +1,35 @@
+{
+  "slug": "feat_coordinated_defense",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Скоординированная Защита",
+  "nameEn": "Coordinated defense",
+  "parentSlug": null,
+  "order": 759,
+  "description": "+2 бонус к ЗБМ",
+  "body": "Вы искусны в работе с союзниками, чтобы избежать Сбивания с ног, Захвата и других маневров.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта командной работы"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "-"
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы находитесь рядом с союзником, у которого есть эта черта, вы получаете бонус +2 к вашей защите в боевом маневре. Этот бонус увеличивается до +4, если существо, пытающееся выполнить маневр, больше, чем вы и ваш союзник.",
+      "sections": []
+    }
+  ]
+}

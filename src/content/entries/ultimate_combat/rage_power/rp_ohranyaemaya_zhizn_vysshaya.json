@@ -1,0 +1,18 @@
+{
+  "slug": "rp_ohranyaemaya_zhizn_vysshaya",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Охраняемая Жизнь, Высшая",
+  "nameEn": "Guarded Life, Greater",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 46,
+  "description": "",
+  "body": "При использовании дара ярости Охраняемая Жизнь, 1 дополнительное очко смертельного урона за уровень варвара, нанесенного варвару, превращается в несмертельный урон. Варвар должен иметь дар ярости Охраняемая Жизнь и быть как минимум 6-го уровня, прежде чем выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 46,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

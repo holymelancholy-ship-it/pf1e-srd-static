@@ -1,0 +1,14 @@
+{
+  "slug": "half_elf_languages",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Languages",
+  "parentSlug": "half_elf",
+  "order": 28,
+  "description": "",
+  "body": "Полуэльфы начинают игру со знанием эльфийского и всеобщего языков. Полуэльфы с высоким значением Интеллекта могут изучить любые дополнительные языки (кроме тайных, таких как друидический).",
+  "details": {},
+  "sections": []
+}

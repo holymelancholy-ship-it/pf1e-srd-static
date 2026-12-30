@@ -1,0 +1,41 @@
+{
+  "slug": "feat_fast_healer",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрый Целитель",
+  "nameEn": "Fast healer",
+  "parentSlug": null,
+  "order": 180,
+  "description": "Восстанавливает дополнительные очки жизни при исцелении",
+  "body": "Вы получаете большую пользу от своего исцеления, будь то от заклинаний или естественного исцеления.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 13, Крепкий Орешек, Двужильный"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 13, [Крепкий орешек](/entries/core_rulebook/feat/feat_diehard), [Двужильный](/entries/core_rulebook/feat/feat_endurance).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы восстанавливаете очки жизни, отдыхая или используя магическое лечение, вы восстанавливаете дополнительные очки жизни, равные половине вашего модификатора Выносливости (минимум +1).",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "feat_gang_up",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "В Банде",
+  "nameEn": "Gang up",
+  "parentSlug": null,
+  "order": 181,
+  "description": "Фланкируйте противника, если к нему примыкают как минимум два союзника",
+  "body": "Вы искусны в бою с превышающим числом врагов.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Защитная Стойка"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Считается, что вы фланкируете противника, если хотя бы два ваших союзника угрожают этому противнику, независимо от вашего фактического положения.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы должны быть расположены напротив союзника, чтобы фланкировать противника.",
+      "sections": []
+    }
+  ]
+}

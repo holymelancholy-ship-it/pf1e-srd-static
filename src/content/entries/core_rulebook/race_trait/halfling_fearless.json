@@ -1,0 +1,14 @@
+{
+  "slug": "halfling_fearless",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Бесстрашный",
+  "nameEn": "Fearless",
+  "parentSlug": "halfling",
+  "order": 27,
+  "description": "",
+  "body": "Полурослики получают +2 (народ) ко всем испытаниям против ужаса. Этот модификатор складывается с модификатором за Удачу полурослика.",
+  "details": {},
+  "sections": []
+}

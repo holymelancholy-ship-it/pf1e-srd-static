@@ -1,0 +1,20 @@
+{
+  "slug": "inq_order_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Закона",
+  "nameEn": "Order Inquisition",
+  "parentSlug": null,
+  "order": 8109,
+  "description": "Большинство инквизиторов сражаются с безумными аберрациями и демоническими существами, а также с хаосом ереси. Они используют святотатство и мантию Принципиальности, чтобы помочь в их борьбе.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Абадар",
+      "Иомедэй",
+      "Саренрэй"
+    ]
+  },
+  "sections": []
+}

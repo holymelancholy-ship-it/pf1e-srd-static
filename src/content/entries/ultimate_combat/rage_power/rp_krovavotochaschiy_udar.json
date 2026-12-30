@@ -1,0 +1,18 @@
+{
+  "slug": "rp_krovavotochaschiy_udar",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Кровавоточащий Удар",
+  "nameEn": "Bleeding Blow",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 26,
+  "description": "",
+  "body": "Когда варвар использует свой дар ярости Могучий Удар, варвар также наносит урон кровотечением, равный его дополнительному урону Могучим Ударом. Этот урон кровотечением обходит снижение урона. Варвар должен иметь дар ярости Могучий Удар и быть как минимум 8-го уровня, прежде чем выбирать этот дар ярости.",
+  "details": {
+    "powerOrder": 26,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

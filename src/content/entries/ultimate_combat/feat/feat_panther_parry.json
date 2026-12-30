@@ -1,0 +1,41 @@
+{
+  "slug": "feat_panther_parry",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Парирование Пантеры",
+  "nameEn": "Panther Parry",
+  "parentSlug": "feat_panther_claw",
+  "order": 583,
+  "description": "Ответные атаки разрешаются до атаки",
+  "body": "Ваши свирепые удары ухудшают способность вашего врага атаковать вас, когда вы двигаетесь.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мдр 15, Боевые Рефлексы, Мастер Кулачного Боя, Когти Пантеры, Стиль Пантеры."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Мдр 15, [Боевые Рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), *Когти Пантеры*, [Стиль Пантеры](/entries/ultimate_combat/feat/feat_panther_style).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании Стиля Пантеры ваши ответные невооруженные удары происходят до инициирующих атак. Если ваш ответ с помощью способности *Мастер Кулачного Боя* наносит урон противнику, этот противник получает -2 штраф к атаке и броску урона при срабатывании внеочередной атаки противника.",
+      "sections": []
+    }
+  ]
+}

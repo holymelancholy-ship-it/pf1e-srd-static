@@ -1,0 +1,40 @@
+{
+  "slug": "feat_prone_slinger",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Распластаный Пращник",
+  "nameEn": "Prone Slinger",
+  "parentSlug": null,
+  "order": 714,
+  "description": "Можете использовать пращу пока распластаны",
+  "body": "Вы можете стрелять и метать предметы из положения лежа.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока вы распластаны, вы можете использовать пращу для проведения дальних атак.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Арбалеты и огнестрельное оружие - единственное оружие дальнего боя, которое можно использовать пока распластан.",
+      "sections": []
+    }
+  ]
+}

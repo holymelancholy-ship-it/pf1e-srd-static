@@ -1,0 +1,41 @@
+{
+  "slug": "feat_break_guard",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Нарушить Бдительность",
+  "nameEn": "Break Guard",
+  "parentSlug": null,
+  "order": 502,
+  "description": "После того, как вы разоружили врага, вы можете быстро атаковать его оружием в неосновной руке",
+  "body": "Вы можете использовать одно из двух видов оружия, чтобы отвлечь оборону противника, одновременно атакуя другим.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 15, Инт 13, Защитная Стойка, Разоружение+, Парное Оружие."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 15, Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Разоружение+](/entries/core_rulebook/feat/feat_improved_disarm), [Парное Оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Владея двумя видами оружия, всякий раз, когда вы успешно используете одно оружие для разоружения противника, вы можете провести быстрое действие, чтобы атаковать противника, которого вы пытались разоружить, используя другое оружие.",
+      "sections": []
+    }
+  ]
+}

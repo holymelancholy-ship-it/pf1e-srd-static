@@ -1,0 +1,63 @@
+{
+  "slug": "sub_blood",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Крови",
+  "nameEn": "Blood",
+  "parentSlug": "dom_war",
+  "order": 7611,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Аджидс",
+      "Ачакек",
+      "Генерал Сусуму",
+      "Горум",
+      "Дескари",
+      "Зифус",
+      "Зура",
+      "Зуриэль",
+      "Изягна",
+      "Китуму",
+      "Нергал",
+      "Нулгрет",
+      "Овоново",
+      "Ровагуг",
+      "Тамеде",
+      "Тремыр",
+      "Уразра",
+      "Ургатоа",
+      "Флаурос",
+      "Фумеёши",
+      "Хадрегаш",
+      "Цурсватер",
+      "Шиггарреб",
+      "Эйсет"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_war",
+        "title": "Сфера Войны",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Мастер боя](/entries/core_rulebook/class_feature/dom_war_power_2) ([Сфера Войны](/entries/core_rulebook/domain/dom_war)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "3 - касание вампира, 5 - терновая стена, 7 - нанесение серьезных ранений, массовое.",
+      "sections": []
+    }
+  ]
+}

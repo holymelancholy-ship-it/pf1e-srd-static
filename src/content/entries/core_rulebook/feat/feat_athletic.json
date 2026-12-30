@@ -1,0 +1,26 @@
+{
+  "slug": "feat_athletic",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Атлет",
+  "nameEn": "Athletic",
+  "parentSlug": null,
+  "order": 114,
+  "description": "+2 к проверкам Лазания и Плавания",
+  "body": "У вас хорошая физическая подготовка.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к проверкам Лазания и Плавания. Если у вас 10 или более пунктов в одном из этих навыков, бонус к нему возрастает до +4.",
+      "sections": []
+    }
+  ]
+}

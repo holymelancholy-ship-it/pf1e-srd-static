@@ -1,0 +1,17 @@
+{
+  "slug": "druid_tysyacha_lits",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Тысяча лиц",
+  "nameEn": "A Thousand Faces",
+  "parentSlug": "druid",
+  "order": 25,
+  "description": "",
+  "body": "На 13 уровне друид обретает способность менять свою внешность по желанию, как при помощи заклинания иной облик, но может воздействовать его эффектами только на свой первоначальный облик.",
+  "details": {
+    "featureOrder": 15,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "feat_armor_proficiency_heavy",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Ношение тяжелой брони",
+  "nameEn": "Armor Proficiency Heavy",
+  "parentSlug": "feat_armor_proficiency_medium",
+  "order": 523,
+  "description": "Вы не получаете штрафов к атакам в тяжелой броне",
+  "body": "Вы хорошо умеете двигаться в тяжелых доспехах.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Ношение средней брони"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Ношение легкой брони](/entries/core_rulebook/feat/feat_armor_proficiency_light), [Ношение средней брони](/entries/core_rulebook/feat/feat_armor_proficiency_medium).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы облачены в доспех, который умеете носить, штраф за доспех применяется только к проверкам навыков, связанных с Силой и Ловкостью.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Если персонаж облачен в доспех, носить который не умеет, штраф за доспехи налагается на все атаки и навыки, для применения которых нужно двигаться.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Воины и паладины имеют на старте черту *Ношение тяжелой брони*. Им не нужно брать ее отдельно.",
+      "sections": []
+    }
+  ]
+}

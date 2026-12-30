@@ -1,0 +1,17 @@
+{
+  "slug": "dom_water_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Устойчивость к холоду",
+  "nameEn": "Cold Resistance",
+  "parentSlug": "dom_water",
+  "order": 7504,
+  "description": "",
+  "body": "На 6 уровне у вас появляется устойчивость 10 к холоду. Она возрастает до 20 на 12 уровне. На 20 уровне вы становитесь невосприимчивы к холоду.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

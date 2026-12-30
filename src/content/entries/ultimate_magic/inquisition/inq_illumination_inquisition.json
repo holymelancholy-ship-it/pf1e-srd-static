@@ -1,0 +1,21 @@
+{
+  "slug": "inq_illumination_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Освещения",
+  "nameEn": "Illumination Inquisition",
+  "parentSlug": null,
+  "order": 8105,
+  "description": "Во многих случаях величайшим оружием инквизитора является чистая и незыблемая святость; ошибки часто освещаются Светом и Мудростью.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Дезна",
+      "Ирори",
+      "Саренрэй",
+      "Эрастил"
+    ]
+  },
+  "sections": []
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "tengu_gifted_linguist",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Одарённый лингвист",
+  "nameEn": "Gifted Linguist",
+  "parentSlug": "tengu",
+  "order": 21,
+  "description": "",
+  "body": "Тэнгу получают +4 (народ) к проверкам Языкознания и при получении пункта в Языкознании изучают 2 языка вместо 1.",
+  "details": {},
+  "sections": []
+}

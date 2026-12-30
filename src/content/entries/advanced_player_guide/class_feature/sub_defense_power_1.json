@@ -1,0 +1,17 @@
+{
+  "slug": "sub_defense_power_1",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Аура Отражения",
+  "nameEn": "Deflection Aura",
+  "parentSlug": "sub_defense",
+  "order": 7733,
+  "description": "",
+  "body": "Один раз в день вы можете испускать 20-футовую ауру в течении стольких раундов, каков уровень вашего жреца. Союзники в пределах ауры получают +2 бонус отражения к КБ и боевому маневру Обороны.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

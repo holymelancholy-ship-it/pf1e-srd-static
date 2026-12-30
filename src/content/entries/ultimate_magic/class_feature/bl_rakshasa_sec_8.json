@@ -1,0 +1,17 @@
+{
+  "slug": "bl_rakshasa_sec_8",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Скрыть Ауру",
+  "nameEn": "Hide Aura",
+  "parentSlug": "bl_rakshasa",
+  "order": 8517,
+  "description": "",
+  "body": "На 9-м уровне вы можете скрыть себя от любопытной магии. Эта способность действует как заклинание постоянной необнаружимости, наложенное на вас. Вы можете закончить или восстановить эту защиту действием перемещения.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

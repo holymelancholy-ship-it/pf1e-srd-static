@@ -1,0 +1,37 @@
+{
+  "slug": "sub_ambush",
+  "book": "kobolds_of_golarion",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Засады",
+  "nameEn": "Ambush",
+  "parentSlug": "dom_trickery",
+  "order": 7636,
+  "description": "",
+  "body": "Примечание: Только существа со штрихом Вера кобольдов могут выбрать эту подсферу.",
+  "details": {
+    "parentDomains": [
+      {
+        "slug": "dom_trickery",
+        "title": "Сфера Обмана",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Двойник](/entries/core_rulebook/class_feature/dom_trickery_power_1) ([Сфера Обмана](/entries/core_rulebook/domain/dom_trickery)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - сигнал тревоги, 5 - иллюзорная стена, 6 - вуаль.",
+      "sections": []
+    }
+  ]
+}

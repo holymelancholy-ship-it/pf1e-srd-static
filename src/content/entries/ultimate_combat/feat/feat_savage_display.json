@@ -1,0 +1,42 @@
+{
+  "slug": "feat_savage_display",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дикая Демонстрация",
+  "nameEn": "Savage Display",
+  "parentSlug": null,
+  "order": 262,
+  "description": "Получите +2 к проверкам Исполнения и +1d6 к броскам урона",
+  "body": "С вашим победным ревом вы продвигаетесь вперед с растущей дикостью.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта выступления"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Демонстрация Силы."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Демонстрация Силы](/entries/core_rulebook/feat/feat_dazzling_display).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы проводите быстрое действие, чтобы выполнить проверку боевого выступления, вы получаете бонус +2 к проверке боевого выступления и бонус +1d6 к броскам урона до конца вашего следующего хода. Этот дополнительный урон не является уроном за точность.",
+      "sections": []
+    }
+  ]
+}

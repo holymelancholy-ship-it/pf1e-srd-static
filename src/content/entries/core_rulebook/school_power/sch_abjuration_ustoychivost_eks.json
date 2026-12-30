@@ -1,0 +1,17 @@
+{
+  "slug": "sch_abjuration_ustoychivost_eks",
+  "book": "core_rulebook",
+  "entityType": "school_power",
+  "subtype": "Ex",
+  "title": "Устойчивость",
+  "nameEn": "Resistance",
+  "parentSlug": "sch_abjuration",
+  "order": 6956,
+  "description": "",
+  "body": "При подготовке заклинаний выберите стихию - у вас появляется устойчивость 5 к ней. Вы можете менять стихию каждый день. На 11 уровне эта устойчивость возрастает до 10.\n\nНа 20 уровне она превращается в невосприимчивость к выбранной стихии.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

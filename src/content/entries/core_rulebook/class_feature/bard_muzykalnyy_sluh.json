@@ -1,0 +1,17 @@
+{
+  "slug": "bard_muzykalnyy_sluh",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Музыкальный слух",
+  "nameEn": "Well-Versed",
+  "parentSlug": "bard",
+  "order": 21,
+  "description": "",
+  "body": "Начиная со 2 уровня бард становится устойчив как к выступлениям других бардов, так и к звуковым атакам в целом. Он получает +4 к испытаниям против выступлений бардов, звуковых и языковых эффектов.",
+  "details": {
+    "featureOrder": 7,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

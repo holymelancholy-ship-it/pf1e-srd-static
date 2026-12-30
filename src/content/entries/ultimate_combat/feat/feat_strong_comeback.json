@@ -1,0 +1,33 @@
+{
+  "slug": "feat_strong_comeback",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Сильное Возвращение",
+  "nameEn": "Strong Comeback",
+  "parentSlug": null,
+  "order": 752,
+  "description": "Добавьте бонус +2 на все перебросы",
+  "body": "Вы быстро учитесь на прошлых ошибках.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вам разрешено повторно выполнить проверку способности или проверку навыка, или проверку испытания, вы получаете +2 ситуативный бонус за повторную проверку.",
+      "sections": []
+    }
+  ]
+}

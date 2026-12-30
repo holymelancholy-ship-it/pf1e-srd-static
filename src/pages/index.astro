@@ -1,0 +1,44 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { ENTITY_TYPES } from "../content.config";
+import { ENTITY_TYPE_LABELS, withBase } from "../lib/srd";
+
+const books = (await getCollection("books")).sort((a, b) => a.data.year - b.data.year);
+const entries = await getCollection("entries");
+const rules = await getCollection("rules");
+---
+<BaseLayout title="Справочник">
+  <h1>Книги</h1>
+  <div class="grid">
+    {books.map(({ data }) => {
+      const bookRules = rules.filter((r) => r.data.book === data.slug).length;
+      const bookEntries = entries.filter((e) => e.data.book === data.slug).length;
+      return (
+        <a class="card" href={withBase(`/books/${data.slug}`)}>
+          <div>
+            <strong>{data.title}</strong>{" "}
+            <span class="badge">{data.abbr}</span>
+          </div>
+          <div class="muted">{data.engTitle} ({data.year})</div>
+          <div class="muted">
+            Правил: {bookRules} ? Сущностей: {bookEntries}
+          </div>
+        </a>
+      );
+    })}
+  </div>
+
+  <h2>Каталоги по типам</h2>
+  <div class="grid">
+    {ENTITY_TYPES.map((type) => {
+      const count = entries.filter((e) => e.data.entityType === type).length;
+      return (
+        <a class="card" href={withBase(`/catalog/${type}`)}>
+          <strong>{ENTITY_TYPE_LABELS[type]}</strong>
+          <div class="muted">Записей: {count}</div>
+        </a>
+      );
+    })}
+  </div>
+</BaseLayout>

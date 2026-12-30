@@ -1,0 +1,34 @@
+{
+  "slug": "feat_improved_iron_will",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стальная воля+",
+  "nameEn": "Improved Iron Will",
+  "parentSlug": "feat_iron_will",
+  "order": 798,
+  "description": "Переброс испытания Воли один раз в день",
+  "body": "Ясность мысли защищает вас от атак, направленных на ваш разум.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Стальная воля"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Стальная воля](/entries/core_rulebook/feat/feat_iron_will).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Раз в день вы можете совершить переброс испытания Воли; вы должны сообщить об этом до того, как ведущий сообщит вам последствия испытания. Вы должны использовать результат второго броска, даже если он хуже.",
+      "sections": []
+    }
+  ]
+}

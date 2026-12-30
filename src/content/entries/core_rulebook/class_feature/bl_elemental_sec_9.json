@@ -1,0 +1,17 @@
+{
+  "slug": "bl_elemental_sec_9",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Путь стихии",
+  "nameEn": "Elemental Movement",
+  "parentSlug": "bl_elemental",
+  "order": 8529,
+  "description": "",
+  "body": "На 15 уровне вы получаете новый способ перемещения или улучшение уже имеющегося в зависимости от выбранной стихии (см. таблицу выше).",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

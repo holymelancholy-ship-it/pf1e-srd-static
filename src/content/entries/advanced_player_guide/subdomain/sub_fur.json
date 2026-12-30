@@ -1,0 +1,65 @@
+{
+  "slug": "sub_fur",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Меха",
+  "nameEn": "Fur",
+  "parentSlug": "dom_animal",
+  "order": 7722,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Алосер",
+      "Альдинах",
+      "Ангажан",
+      "Аногетц",
+      "Барбаричча",
+      "Бафомет",
+      "Глаундер",
+      "Граффиакан",
+      "Дайкицу",
+      "Даклау-Сар",
+      "Джезельда",
+      "Заронгел",
+      "Камазотц",
+      "Кетефис",
+      "Китуму",
+      "Лао Шу По",
+      "Лосаркур",
+      "Мурнат",
+      "Роудрош",
+      "Тресмальвос",
+      "Уразра",
+      "Ускиерия",
+      "Цернуннос",
+      "Шуб-Ниггурат",
+      "Элдиз",
+      "Эрастил"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_animal",
+        "title": "Сфера Животных",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Разговор с животными](/entries/core_rulebook/class_feature/dom_animal_power_1) ([Сфера Животных](/entries/core_rulebook/domain/dom_animal)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - волшебный клык, 3 - облик зверя i (только животные).",
+      "sections": []
+    }
+  ]
+}

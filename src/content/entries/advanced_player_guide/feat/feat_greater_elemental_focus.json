@@ -1,0 +1,48 @@
+{
+  "slug": "feat_greater_elemental_focus",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Любимая стихия+",
+  "nameEn": "Greater elemental focus",
+  "parentSlug": "feat_elemental_focus",
+  "order": 422,
+  "description": "+1 бонус к СЛ проверок для одного типа энергии",
+  "body": "Выберите тип энергии, к которой вы уже применили черту *Любимая стихия*. Любым заклинаниям этого типа энергии очень трудно противостоять.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Любимая стихия"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Любимая стихия](/entries/advanced_player_guide/feat/feat_elemental_focus).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Добавьте +1 к СЛ для всех испытаний против заклинаний, которые наносят урон выбранного вами типа энергии. Этот бонус складывается с бонусом от *Любимой стихии*.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить эту черту несколько раз. Ее эффекты не складываются. Каждый раз, когда вы берете эту черту, она применяется к новому типу энергии, к которому вы уже применили черту *Любимая стихия*.",
+      "sections": []
+    }
+  ]
+}

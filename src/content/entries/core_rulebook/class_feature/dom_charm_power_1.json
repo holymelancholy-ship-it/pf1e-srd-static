@@ -1,0 +1,17 @@
+{
+  "slug": "dom_charm_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Нежное прикосновение",
+  "nameEn": "Dazing Touch",
+  "parentSlug": "dom_charm",
+  "order": 7537,
+  "description": "",
+  "body": "Совершив успешную атаку касанием в ближнем бою, вы повергаете одно живое существо в ступор на 1 раунд. Существа, количество КЗ которых превосходит ваш уровень жреца, невосприимчивы к этому эффекту. Вы можете применять эту способность 3 + модификатор вашей Мудрости раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

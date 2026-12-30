@@ -1,0 +1,17 @@
+{
+  "slug": "sch_transmutation_telesnoe_usilenie_sv",
+  "book": "core_rulebook",
+  "entityType": "school_power",
+  "subtype": "Su",
+  "title": "Телесное усиление",
+  "nameEn": "Physical Enhancement",
+  "parentSlug": "sch_transmutation",
+  "order": 6955,
+  "description": "",
+  "body": "Вы получаете бонус +1 (усиление) к одной физической характеристике - Силе, Ловкости или Выносливости.\n\nОн увеличивается на 1 за каждые пять уровней волшебника до максимума в +5 на 20 уровне. Вы можете присвоить этот модификатор другой характеристике, когда подготавливаете заклинания.\n\nНа 20 уровне этот модификатор применяется к двум физическим характеристикам по вашему выбору.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

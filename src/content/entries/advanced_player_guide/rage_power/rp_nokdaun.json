@@ -1,0 +1,18 @@
+{
+  "slug": "rp_nokdaun",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Нокдаун",
+  "nameEn": "Knockdown",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 36,
+  "description": "",
+  "body": "Один раз за Ярость, варвар может совершить атаку Сбивания с ног против одной цели вместо атаки ближнего боя. В случае успеха, цель получает урон, равный модификатору Силы варвара, и сбивается с ног в состояние распластан. Это не провоцирует внеочередную атаку.",
+  "details": {
+    "powerOrder": 36,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "feat_improved_great_fortitude",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Внушительная стойкость+",
+  "nameEn": "Improved Great Fortitude",
+  "parentSlug": "feat_great_fortitude",
+  "order": 198,
+  "description": "Переброс испытания Стойкости раз в день",
+  "body": "У вас исключительная сопротивляемость к отравлению ядами, болезням и иным недомоганиям.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Внушительная стойкость"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Внушительная стойкость](/entries/core_rulebook/feat/feat_great_fortitude).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Раз в день вы можете перебросить испытание Стойкости. Вы должны объявить, что делаете это, прежде чем ведущий сообщит вам последствия испытания. Вы обязаны применить второй результат, даже если он хуже.",
+      "sections": []
+    }
+  ]
+}

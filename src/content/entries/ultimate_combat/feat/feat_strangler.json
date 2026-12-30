@@ -1,0 +1,41 @@
+{
+  "slug": "feat_strangler",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Душитель",
+  "nameEn": "Strangler",
+  "parentSlug": null,
+  "order": 303,
+  "description": "Наносите урон исподтишка схваченному противнику",
+  "body": "Ранить врагов для вас плевое дело.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, атака исподтишка +1d6, Захват+, Мастер Кулачного Боя."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, атака исподтишка +1d6, [Захват+](/entries/core_rulebook/feat/feat_improved_grapple), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы успешно поддерживаете захват и решаете нанести урон, вы можете потратить быстрое действие, чтобы нанести урон вашей атакой исподтишка существу, которое вы держите в захвате.",
+      "sections": []
+    }
+  ]
+}

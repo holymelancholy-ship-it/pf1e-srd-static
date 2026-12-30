@@ -1,0 +1,17 @@
+{
+  "slug": "monk_uklonenie_16",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Уклонение+",
+  "nameEn": "Improved Evasion",
+  "parentSlug": "monk",
+  "order": 27,
+  "description": "",
+  "body": "Начиная с 9 уровня способность монаха уклоняться от опасностей улучшается. Монах попрежнему не получает урона в случае успешного испытания Реакции, а при провале получает лишь половину урона. Если монах беспомощен, уклонение+ не работает.",
+  "details": {
+    "featureOrder": 16,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_monkey_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Обезьянья Атлетика",
+  "nameEn": "Note from Nethys",
+  "parentSlug": "dom_monkey",
+  "order": 7596,
+  "description": "",
+  "body": "В качестве свободного действия вы можете добавить бонус мастерства, равный половине вашего друидского уровня (минимум +1) на одну проверку Акробатики, Лазания, Механики или Ловкости Рук. Вы можете использовать эту способность количество раз в день, равное 3 + ваш модификатор Мудрости.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

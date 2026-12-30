@@ -1,0 +1,41 @@
+{
+  "slug": "feat_rending_claws",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Раздирающие Когти",
+  "nameEn": "Rending claws",
+  "parentSlug": null,
+  "order": 694,
+  "description": "Нанесите 1d6 дополнительного урона, если попадаете обоими когтями",
+  "body": "Ваши атаки когтями наносят больший вред вашему врагу.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, две атаки когтями, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, две атаки когтями как естественное оружие, БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы попали в существо двумя атаками когтей в один ход, вторая атака когтями наносит дополнительно 1d6 пунктов урона. Этот урон является точным уроном и не умножается при критическом попадании. Вы можете использовать эту черту один раз за раунд.",
+      "sections": []
+    }
+  ]
+}

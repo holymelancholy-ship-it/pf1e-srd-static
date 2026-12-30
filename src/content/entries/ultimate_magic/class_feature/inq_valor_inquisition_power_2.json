@@ -1,0 +1,17 @@
+{
+  "slug": "inq_valor_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Бесстрашный",
+  "nameEn": "Fearless",
+  "parentSlug": "inq_valor_inquisition",
+  "order": 8114,
+  "description": "",
+  "body": "На 8-м уровне вы становитесь невосприимчивы к ужасу.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

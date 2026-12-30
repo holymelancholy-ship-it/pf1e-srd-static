@@ -1,0 +1,17 @@
+{
+  "slug": "sch_wu_xing_metal",
+  "book": "ultimate_magic",
+  "entityType": "arcane_school",
+  "subtype": "У-син",
+  "title": "Школа металла",
+  "nameEn": "Wu Xing Metal",
+  "parentSlug": null,
+  "order": 6956,
+  "description": "Металл представляет твердость, жесткость, постоянство, силу, решительность и электричество. Это обычно представлено золотом и серебром как его самые чистые формы, хотя более низкая магия, относящаяся к железу и стали, является частью школы Металлов.",
+  "body": "",
+  "details": {
+    "schoolType": "wuXing",
+    "schoolTypeName": "У-син"
+  },
+  "sections": []
+}

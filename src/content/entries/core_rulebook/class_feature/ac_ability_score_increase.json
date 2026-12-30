@@ -1,0 +1,17 @@
+{
+  "slug": "ac_ability_score_increase",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Повышение характеристики",
+  "nameEn": "Ability Score Increase",
+  "parentSlug": "druid_svyaz_s_prirodoy",
+  "order": 990,
+  "description": "",
+  "body": "Верный зверь добавляет +1 к любой из своих характеристик.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

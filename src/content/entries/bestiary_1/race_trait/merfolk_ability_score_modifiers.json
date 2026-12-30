@@ -1,0 +1,14 @@
+{
+  "slug": "merfolk_ability_score_modifiers",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "+2 Ловкость, +2 Выносливость, +2 Харизма",
+  "nameEn": "Ability Score Modifiers",
+  "parentSlug": "merfolk",
+  "order": 17,
+  "description": "",
+  "body": "Мерфолки грациозны, красивы и выносливы.",
+  "details": {},
+  "sections": []
+}

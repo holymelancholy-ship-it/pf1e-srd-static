@@ -1,0 +1,34 @@
+{
+  "slug": "feat_altitude_affinity",
+  "book": "inner_sea_world_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Акклиматизация на высоте",
+  "nameEn": "Altitude affinity",
+  "parentSlug": null,
+  "order": 105,
+  "description": "Автоматическая акклиматизация на высокогорье",
+  "body": "Вы привыкли к жизни в суровых условиях гор.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Двужильный"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Двужильный](/entries/core_rulebook/feat/feat_endurance).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "вы автоматически акклиматизируетесь на больших высотах. Кроме того, вы получаете бонус +2 (мастерство) ко всем проверкам Выживания на высоте от 5000 футов.",
+      "sections": []
+    }
+  ]
+}

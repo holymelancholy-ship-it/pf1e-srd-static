@@ -1,0 +1,16 @@
+{
+  "slug": "paladin_noshenie_broni_i_obraschenie_s_oruzhiem",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Ношение брони и обращение с оружием",
+  "nameEn": "Weapon and Armor Proficiency",
+  "parentSlug": "paladin",
+  "order": 28,
+  "description": "",
+  "body": "Паладин умеет обращаться со всем простым и особым оружием, использовать легкие, средние и тяжелые доспехи, а также щиты (кроме башенных).",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

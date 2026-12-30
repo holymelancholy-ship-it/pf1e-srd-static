@@ -1,0 +1,17 @@
+{
+  "slug": "bl_orc_fearless",
+  "book": "orcs_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Бесстрашный (Fearless)",
+  "nameEn": "",
+  "parentSlug": "bl_orc",
+  "order": 8522,
+  "description": "",
+  "body": "на 3 уровне вы получаете +4 к испытаниям против страха и бонус естественной брони +1. На 9 уровне вы теряете светочувствительность, получаете невосприимчивость к страху, а ваш бонус естественной брони увеличивается до +2.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

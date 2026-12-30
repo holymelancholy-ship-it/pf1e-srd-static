@@ -1,0 +1,34 @@
+{
+  "slug": "feat_pinpoint_targeting",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Тщательное прицеливание",
+  "nameEn": "Pinpoint Targeting",
+  "parentSlug": "feat_improved_precise_shot",
+  "order": 852,
+  "description": "От выстрела не защищают доспехи и щиты",
+  "body": "Вы умеете находить слабые места в доспехе противника.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Прицельная стрельба+, БМА +16"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 19, [Прицельная стрельба+](/entries/core_rulebook/feat/feat_improved_precise_shot), [Стрельба вблизи](/entries/core_rulebook/feat/feat_point_blank_shot), [Прицельная стрельба](/entries/core_rulebook/feat/feat_precise_shot), БМА +16.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы совершаете одну дистанционную атаку в качестве основного действия. Ее цель не получает никаких модификаторов к КБ за броню, естественную броню или щит. Если вы в этот раунд перемещаетесь, то не можете пользоваться преимуществом этой черты.",
+      "sections": []
+    }
+  ]
+}

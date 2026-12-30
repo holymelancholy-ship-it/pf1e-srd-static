@@ -1,0 +1,53 @@
+{
+  "slug": "feat_improved_reposition",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Перестановка+",
+  "nameEn": "Improved Reposition",
+  "parentSlug": null,
+  "order": 596,
+  "description": "Вы знаете, как заставить ваших противников двигаться по полю боя.",
+  "body": "Вы знаете, как заставить ваших противников двигаться по полю боя.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "veryfnnice",
+        "isMain": true,
+        "alias": "https://vk.com/veryfnnice"
+      },
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная стойка."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы не провоцируете внеочередные атаки, переставляя противников. Вы получаете +2 к проверкам маневра перестановки и +2 к ЗБМ против чужих попыток переставить вас.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "При попытке перестановки вы провоцируете внеочередные атаки.",
+      "sections": []
+    }
+  ]
+}

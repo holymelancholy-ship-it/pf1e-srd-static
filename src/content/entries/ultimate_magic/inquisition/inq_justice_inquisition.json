@@ -1,0 +1,19 @@
+{
+  "slug": "inq_justice_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Правосудия",
+  "nameEn": "Justice Inquisition",
+  "parentSlug": null,
+  "order": 8107,
+  "description": "Некоторые должны усвоить, что подчинение своей Судьбы часто означает подчинение вашей форме справедливости.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Иомедэй",
+      "Фаразма"
+    ]
+  },
+  "sections": []
+}

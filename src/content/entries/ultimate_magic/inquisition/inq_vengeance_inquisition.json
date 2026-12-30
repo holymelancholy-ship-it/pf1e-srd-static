@@ -1,0 +1,22 @@
+{
+  "slug": "inq_vengeance_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Мести",
+  "nameEn": "Vengeance Inquisition",
+  "parentSlug": null,
+  "order": 8115,
+  "description": "Месть - это справедливость, голая от притворства. На твоей клятве по собственной воле ты несешь безграничное правосудие.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Калистрия",
+      "Ламашту",
+      "Норгорбер",
+      "Ровагуг",
+      "Ургатоа"
+    ]
+  },
+  "sections": []
+}

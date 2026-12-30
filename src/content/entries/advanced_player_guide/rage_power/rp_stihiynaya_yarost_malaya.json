@@ -1,0 +1,18 @@
+{
+  "slug": "rp_stihiynaya_yarost_malaya",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Стихийная Ярость, Малая",
+  "nameEn": "Elemental Rage, Lesser",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 74,
+  "description": "",
+  "body": "В качестве быстрого действия варвар может заставить свои атаки ближнего боя наносить дополнительно 1d6 пунктов энергетического урона (кислота, холод, электричество или огонь) в течение 1 раунда. Варвар должен быть как минимум 4-го уровня, чтобы выбрать этот дар ярости. Эту силу можно использовать только один раз за Ярость.",
+  "details": {
+    "powerOrder": 74,
+    "abilityType": "Su",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

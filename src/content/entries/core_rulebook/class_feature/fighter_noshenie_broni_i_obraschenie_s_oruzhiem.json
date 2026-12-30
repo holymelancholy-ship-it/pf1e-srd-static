@@ -1,0 +1,16 @@
+{
+  "slug": "fighter_noshenie_broni_i_obraschenie_s_oruzhiem",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Ношение брони и обращение с оружием",
+  "nameEn": "Weapon and Armor Proficiency",
+  "parentSlug": "fighter",
+  "order": 23,
+  "description": "",
+  "body": "Воин умеет обращаться со всем простым и особым оружием, использовать легкие, средние и тяжелые доспехи, а также щиты (включая башенные).",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

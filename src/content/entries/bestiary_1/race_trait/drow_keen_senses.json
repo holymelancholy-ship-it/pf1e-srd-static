@@ -1,0 +1,14 @@
+{
+  "slug": "drow_keen_senses",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Острые чувства",
+  "nameEn": "Keen Senses",
+  "parentSlug": "drow",
+  "order": 15,
+  "description": "",
+  "body": "Дроу получают +2 (народ) к проверкам Внимания.",
+  "details": {},
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_healing_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Отринуть смерть",
+  "nameEn": "Rebuke Death",
+  "parentSlug": "dom_healing",
+  "order": 7527,
+  "description": "",
+  "body": "В качестве основного действия вы можете коснуться живого существа и восстановить ему 1d4 ПЗ + 1 за каждые два уровня жреца. Эту способность можно применить только к существам, у которых менее 0 ПЗ. Вы можете применять эту способность 3 + модификатор вашей Мудрости раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "inq_torture_inquisition_power_0",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Присутствие Мучителя",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_torture_inquisition",
+  "order": 8112,
+  "description": "",
+  "body": "Вы получаете бонус +2 при использовании навыка Запугивание. Это в дополнение к вашему бонусу за Непреклонный взор.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

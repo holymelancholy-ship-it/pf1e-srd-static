@@ -1,0 +1,17 @@
+{
+  "slug": "inq_illumination_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Аура Просветления",
+  "nameEn": "Aura of Enlightenment",
+  "parentSlug": "inq_illumination_inquisition",
+  "order": 8105,
+  "description": "",
+  "body": "На 4-м уровне вы можете создать ауру обычного Света с радиусом 30 футов. Союзники в этой ауре получают +2 интуитивный бонус на проверки умений. Это считается эффектом Света 2-го уровня с целью противодействия или рассеивания эффектов тьмы. Вы можете использовать эту ауру количество раундов в день, равных вашему уровню инквизитора. Эти раунды не обязательно должны быть последовательными.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

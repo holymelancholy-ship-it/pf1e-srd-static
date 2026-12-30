@@ -1,0 +1,17 @@
+{
+  "slug": "sch_water",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Элементальные",
+  "title": "Школа воды",
+  "nameEn": "Water",
+  "parentSlug": null,
+  "order": 6963,
+  "description": "Элементалист воды черпает магию из глубин океана. Его сила также изменчива, сокрушая врагов могучими волнами или истощая их бесконечной эрозией.",
+  "body": "",
+  "details": {
+    "schoolType": "elemental",
+    "schoolTypeName": "Элементальные"
+  },
+  "sections": []
+}

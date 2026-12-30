@@ -1,0 +1,17 @@
+{
+  "slug": "inq_heresy_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Благословенная Инфильтрация",
+  "nameEn": "Blessed Infiltration",
+  "parentSlug": "inq_heresy_inquisition",
+  "order": 8104,
+  "description": "",
+  "body": "На 4-м уровне, когда вы делаете проверку Блефа, Дипломатии или Скрытности, вы можете бросить дважды и получить более благоприятный результат. Вы можете использовать эту способность количество раз в день, равное вашему Бонусу Мудрости.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

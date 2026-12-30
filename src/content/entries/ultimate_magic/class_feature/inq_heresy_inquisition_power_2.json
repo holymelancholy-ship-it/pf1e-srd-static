@@ -1,0 +1,17 @@
+{
+  "slug": "inq_heresy_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Слово Анафемы",
+  "nameEn": "Word of Anathema",
+  "parentSlug": "inq_heresy_inquisition",
+  "order": 8104,
+  "description": "",
+  "body": "На 8-м уровне, один раз в день, вы можете произнести слово анафемы против одного существа в пределах 60 футов (Воля отрицает). Это действует как проклятие и длится 1 минуту, давая цели -4 штраф на броски атаки, испытания, проверки способностей и проверки умений.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

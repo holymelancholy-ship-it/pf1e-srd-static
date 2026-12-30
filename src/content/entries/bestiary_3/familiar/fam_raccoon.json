@@ -1,0 +1,16 @@
+{
+  "slug": "fam_raccoon",
+  "book": "bestiary_3",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Енот",
+  "nameEn": "Raccoon",
+  "parentSlug": null,
+  "order": 5906,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Ловкости рук",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Ловкости рук"
+  },
+  "sections": []
+}

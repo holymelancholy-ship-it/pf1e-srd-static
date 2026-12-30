@@ -1,0 +1,42 @@
+{
+  "slug": "feat_critical_mastery",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер критических ударов",
+  "nameEn": "Critical Mastery",
+  "parentSlug": "feat_critical_focus",
+  "order": 444,
+  "description": "Ваши критические удары дают два эффекта сразу",
+  "body": "Ваши критические удары дают два дополнительных эффекта.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Критическая"
+    ],
+    "shortRequirements": "Любые две критических черты, 14 уровень воина"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Критическая точность](/entries/core_rulebook/feat/feat_critical_focus), любые две критические черты, 14 уровень воина.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы наносите критический удар, вы можете в дополнение к урону применить эффекты двух критических черт.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы можете применить к каждому критическому удару эффекты только одной критической черты.",
+      "sections": []
+    }
+  ]
+}

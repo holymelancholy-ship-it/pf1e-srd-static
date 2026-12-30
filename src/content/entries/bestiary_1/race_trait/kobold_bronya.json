@@ -1,0 +1,14 @@
+{
+  "slug": "kobold_bronya",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Броня",
+  "nameEn": "",
+  "parentSlug": "kobold",
+  "order": 16,
+  "description": "",
+  "body": "Кобольды получают +1 (естественная броня) к КБ.",
+  "details": {},
+  "sections": []
+}

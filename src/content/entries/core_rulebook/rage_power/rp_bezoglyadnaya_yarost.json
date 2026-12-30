@@ -1,0 +1,18 @@
+{
+  "slug": "rp_bezoglyadnaya_yarost",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Безоглядная ярость",
+  "nameEn": "Fearless Rage",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 1,
+  "description": "",
+  "body": "В ярости варвар невосприимчив к состояниям потрясения и испуга. Выбрать этот дар ярости можно не раньше 12 уровня.",
+  "details": {
+    "powerOrder": 1,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

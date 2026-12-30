@@ -1,0 +1,17 @@
+{
+  "slug": "rat_cherta",
+  "book": "core_rulebook",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Черта",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9728,
+  "description": "",
+  "body": "Плут может выбрать вместо воровского приема любую черту, требованиям которой отвечает.",
+  "details": {
+    "powerOrder": 28,
+    "talentTier": "advanced"
+  },
+  "sections": []
+}

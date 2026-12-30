@@ -1,0 +1,17 @@
+{
+  "slug": "sch_divination_sovet_proritsatelya_ps",
+  "book": "core_rulebook",
+  "entityType": "school_power",
+  "subtype": "Sp",
+  "title": "Совет прорицателя",
+  "nameEn": "Diviner's Fortune",
+  "parentSlug": "sch_divination",
+  "order": 6957,
+  "description": "",
+  "body": "Вы можете в качестве основного действия коснуться существа, дав ему на 1 раунд бонус (интуитивный) ко всем атакам, испытаниям, проверкам навыков и характеристик, равный 1/2 вашего уровня волшебника (минимум 1). Вы можете применять эту способность 3 + модификатор вашего Интеллекта раз в день.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

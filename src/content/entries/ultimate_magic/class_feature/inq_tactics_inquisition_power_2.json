@@ -1,0 +1,17 @@
+{
+  "slug": "inq_tactics_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Предоставление Инициативы",
+  "nameEn": "Grant the Initiative",
+  "parentSlug": "inq_tactics_inquisition",
+  "order": 8111,
+  "description": "",
+  "body": "На 8-м уровне вы и все союзники в пределах 30 футов можете добавить свой Бонус Мудрости к проверкам вашей инициативы.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

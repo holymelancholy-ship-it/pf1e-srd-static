@@ -1,0 +1,14 @@
+{
+  "slug": "duergar_superior_darkvision",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Ночное зрение",
+  "nameEn": "Superior Darkvision",
+  "parentSlug": "duergar",
+  "order": 14,
+  "description": "",
+  "body": "Двергары могут видеть в темноте на расстоянии до 120 футов.",
+  "details": {},
+  "sections": []
+}

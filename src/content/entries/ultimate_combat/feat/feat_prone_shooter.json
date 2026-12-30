@@ -1,0 +1,41 @@
+{
+  "slug": "feat_prone_shooter",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Распластанный Стрелок",
+  "nameEn": "Prone Shooter",
+  "parentSlug": null,
+  "order": 713,
+  "description": "Сниженный штраф к вашему КБ против атак ближнего боя в распластанном положении",
+  "body": "Если вы лежите распластанным, вы сливаетесь с землей и в вас труднее попасть из арбалета или огнестрельного оружия.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "БМА +1."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы были распластаны с конца вашего последнего хода, штраф к вашему классу брони против атак ближнего боя, сделанных против вас, уменьшается до -2. Кроме того, бонус к вашему классу брони против атак дальнего боя увеличен до +6.",
+      "sections": []
+    }
+  ]
+}

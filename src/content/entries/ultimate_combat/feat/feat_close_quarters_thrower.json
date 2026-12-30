@@ -1,0 +1,41 @@
+{
+  "slug": "feat_close_quarters_thrower",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Метатель Ближнего Боя",
+  "nameEn": "Close-Quarters Thrower",
+  "parentSlug": null,
+  "order": 466,
+  "description": "Атаки с выбранным оружием не провоцируют внеочередных атак",
+  "body": "Вы достаточно проворны, чтобы избежать атак ближнего боя во время использования метательного оружия или бомб.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, Уворот, Уверенное Владение Оружием с выбранным метательным оружием."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Уворот](/entries/core_rulebook/feat/feat_dodge), [Уверенное Владение Оружием](/entries/core_rulebook/feat/feat_weapon_focus) с выбранным метательным оружием.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите тип метательного оружия. Вы не провоцируете внеочередные атаки для проведения дальних атак с использованием выбранного оружия. Если вы алхимик, и вы выбираете эту черту и выбираете алхимические бомбы, вы не провоцируете внеочередные атаки в процессе подготовки компонентов, создания и метания бомб.",
+      "sections": []
+    }
+  ]
+}

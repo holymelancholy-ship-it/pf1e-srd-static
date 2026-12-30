@@ -1,0 +1,17 @@
+{
+  "slug": "sch_conjuration",
+  "book": "core_rulebook",
+  "entityType": "arcane_school",
+  "subtype": "Стандартные",
+  "title": "Школа воплощения",
+  "nameEn": "Conjuration",
+  "parentSlug": null,
+  "order": 6952,
+  "description": "Специалист по воплощению занимается призывом существ и магических явлений.",
+  "body": "",
+  "details": {
+    "schoolType": "standart",
+    "schoolTypeName": "Стандартные"
+  },
+  "sections": []
+}

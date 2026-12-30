@@ -1,0 +1,41 @@
+{
+  "slug": "feat_gnome_trickster",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Гном Трикстер",
+  "nameEn": "Gnome trickster",
+  "parentSlug": null,
+  "order": 235,
+  "description": "Используйте магическую руку и мелкие фокусы один раз в день",
+  "body": "Ваш мистический талант выходят за рамки иллюзорного.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Хар 13, гном, штрих народа Гномья магия"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Хар 13, гном, штрих народа Гномья магия.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В дополнение к обычным псевдозаклинаниям гнома вы также получаете следующие псевдозаклинания: 1/день - *магическая рука* и *мелкие фокусы*.",
+      "sections": []
+    }
+  ]
+}

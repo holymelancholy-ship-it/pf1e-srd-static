@@ -1,0 +1,17 @@
+{
+  "slug": "sch_necromancy",
+  "book": "core_rulebook",
+  "entityType": "arcane_school",
+  "subtype": "Стандартные",
+  "title": "Школа некромантии",
+  "nameEn": "Necromancy",
+  "parentSlug": null,
+  "order": 6953,
+  "description": "Специалисты по некромантии управляют и используют против своих врагов омерзительную силу смерти.",
+  "body": "",
+  "details": {
+    "schoolType": "standart",
+    "schoolTypeName": "Стандартные"
+  },
+  "sections": []
+}

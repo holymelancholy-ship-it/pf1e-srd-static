@@ -1,0 +1,18 @@
+{
+  "slug": "rp_bezrassudstvo",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Безрассудство",
+  "nameEn": "Reckless Abandon",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 2,
+  "description": "",
+  "body": "Во время ярости варвар может взять -1 штраф к КБ, чтобы получить +1 бонус безрассудства к броскам атаки. Штраф КБ увеличивается на -1, а бонус броска атаки увеличивается на +1 на 4-м уровне и каждые четыре уровня после этого.",
+  "details": {
+    "powerOrder": 2,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

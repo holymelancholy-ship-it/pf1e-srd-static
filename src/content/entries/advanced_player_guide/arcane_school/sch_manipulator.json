@@ -1,0 +1,32 @@
+{
+  "slug": "sch_manipulator",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа манипуляции",
+  "nameEn": "Manipulator",
+  "parentSlug": null,
+  "order": 6973,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Очарование](/entries/core_rulebook/arcane_school/sch_enchantment).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют Введение в ступор и [Аура отчаяния](/entries/core_rulebook/school_power/sch_enchantment_aura_otchayaniya_sv) способности школы Очарования.",
+      "sections": []
+    }
+  ]
+}

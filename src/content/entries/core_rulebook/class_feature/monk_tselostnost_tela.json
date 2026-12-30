@@ -1,0 +1,17 @@
+{
+  "slug": "monk_tselostnost_tela",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Целостность тела",
+  "nameEn": "Diamond Body",
+  "parentSlug": "monk",
+  "order": 27,
+  "description": "",
+  "body": "Начиная с 7 уровня монах может в качестве основного действия исцелять свои ранения. Потратив 2 ци, он восстанавливает количество ПЗ, равное его уровню монаха.",
+  "details": {
+    "featureOrder": 15,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

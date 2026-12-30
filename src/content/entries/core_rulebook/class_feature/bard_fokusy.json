@@ -1,0 +1,16 @@
+{
+  "slug": "bard_fokusy",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Фокусы",
+  "nameEn": "Cantrips",
+  "parentSlug": "bard",
+  "order": 21,
+  "description": "",
+  "body": "Барды умеют применять ряд фокусов (заклинаний нулевого круга), как указано в таблице «Заклинания барда». Они творятся так же, как все прочие заклинания, но не занимают ячеек и могут быть использованы сколько угодно раз.",
+  "details": {
+    "featureOrder": 5
+  },
+  "sections": []
+}

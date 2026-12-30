@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_shield_bash",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Удар щитом+",
+  "nameEn": "Improved Shield Bash",
+  "parentSlug": "feat_shield_proficiency",
+  "order": 873,
+  "description": "При атаке щитом вы сохраняете бонус щита",
+  "body": "Вы не забываете прикрываться щитом, даже когда применяете его для атаки.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Обращение со щитом"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Обращение со щитом](/entries/core_rulebook/feat/feat_shield_proficiency).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Нанося удар щитом, вы сохраняете его модификатор к своему КБ.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Персонаж, наносящий удар щитом, теряет его модификатор к КБ до начала своего следующего хода.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "sch_divination",
+  "book": "core_rulebook",
+  "entityType": "arcane_school",
+  "subtype": "Стандартные",
+  "title": "Школа прорицания",
+  "nameEn": "Divination",
+  "parentSlug": null,
+  "order": 6957,
+  "description": "Специалист по прорицанию умеет видеть на расстоянии, делать предсказания и применять магию для исследования мира.",
+  "body": "",
+  "details": {
+    "schoolType": "standart",
+    "schoolTypeName": "Стандартные"
+  },
+  "sections": []
+}

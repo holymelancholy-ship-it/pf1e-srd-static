@@ -1,0 +1,17 @@
+{
+  "slug": "dom_knowledge_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Дальнее зрение",
+  "nameEn": "Remote Viewing",
+  "parentSlug": "dom_knowledge",
+  "order": 7524,
+  "description": "",
+  "body": "Начиная с 6 уровня вы можете применять псевдозаклинание ясновидение/яснослышание с УЗ, равным вашему уровню жреца. Псевдозаклинание работает 1 раунд в день за уровень жреца. Эти раунды необязательно должны идти подряд.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

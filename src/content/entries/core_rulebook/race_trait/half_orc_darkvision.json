@@ -1,0 +1,14 @@
+{
+  "slug": "half_orc_darkvision",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Ночное зрение",
+  "nameEn": "Darkvision",
+  "parentSlug": "half_orc",
+  "order": 26,
+  "description": "",
+  "body": "Полуорки видят в темноте на 60 футов.",
+  "details": {},
+  "sections": []
+}

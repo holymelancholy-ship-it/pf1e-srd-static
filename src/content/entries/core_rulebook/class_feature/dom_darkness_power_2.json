@@ -1,0 +1,17 @@
+{
+  "slug": "dom_darkness_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Очи тьмы",
+  "nameEn": "Eyes of Darkness",
+  "parentSlug": "dom_darkness",
+  "order": 7624,
+  "description": "",
+  "body": "Начиная с 8 уровня вы можете обрести способность видеть в любой темноте, в том числе в магической. Эту способность можно применять количество раундов в день, равное 1/2 уровня жреца (минимум 1). Эти раунды необязательно должны идти подряд.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

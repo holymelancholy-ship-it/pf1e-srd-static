@@ -1,0 +1,32 @@
+{
+  "slug": "sch_greed",
+  "book": "rise_of_the_runelords",
+  "entityType": "arcane_school",
+  "subtype": "Тассилонские",
+  "title": "Школа алчности",
+  "nameEn": "Greed",
+  "parentSlug": null,
+  "order": 6984,
+  "description": "Магическое преобразование предметов в объекты большей ценности или практичности, а также усиление себя в физическом смысле.",
+  "body": "",
+  "details": {
+    "schoolType": "thassilonian",
+    "schoolTypeName": "Тассилонские"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[превращение](/entries/core_rulebook/arcane_school/sch_transmutation).",
+      "sections": []
+    },
+    {
+      "id": "isklyuchennye_shkoly",
+      "title": "Исключенные школы",
+      "nameEn": "Opposed Schools",
+      "body": "[очарование](/entries/core_rulebook/arcane_school/sch_enchantment), [иллюзия](/entries/core_rulebook/arcane_school/sch_illusion).",
+      "sections": []
+    }
+  ]
+}

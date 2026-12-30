@@ -1,0 +1,41 @@
+{
+  "slug": "feat_focused_eidolon",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Концентрирующий Эйдолон",
+  "nameEn": "Focused Eidolon",
+  "parentSlug": null,
+  "order": 373,
+  "description": "Получите +4 на проверки концентрации пока находитесь рядом с эйдолоном",
+  "body": "Ваша связь с эйдолоном помогает вам сосредоточиться.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Защита Союзника"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Защита Союзника.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока вы находитесь рядом с эйдолоном, вы получаете бонус +4 к проверкам концентрации.",
+      "sections": []
+    }
+  ]
+}

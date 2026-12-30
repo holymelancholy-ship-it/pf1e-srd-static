@@ -1,0 +1,48 @@
+{
+  "slug": "feat_nightmare_weaver",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Кошмарный Ткач",
+  "nameEn": "Nightmare Weaver",
+  "parentSlug": "feat_nightmare_fist",
+  "order": 379,
+  "description": "Может деморализовать врагов, используя тьму",
+  "body": "Вы можете использовать свою способность создавать магическую тьму, чтобы терроризировать врагов.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, Кошмарный Кулак, Запугивание 2 ранга, умение создавать тьму."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Кошмарный Кулак](/entries/ultimate_combat/feat/feat_nightmare_fist), Запугивание 2 ранга, умение создавать тьму.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Потратив действие полного хода, чтобы разыграть *тьму*, вы также можете сделать проверку Запугивания, чтобы деморализовать всех противников в начальной области заклинания.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Эта черта считается *Демонстрацией Силы* и рассматривается как подходящие требование к чертам *Смертоносный Взмах* и *Неожиданный Выпад*.",
+      "sections": []
+    }
+  ]
+}

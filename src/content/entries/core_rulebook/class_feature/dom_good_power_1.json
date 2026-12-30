@@ -1,0 +1,17 @@
+{
+  "slug": "dom_good_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Прикосновение добра",
+  "nameEn": "Touch of Good",
+  "parentSlug": "dom_good",
+  "order": 7513,
+  "description": "",
+  "body": "В качестве основного действия вы касаетесь существа, и оно получает бонус (сакральный) к атакам, испытаниям, проверкам навыков и характеристик, равный 1/2 уровня жреца (минимум 1), на 1 раунд. Вы можете применять эту способность 3 + модификатор вашей Мудрости раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "feat_performance_weapon_mastery",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер Постановочного Оружия",
+  "nameEn": "Performance Weapon Mastery",
+  "parentSlug": null,
+  "order": 452,
+  "description": "Все оружие, которым вы владеете, действует так, как если бы оно имело качество постановочное",
+  "body": "Вы владеете всем своим оружием с особым талантом.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы относитесь ко всему оружию, которым владеете, так, как если бы оно имело качество постановочное.",
+      "sections": []
+    }
+  ]
+}

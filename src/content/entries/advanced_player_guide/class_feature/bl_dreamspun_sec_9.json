@@ -1,0 +1,17 @@
+{
+  "slug": "bl_dreamspun_sec_9",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Око Сомнуса",
+  "nameEn": "Eye of Somnus",
+  "parentSlug": "bl_dreamspun",
+  "order": 8527,
+  "description": "",
+  "body": "На 15-м уровне вы можете проецировать свое сознание так, как будто используете мистический глаз. Кроме того, в любой момент вы можете заставить мистический глаз стать видимым. Глаз больше не может двигаться, но он действует как символ сна для всех, кто его видит. Вы можете использовать эту силу один раз в день.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

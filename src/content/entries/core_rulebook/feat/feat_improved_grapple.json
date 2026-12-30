@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_grapple",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Захват+",
+  "nameEn": "Improved Grapple",
+  "parentSlug": "feat_improved_unarmed_strike",
+  "order": 328,
+  "description": "+2 к попыткам захвата, не провоцирует внеочередную атаку",
+  "body": "Вы хороший борец.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Мастер кулачного боя, Лвк 13"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Мастер кулачного боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Предпринимая попытку захвата, вы не провоцируете внеочередные атаки. Вы также получаете +2 к проверкам захвата и +2 к ЗБМ против чужих попыток взять вас в захват.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы провоцируете внеочередные атаки, когда пытаетесь взять кого-то в захват.",
+      "sections": []
+    }
+  ]
+}

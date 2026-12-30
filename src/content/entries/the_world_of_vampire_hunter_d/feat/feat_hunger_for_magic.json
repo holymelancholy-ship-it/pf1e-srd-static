@@ -1,0 +1,42 @@
+{
+  "slug": "feat_hunger_for_magic",
+  "book": "the_world_of_vampire_hunter_d",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Магический голод",
+  "nameEn": "Hunger for magic",
+  "parentSlug": "feat_hand_hunger",
+  "order": 427,
+  "description": "Восстановите ПЗ за счет магических эффектов.",
+  "body": "Ваш поддерживаемый карбункул может открыть рот и всасывать магические эффекты.",
+  "details": {
+    "featTypes": [
+      "Карбункул",
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Виктор Systemdeamon Барсуков",
+        "isMain": true,
+        "alias": "https://vk.com/vist269"
+      }
+    ],
+    "shortRequirements": "Поддерживаемый карбункул, Голод руки, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Поддерживаемый карбункул](/entries/the_world_of_vampire_hunter_d/feat/feat_countenanced_carbuncle), [Голод руки](/entries/the_world_of_vampire_hunter_d/feat/feat_hand_hunger), БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Один раз за день за основное действие вы можете применить *рассеивание магии* с УЗ, равным вашему полному количеству КЗ. Если вы успешно рассеиваете заклинание или другой эффект, вы моментально восстанавливаете количество ПЗ, равное уровню заклинания или эффекта, который вы рассеяли, за счет того, что ваш поддерживаемый карбункул поглощает этот эффект.",
+      "sections": []
+    }
+  ]
+}

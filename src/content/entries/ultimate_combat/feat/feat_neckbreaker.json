@@ -1,0 +1,41 @@
+{
+  "slug": "feat_neckbreaker",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Ломатель Шеи",
+  "nameEn": "Neckbreaker",
+  "parentSlug": "feat_bonebreaker",
+  "order": 419,
+  "description": "Можете нанести урон Сил или Лвк прижатому противнику",
+  "body": "Быстрым рывком вы ломаете вражеские шеи.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Костелом, Захват++, Захват+, Мастер Кулачного Боя, Зубодробитель, Шокирующий Кулак, Лечение 12 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Костелом](/entries/ultimate_combat/feat/feat_bonebreaker), [Захват++](/entries/core_rulebook/feat/feat_greater_grapple), [Захват+](/entries/core_rulebook/feat/feat_improved_grapple), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Зубодробитель](/entries/ultimate_combat/feat/feat_jawbreaker), [Шокирующий Кулак](/entries/core_rulebook/feat/feat_stunning_fist), Лечение 12 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если ваш противник вашего размера или меньше беспомощен или обездвижен, после того как вы инициируете или сохраняете захват, вы можете сделать попытку использования *Шокирующего Кулака* с штрафом -5 к броску атаки. Если вам это удастся, вы ломаете шею противника, нанося 2d6 урона Силе или Ловкости. Если характеристики цели уменьшены до 0, любой оставшийся урон наносится Выносливости этого противника. Существо, которое невосприимчиво к критическим ударам или не имеет заметной головы и шеи, неуязвимо к воздействию этой черты.",
+      "sections": []
+    }
+  ]
+}

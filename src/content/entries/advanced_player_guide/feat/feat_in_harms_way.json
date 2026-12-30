@@ -1,0 +1,34 @@
+{
+  "slug": "feat_in_harms_way",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "На пути зла",
+  "nameEn": "In Harm’s Way",
+  "parentSlug": "feat_bodyguard",
+  "order": 495,
+  "description": "Получите урон от успешной атаки направленной на соседнего союзника",
+  "body": "Вы подвергаете себя опасности, чтобы спасти своих союзников.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Телохранитель"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Телохранитель](/entries/advanced_player_guide/feat/feat_bodyguard).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Используя действие помощь другому для улучшения КБ соседнего союзника, вы можете перехватить успешную атаку против этого союзника как прерывающее действие, получив полный урон от этой атаки и любые связанные с этим эффекты (кровотечение, яд и т. д.). Существо не может воспользоваться этим умением более одного раза за атаку.",
+      "sections": []
+    }
+  ]
+}

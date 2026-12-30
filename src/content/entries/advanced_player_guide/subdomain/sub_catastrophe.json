@@ -1,0 +1,76 @@
+{
+  "slug": "sub_catastrophe",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Катастроф",
+  "nameEn": "Catastrophe",
+  "parentSlug": "dom_destruction",
+  "order": 7655,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Азатот",
+      "Аполлион",
+      "Ахриман",
+      "Белиал",
+      "Бокруг",
+      "Венкелворе",
+      "Гастрихал",
+      "Глаундер",
+      "Гротус",
+      "Дагон",
+      "Дайсейд",
+      "Дахак",
+      "Дескари",
+      "Джубилекс",
+      "Долорас",
+      "Драгигнацо",
+      "Древотёс",
+      "Загреш",
+      "Зифус",
+      "Зон-Кутон",
+      "Имери",
+      "Келизандри",
+      "Ксистайд",
+      "Леди Нанбё",
+      "Либикокко",
+      "Мазмезз",
+      "Мхар",
+      "Нефис",
+      "Овоново",
+      "Рейменда",
+      "Ровагуг",
+      "Тускчун",
+      "Уркзел",
+      "Ферония",
+      "Хей Фенг",
+      "Шика",
+      "Эйсет"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_destruction",
+        "title": "Сфера Разрушения",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Разрушительная аура](/entries/core_rulebook/class_feature/dom_destruction_power_2) ([Сфера Разрушения](/entries/core_rulebook/domain/dom_destruction)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - порыв ветра, 3 - вызов молний, 7 - управление погодой.",
+      "sections": []
+    }
+  ]
+}

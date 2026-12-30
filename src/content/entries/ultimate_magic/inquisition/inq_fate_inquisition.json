@@ -1,0 +1,20 @@
+{
+  "slug": "inq_fate_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Судьбы",
+  "nameEn": "Fate Inquisition",
+  "parentSlug": null,
+  "order": 8102,
+  "description": "Судьбы - мощный инструмент для тех, кто несет справедливость во имя своего божества. Вы можете прочитать нити Судьбы, и эти нити направляют ваши усилия.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Нефис",
+      "Норгорбер",
+      "Фаразма"
+    ]
+  },
+  "sections": []
+}

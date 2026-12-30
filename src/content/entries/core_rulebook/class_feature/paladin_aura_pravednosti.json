@@ -1,0 +1,17 @@
+{
+  "slug": "paladin_aura_pravednosti",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Аура праведности",
+  "nameEn": "Aura of Righteousness",
+  "parentSlug": "paladin",
+  "order": 28,
+  "description": "",
+  "body": "На 17 уровне у паладина появляется СУ 5/зло и невосприимчивость к заклинаниям и псевдозаклинаниям принуждения. Каждый союзник в радиусе 10 футов от него получает бонус +4 (боевой дух) к испытаниям принуждением. Эта способность действует, только пока паладин жив и в сознании.",
+  "details": {
+    "featureOrder": 16,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

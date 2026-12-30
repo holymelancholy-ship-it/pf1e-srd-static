@@ -1,0 +1,16 @@
+{
+  "slug": "inq_imprisonment_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Божественная Тюрьма",
+  "nameEn": "Divine Prison",
+  "parentSlug": "inq_imprisonment_inquisition",
+  "order": 8106,
+  "description": "",
+  "body": "На 8-м уровне, один раз в день, после успешной рукопашной атаки, вы можете воздействовать на вашу цель с помощью заклинания паралич (чудовище) (Воля отрицает).",
+  "details": {
+    "featureOrder": 2
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_war_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Боевая ярость",
+  "nameEn": "Battle Rage",
+  "parentSlug": "dom_war",
+  "order": 7510,
+  "description": "",
+  "body": "В качестве основного действия вы можете коснуться существа, давая ему бонус к урону в ближнем бою, равный 1/2 вашего уровня жреца (минимум +1), на 1 раунд. Вы вправе применять эту способность 3 + модификатор вашей Мудрости раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

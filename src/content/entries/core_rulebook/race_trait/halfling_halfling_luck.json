@@ -1,0 +1,14 @@
+{
+  "slug": "halfling_halfling_luck",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Удача полурослика",
+  "nameEn": "Halfling Luck",
+  "parentSlug": "halfling",
+  "order": 27,
+  "description": "",
+  "body": "Полурослики получают +1 (народ) ко всем испытаниям.",
+  "details": {},
+  "sections": []
+}

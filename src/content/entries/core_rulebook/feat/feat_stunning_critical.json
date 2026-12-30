@@ -1,0 +1,42 @@
+{
+  "slug": "feat_stunning_critical",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Критический шок",
+  "nameEn": "Stunning Critical",
+  "parentSlug": "feat_staggering_critical",
+  "order": 386,
+  "description": "Ваши критические удары повергают противников в шок",
+  "body": "Вы повергаете противника в шок своими критическими ударами.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Критическая"
+    ],
+    "shortRequirements": "Критическое ошеломление, БМА +17"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Критическая точность](/entries/core_rulebook/feat/feat_critical_focus), [Критическое ошеломление](/entries/core_rulebook/feat/feat_staggering_critical), БМА +17.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Противник, которому вы нанесли критический удар, впадает в шок на 1d4 раунда. При успешном испытании Воли он всего лишь ошеломлен на 1d4 раунда; сложность испытания равна 10 + ваш БМА. Эффекты этой черты не складываются, а новые попадания только продлевают их.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете применить к каждому критическому удару эффекты только одной критической черты, если у вас нет черты *Мастер критических ударов*.",
+      "sections": []
+    }
+  ]
+}

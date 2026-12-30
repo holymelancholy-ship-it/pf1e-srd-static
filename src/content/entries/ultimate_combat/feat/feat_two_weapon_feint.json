@@ -1,0 +1,41 @@
+{
+  "slug": "feat_two_weapon_feint",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Финт Парным Оружием",
+  "nameEn": "Two-Weapon Feint",
+  "parentSlug": null,
+  "order": 896,
+  "description": "Откажитесь от первой рукопашной атаки в пользу финта",
+  "body": "Вы используете одно оружие, чтобы отвлечь вашего врага, а другое ищет бреши в его защите.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 15, Инт 13, Защитная Стойка, Парное Оружие."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 15, Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Парное Оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Используя *Парное Оружие* для проведения рукопашных атак, вы можете отказаться от своей первой рукопашной атаки основной руки, чтобы сделать проверку Блефа, чтобы провести финт.",
+      "sections": []
+    }
+  ]
+}

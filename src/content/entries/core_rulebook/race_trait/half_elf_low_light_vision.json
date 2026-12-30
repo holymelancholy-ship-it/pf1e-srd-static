@@ -1,0 +1,14 @@
+{
+  "slug": "half_elf_low_light_vision",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Сумеречное зрение",
+  "nameEn": "Low-Light Vision",
+  "parentSlug": "half_elf",
+  "order": 28,
+  "description": "",
+  "body": "Полуэльфы видят вдвое дальше людей в сумерках.",
+  "details": {},
+  "sections": []
+}

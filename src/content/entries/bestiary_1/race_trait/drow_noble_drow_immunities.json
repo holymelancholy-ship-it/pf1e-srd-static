@@ -1,0 +1,14 @@
+{
+  "slug": "drow_noble_drow_immunities",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Невосприимчивость дроу",
+  "nameEn": "Drow Immunities",
+  "parentSlug": "drow_noble",
+  "order": 3,
+  "description": "",
+  "body": "Дроу невосприимчивы к эффектам магического сна и получают +2 (народ) к испытаниям против заклинаний школы очарования.",
+  "details": {},
+  "sections": []
+}

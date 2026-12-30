@@ -1,0 +1,17 @@
+{
+  "slug": "sch_illusion",
+  "book": "core_rulebook",
+  "entityType": "arcane_school",
+  "subtype": "Стандартные",
+  "title": "Школа иллюзии",
+  "nameEn": "Illusion",
+  "parentSlug": null,
+  "order": 6951,
+  "description": "Специалисты по иллюзиям применяют магию, чтобы творить видения, вводящие в заблуждение и поражающие врагов.",
+  "body": "",
+  "details": {
+    "schoolType": "standart",
+    "schoolTypeName": "Стандартные"
+  },
+  "sections": []
+}

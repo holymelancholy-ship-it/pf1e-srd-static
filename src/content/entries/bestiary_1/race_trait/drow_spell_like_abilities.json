@@ -1,0 +1,14 @@
+{
+  "slug": "drow_spell_like_abilities",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Псевдозаклинания",
+  "nameEn": "Spell-Like Abilities",
+  "parentSlug": "drow",
+  "order": 15,
+  "description": "",
+  "body": "Дроу могут по разу в день сотворить псевдозаклинания пляшущие огоньки, тьма и фейское сияние. УЗ для них равен уровню персонажа.",
+  "details": {},
+  "sections": []
+}

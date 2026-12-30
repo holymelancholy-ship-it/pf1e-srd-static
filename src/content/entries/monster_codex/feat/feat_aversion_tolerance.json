@@ -1,0 +1,41 @@
+{
+  "slug": "feat_aversion_tolerance",
+  "book": "monster_codex",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Переносимость отвращения",
+  "nameEn": "Aversion Tolerance",
+  "parentSlug": null,
+  "order": 594,
+  "description": "+2 к испытаниям, чтобы побороть отвращение.",
+  "body": "На вас так долго охотились, что вы выработали устойчивость к обычной тактике запугивания убийц.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Денис TaRs_WoLk Вишневский",
+        "isMain": true,
+        "alias": "https://vk.com/tars_wolk"
+      }
+    ],
+    "shortRequirements": "Вампир"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вампир.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к испытаниям, чтобы побороть отвращение к предметам, звукам и материалам, соответствующим вашему типу вампира (таким как чеснок, святые символы и зеркала для мороев). Столкнувшись с такими вещами, вы можете пройти испытание сразу, а не через 1 раунд.",
+      "sections": []
+    }
+  ]
+}

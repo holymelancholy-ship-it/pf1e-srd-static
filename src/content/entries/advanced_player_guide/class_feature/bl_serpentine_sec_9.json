@@ -1,0 +1,17 @@
+{
+  "slug": "bl_serpentine_sec_9",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Логово Гадюк",
+  "nameEn": "Den of Vipers",
+  "parentSlug": "bl_serpentine",
+  "order": 8510,
+  "description": "",
+  "body": "На 15-м уровне вы можете вызвать множество извивающихся змей. Эта сила действует как заклинание ползучая погибель, но яд роя наносит урон Выносливости, и любое существо, кроме вас, разделяющее пространство с роем, является опутанным. Вы можете использовать эту способность один раз в день.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

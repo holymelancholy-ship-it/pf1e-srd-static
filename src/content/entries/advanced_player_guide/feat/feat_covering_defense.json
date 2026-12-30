@@ -1,0 +1,41 @@
+{
+  "slug": "feat_covering_defense",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Защитное Прикрытие",
+  "nameEn": "Covering defense",
+  "parentSlug": null,
+  "order": 331,
+  "description": "Обеспечьте союзнику прикрытие с полной защитой",
+  "body": "Вы умеете защищать себя и своих союзников своим щитом.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Уверенное Владение Щитом, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Уверенное владение щитом](/entries/core_rulebook/feat/feat_shield_focus), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы уходите в глухую оборону при использовании легкого, тяжелого или башенного щита, вы можете предоставить бонус укрытия для КБ против всех атак на соседнего союзника вашего размера или меньше. Этот бонус укрытия равен бонусу щита вашего щита и действует до начала вашего следующего хода. Ваш щит не дает бонуса к проверкам Реакции.",
+      "sections": []
+    }
+  ]
+}

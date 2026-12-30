@@ -1,0 +1,16 @@
+{
+  "slug": "sch_wu_xing_wood_magiya_dereva",
+  "book": "ultimate_magic",
+  "entityType": "school_power",
+  "subtype": "",
+  "title": "Магия Дерева",
+  "nameEn": "Wood Magic",
+  "parentSlug": "sch_wu_xing_wood",
+  "order": 6991,
+  "description": "",
+  "body": "На 1-м уровне добавьте следующие заклинания в список заклинаний волшебника в указанном круге заклинания: 2 - опутывание, 3 - облик дерева, 4 - рост растений, 5 - управление растениями, 6 - древесный путь, 7 - сторожевой дуб, 8 - превращение металла в дерево, 9 - власть над растениями.",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "gnome_illusion_resistance",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Сопротивление иллюзиям",
+  "nameEn": "Illusion Resistance",
+  "parentSlug": "gnome",
+  "order": 23,
+  "description": "",
+  "body": "Гномы получают +2 (народ) к испытаниям против заклинаний и эффектов школы иллюзии.",
+  "details": {},
+  "sections": []
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "dwarf_medium",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Средний размер",
+  "nameEn": "Medium",
+  "parentSlug": "dwarf",
+  "order": 24,
+  "description": "",
+  "body": "Дварфы - существа среднего размера, что не дает им никаких бонусов или штрафов.",
+  "details": {},
+  "sections": []
+}

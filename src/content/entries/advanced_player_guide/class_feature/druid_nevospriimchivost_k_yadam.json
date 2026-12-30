@@ -1,0 +1,17 @@
+{
+  "slug": "druid_nevospriimchivost_k_yadam",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Невосприимчивость к ядам",
+  "nameEn": "Venom Immunity",
+  "parentSlug": "druid",
+  "order": 980,
+  "description": "",
+  "body": "Начиная с 9 уровня друид становится невосприимчив к любым ядам.",
+  "details": {
+    "featureOrder": 14,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

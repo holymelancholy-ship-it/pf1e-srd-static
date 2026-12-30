@@ -1,0 +1,55 @@
+{
+  "slug": "sub_oceans",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Океанов",
+  "nameEn": "Oceans",
+  "parentSlug": "dom_water",
+  "order": 7606,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Бесмара",
+      "Бокруг",
+      "Гаап",
+      "Герион",
+      "Гозрей",
+      "Дагон",
+      "Зогмугот",
+      "Йлиманча",
+      "Келизандри",
+      "Кросель",
+      "Овоново",
+      "Ор-Унг",
+      "Рагадан",
+      "Рокоролос",
+      "Хей Фенг",
+      "Эгирран"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_water",
+        "title": "Сфера Воды",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Льдинка](/entries/core_rulebook/class_feature/dom_water_power_1) ([Сфера Воды](/entries/core_rulebook/domain/dom_water)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - скользящий поток, 3 - хождение по воде, 9 - цунами.",
+      "sections": []
+    }
+  ]
+}

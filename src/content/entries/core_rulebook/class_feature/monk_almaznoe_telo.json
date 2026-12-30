@@ -1,0 +1,17 @@
+{
+  "slug": "monk_almaznoe_telo",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Алмазное тело",
+  "nameEn": "Abundant Step",
+  "parentSlug": "monk",
+  "order": 27,
+  "description": "",
+  "body": "Начиная с 11 уровня монах становится невосприимчивьм к любым ядам.",
+  "details": {
+    "featureOrder": 17,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

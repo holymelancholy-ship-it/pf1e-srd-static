@@ -1,0 +1,17 @@
+{
+  "slug": "inq_persistence_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Неослабевающая Опора",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_persistence_inquisition",
+  "order": 8110,
+  "description": "",
+  "body": "Как быстрое действие, вы можете добавить 10 футов к вашей скорости передвижения по земле. Это увеличение считается бонусом, и оно влияет на ваше расстояние прыжка как обычно для увеличения скорости. Вы можете использовать эту способность количество раз в день, равное 3 + ваш Бонус Мудрости (минимум 1).",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

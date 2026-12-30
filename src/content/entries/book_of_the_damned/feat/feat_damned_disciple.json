@@ -1,0 +1,41 @@
+{
+  "slug": "feat_damned_disciple",
+  "book": "book_of_the_damned",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Проклятый ученик",
+  "nameEn": "Damned Disciple",
+  "parentSlug": "feat_fiendish_obedience",
+  "order": 668,
+  "description": "Вы можете выбрать дар евангелиста или возвышенный дар.",
+  "body": "Ваш разнообразный опыт влияет на ваш выбор даров.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Татьяна Попова",
+        "isMain": true,
+        "alias": "https://vk.com/id320864519"
+      }
+    ],
+    "shortRequirements": "Бестиальное послушание"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Бестиальное послушание](/entries/book_of_the_damned/feat/feat_fiendish_obedience).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы получаете дары посредством черты *Бестиальное послушание*, вы можете выбрать дар евангелиста или дар возвышенного, но как только вы выберете этот дар, его нельзя будет изменить. Кроме того, выберите два навыка; вы получаете нечестивый бонус +2 к проверкам этих навыков.",
+      "sections": []
+    }
+  ]
+}

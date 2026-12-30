@@ -1,0 +1,17 @@
+{
+  "slug": "barbarian_nesokrushimaya_volya",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Несокрушимая воля",
+  "nameEn": "Indomitable Will",
+  "parentSlug": "barbarian",
+  "order": 22,
+  "description": "",
+  "body": "Варвар 14 уровня и выше, пребывая в ярости, получает +4 к испытаниям Воли против заклинаний школы очарования. Этот модификатор суммируется со всеми прочими, включая полученные от ярости.",
+  "details": {
+    "featureOrder": 10,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

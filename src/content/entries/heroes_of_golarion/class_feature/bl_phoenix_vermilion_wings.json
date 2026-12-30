@@ -1,0 +1,17 @@
+{
+  "slug": "bl_phoenix_vermilion_wings",
+  "book": "heroes_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Алые крылья (Vermilion Wings)",
+  "nameEn": "",
+  "parentSlug": "bl_phoenix",
+  "order": 8519,
+  "description": "",
+  "body": "на 9 уровне вы получаете возможность вырастить из своей спины пару крыльев феникса (основное действие), дающие вам скорость полёта 60 футов и хорошую маневренность. Вы можете убирать эти крылья (свободное действие).",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

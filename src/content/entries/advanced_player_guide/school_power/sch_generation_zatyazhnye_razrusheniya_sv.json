@@ -1,0 +1,17 @@
+{
+  "slug": "sch_generation_zatyazhnye_razrusheniya_sv",
+  "book": "advanced_player_guide",
+  "entityType": "school_power",
+  "subtype": "Su",
+  "title": "Затяжные разрушения",
+  "nameEn": "Lingering Evocations",
+  "parentSlug": "sch_generation",
+  "order": 6971,
+  "description": "",
+  "body": "Любое заклинание разрушения, которое вы читаете с длительностью больше, чем мгновенное, длится дополнительное количество раундов, равное 1/2 вашего уровня волшебника (минимум +1). На 20-м уровне любые проверки рассеивания, сделанные против ваших заклинаний разрушения, должны быть брошены дважды, и ваш оппонент должен использовать менее благоприятный результат.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_under_and_over",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Руки Прочь",
+  "nameEn": "Under and over",
+  "parentSlug": null,
+  "order": 729,
+  "description": "Неудачный захват против вас заставляет атакующего падать ничком",
+  "body": "Вы можете проскользнуть под врага, пытающегося схватить вас, выбив его из равновесия.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Ловкий Маневр, размер небольшой или меньше"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Ловкий маневр](/entries/core_rulebook/feat/feat_agile_maneuvers), размер небольшой или меньше.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если оппонент крупнее вас пытается схватить вас и терпит неудачу, вы можете предпринять атаку в качестве прерывающего действия против этого оппонента с бонусом +2. Это не провоцирует внеочередных атак.",
+      "sections": []
+    }
+  ]
+}

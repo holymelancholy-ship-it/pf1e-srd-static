@@ -1,0 +1,14 @@
+{
+  "slug": "gnome_keen_senses",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Острые чувства",
+  "nameEn": "Keen Senses",
+  "parentSlug": "gnome",
+  "order": 23,
+  "description": "",
+  "body": "Гномы получают +2 (народ) к проверкам Внимания.",
+  "details": {},
+  "sections": []
+}

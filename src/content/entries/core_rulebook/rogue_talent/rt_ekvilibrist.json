@@ -1,0 +1,18 @@
+{
+  "slug": "rt_ekvilibrist",
+  "book": "core_rulebook",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Эквилибрист",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9561,
+  "description": "",
+  "body": "Этот прием позволяет плуту перемещаться по узким поверхностям с полной скоростью, совершая проверки Акробатики без штрафов.\n\nКроме того, владеющий этим приемом плут не считается застигнутым врасплох, когда он применяет Акробатику, двигаясь по узким поверхностям.",
+  "details": {
+    "powerOrder": 61,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

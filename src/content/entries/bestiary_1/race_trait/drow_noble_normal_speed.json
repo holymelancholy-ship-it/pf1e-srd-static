@@ -1,0 +1,14 @@
+{
+  "slug": "drow_noble_normal_speed",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Нормальная скорость",
+  "nameEn": "Normal Speed",
+  "parentSlug": "drow_noble",
+  "order": 3,
+  "description": "",
+  "body": "Базовая скорость дроу - 30 футов.",
+  "details": {},
+  "sections": []
+}

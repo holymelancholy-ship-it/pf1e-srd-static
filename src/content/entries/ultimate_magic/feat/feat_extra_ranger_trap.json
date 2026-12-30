@@ -1,0 +1,41 @@
+{
+  "slug": "feat_extra_ranger_trap",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительные Ловушки Следопыта",
+  "nameEn": "Extra Ranger Trap",
+  "parentSlug": null,
+  "order": 285,
+  "description": "Установливайте ловушки 2 дополнительных раза в день",
+  "body": "Вы можете использовать ловушки следопыта чаще.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Ловушка"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Ловушка.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете устанавливать ловушки следопыта два дополнительных раза в день.",
+      "sections": []
+    }
+  ]
+}

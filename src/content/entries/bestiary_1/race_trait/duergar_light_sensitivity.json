@@ -1,0 +1,14 @@
+{
+  "slug": "duergar_light_sensitivity",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Светочувствительность",
+  "nameEn": "Light Sensitivity",
+  "parentSlug": "duergar",
+  "order": 14,
+  "description": "",
+  "body": "На ярком свету двергар становится растерянным до тех пор, пока не покинет ярко освещённую область.",
+  "details": {},
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "bl_orc_touch_of_rage",
+  "book": "orcs_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Прикосновение ярости (Touch of Rage)",
+  "nameEn": "",
+  "parentSlug": "bl_orc",
+  "order": 8522,
+  "description": "",
+  "body": "На 1 уровне вы можете коснуться существа в качестве основного действия, давая ему бонус боевого духа к броскам атаки, урона и испытаниям Воли, равный 1/2 вашего уровня чародея (минимум 1), на 1 раунд. Вы можете применять эту способность 3 + модификатор вашей Харизмы раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

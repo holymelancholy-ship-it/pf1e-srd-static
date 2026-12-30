@@ -1,0 +1,65 @@
+{
+  "slug": "sub_undead",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Нежити",
+  "nameEn": "Undead",
+  "parentSlug": "dom_death",
+  "order": 7671,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Арлахрамас",
+      "Вельзевул",
+      "Венкелворе",
+      "Гогунта",
+      "Деумус",
+      "Загреш",
+      "Зифус",
+      "Зон-Кутон",
+      "Зура",
+      "Кабрири",
+      "Калма",
+      "Ксамен-Дор",
+      "Ксистайд",
+      "Лоркан",
+      "Махаталла",
+      "Мнеок",
+      "Мэнксир",
+      "Оркус",
+      "Рузель",
+      "Ситхуд",
+      "Ургатоа",
+      "Фумеёши",
+      "Харон",
+      "Чирчиатто",
+      "Эсдурат",
+      "Яежинг"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_death",
+        "title": "Сфера Смерти",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Кровопускание](/entries/core_rulebook/class_feature/dom_death_power_1) ([Сфера Смерти](/entries/core_rulebook/domain/dom_death)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - касание упыря, 4 - истощение, 9 - вытягивание жизни.",
+      "sections": []
+    }
+  ]
+}

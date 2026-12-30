@@ -1,0 +1,14 @@
+{
+  "slug": "tiefling_darkvision",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Ночное зрение",
+  "nameEn": "Darkvision",
+  "parentSlug": "tiefling",
+  "order": 9,
+  "description": "",
+  "body": "Тифлинги могут видеть в темноте на расстоянии до 60 футов.",
+  "details": {},
+  "sections": []
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "half_orc_orc_blood",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Смешанная кровь",
+  "nameEn": "Orc Blood",
+  "parentSlug": "half_orc",
+  "order": 26,
+  "description": "",
+  "body": "Для любых эффектов, воздействующих на определенный народ, полуорки считаются и людьми, и орками.",
+  "details": {},
+  "sections": []
+}

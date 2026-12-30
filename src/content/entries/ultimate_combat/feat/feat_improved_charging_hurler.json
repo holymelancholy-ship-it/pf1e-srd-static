@@ -1,0 +1,48 @@
+{
+  "slug": "feat_improved_charging_hurler",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Метательный Заряд+",
+  "nameEn": "Improved Charging Hurler",
+  "parentSlug": "feat_charging_hurler",
+  "order": 468,
+  "description": "Ваша цель может быть на любом расстоянии",
+  "body": "Каждая мышца в вашем теле добавляет силу вашему метательному оружию.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Метательный Заряд, Стрельба Вблизи."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Метательный Заряд](/entries/ultimate_combat/feat/feat_charging_hurler), [Стрельба Вблизи](/entries/core_rulebook/feat/feat_point_blank_shot).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы используете *Метательный Заряд*, ваша цель может быть на любом расстоянии вплоть до максимальной дальности вашего оружия. Если ваша цель находится в пределах 30 футов, вы получаете бонус +2 к броскам урона.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Использование *Метательного Заряда* требует, чтобы вы находились в пределах 30 футов от вашего противника.",
+      "sections": []
+    }
+  ]
+}

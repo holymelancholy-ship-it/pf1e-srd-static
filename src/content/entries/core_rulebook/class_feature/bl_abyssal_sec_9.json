@@ -1,0 +1,17 @@
+{
+  "slug": "bl_abyssal_sec_9",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Больше призванных",
+  "nameEn": "Added Summonings",
+  "parentSlug": "bl_abyssal",
+  "order": 8505,
+  "description": "",
+  "body": "Начиная с 15 уровня, когда вы используете заклинание призыв чудовища и призываете существ подтипа «демон» или с шаблоном «бестия», появляется на одно соответствующее существо больше.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

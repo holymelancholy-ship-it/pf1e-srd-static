@@ -1,0 +1,17 @@
+{
+  "slug": "dom_nobility_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Лидерство",
+  "nameEn": "Leadership",
+  "parentSlug": "dom_nobility",
+  "order": 7629,
+  "description": "",
+  "body": "На 8 уровне вы получаете Лидерство в качестве дополнительной черты. Пока вы остаетесь верным пути своего божества (или учения, если вы никому не поклоняетесь), вы получаете +2 к значению Лидерства.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

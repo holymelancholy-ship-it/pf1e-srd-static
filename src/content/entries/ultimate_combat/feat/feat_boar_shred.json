@@ -1,0 +1,41 @@
+{
+  "slug": "feat_boar_shred",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Кромсающий Кабан",
+  "nameEn": "Boar Shred",
+  "parentSlug": "feat_boar_ferocity",
+  "order": 403,
+  "description": "Атаки без оружия вызывают кровотечение",
+  "body": "Раны, которые вы наносите своими невооруженными ударами кровоточат, придавая вам новую силу.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, Свирепость Кабана, Стиль Кабана, Запугивание 9 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Свирепость Кабана](/entries/ultimate_combat/feat/feat_boar_ferocity), [Стиль Кабана](/entries/ultimate_combat/feat/feat_boar_style), Запугивание 9 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете сделать проверку Запугивания, чтобы деморализовать противника как сопутствующее действие. Используя *Стиль Кабана*, всякий раз, когда вы разрываете плоть противника, один раз за раунд в начале хода этого противника он получает 1d6 урона кровотечением. Урон от кровотечения, нанесенного при использовании Стиля Кабана, сохраняется, даже если вы позже измените стиль.",
+      "sections": []
+    }
+  ]
+}

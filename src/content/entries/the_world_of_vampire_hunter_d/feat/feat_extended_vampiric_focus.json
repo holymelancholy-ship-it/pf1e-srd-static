@@ -1,0 +1,41 @@
+{
+  "slug": "feat_extended_vampiric_focus",
+  "book": "the_world_of_vampire_hunter_d",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Расширенное средоточие вампира",
+  "nameEn": "Extended Vampiric Focus",
+  "parentSlug": null,
+  "order": 718,
+  "description": "Дольше используйте «Средоточие вампира».",
+  "body": "Вы можете использовать вампирскую доблесть в течение более длительного периода.",
+  "details": {
+    "featTypes": [
+      "Техника охотника на вампиров"
+    ],
+    "helpers": [
+      {
+        "name": "Виктор Systemdeamon Барсуков",
+        "isMain": true,
+        "alias": "https://vk.com/vist269"
+      }
+    ],
+    "shortRequirements": "Классовая особенность «Средоточие вампира»"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая особенность «Средоточие вампира».",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Добавьте ваш модификатор Мудрости (минимум 1) к количеству минут в день, которое вы можете использовать вашу способность «Средоточие вампира».",
+      "sections": []
+    }
+  ]
+}

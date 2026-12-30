@@ -1,0 +1,18 @@
+{
+  "slug": "rt_obuchenie_ognestrelnomu_oruzhiyu",
+  "book": "ultimate_combat",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Обучение Огнестрельному Оружию",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9536,
+  "description": "",
+  "body": "Плут с этим приемом получает Обращение С Экзотическим Оружием (огнестрельное).",
+  "details": {
+    "powerOrder": 36,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

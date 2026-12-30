@@ -1,0 +1,17 @@
+{
+  "slug": "bl_solar_healing_fire",
+  "book": "qadira_jewel_of_the_east",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Исцеляющий огонь (Healing Fire)",
+  "nameEn": "",
+  "parentSlug": "bl_solar",
+  "order": 8528,
+  "description": "",
+  "body": "на 15 уровне вы можете дважды в день проводить энергию, как жрец, уровень которого в два раза ниже вашего. Вместо того чтобы использовать эту способность для нанесения урона нежити, вы можете преобразовать позитивную энергию в пламя и нанести эквивалентное количество урона огнём.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

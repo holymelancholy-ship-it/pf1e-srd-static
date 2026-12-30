@@ -1,0 +1,34 @@
+{
+  "slug": "feat_lightning_stance",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стремительность+",
+  "nameEn": "Lightning Stance",
+  "parentSlug": "feat_wind_stance",
+  "order": 830,
+  "description": "Когда вы движетесь, противник атакует вас с вероятностью промаха 50%",
+  "body": "Вы движетесь настолько быстро, что противники не успевают вас атаковать.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Стремительность, Лвк 17, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 17, [Уворот](/entries/core_rulebook/feat/feat_dodge), [Стремительность](/entries/core_rulebook/feat/feat_wind_stance), БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы используете двойное перемещение или отступление, то считаетесь плохо видимым (вероятность промаха 50%) на один раунд.",
+      "sections": []
+    }
+  ]
+}

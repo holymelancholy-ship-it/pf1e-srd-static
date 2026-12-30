@@ -1,0 +1,57 @@
+{
+  "slug": "sub_leadership",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Лидерства",
+  "nameEn": "Leadership",
+  "parentSlug": "dom_nobility",
+  "order": 7730,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Абадар",
+      "Аразни",
+      "Генерал Сусуму",
+      "Джакаркас",
+      "Диспатер",
+      "Заэбос",
+      "Идерсий",
+      "Колс",
+      "Лиссала",
+      "Налинивати",
+      "Олхеон",
+      "Руапсерас",
+      "Серамайдиэль",
+      "Тамир Гикс",
+      "Шакс",
+      "Шамира",
+      "Эрекура",
+      "Эритрис"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_nobility",
+        "title": "Сфера Благородства",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Слово воодушевления](/entries/core_rulebook/class_feature/dom_nobility_power_1) ([Сфера Благородства](/entries/core_rulebook/domain/dom_nobility)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - благословение, 3 - молебен, 6 - молебен.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "ac_devotion",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Верность",
+  "nameEn": "Devotion",
+  "parentSlug": "druid_svyaz_s_prirodoy",
+  "order": 990,
+  "description": "",
+  "body": "Верный зверь получает бонус +4 (боевой дух) к испытаниям Воли заклинаниями (и иными эффектами) очарования.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

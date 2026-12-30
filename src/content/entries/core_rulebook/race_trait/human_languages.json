@@ -1,0 +1,14 @@
+{
+  "slug": "human_languages",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Languages",
+  "parentSlug": "human",
+  "order": 25,
+  "description": "",
+  "body": "Люди начинают игру со знанием всеобщего языка. Люди с высоким значением Интеллекта могут изучить любые дополнительные языки (кроме тайных, таких как друидический).",
+  "details": {},
+  "sections": []
+}

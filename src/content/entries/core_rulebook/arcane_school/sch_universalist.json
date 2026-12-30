@@ -1,0 +1,17 @@
+{
+  "slug": "sch_universalist",
+  "book": "core_rulebook",
+  "entityType": "arcane_school",
+  "subtype": "Стандартные",
+  "title": "Школа универсализма",
+  "nameEn": "Universalist",
+  "parentSlug": null,
+  "order": 6959,
+  "description": "Волшебников, не специализирующихся в какой-то одной школе, называют универсалистами. У них самый богатый выбор заклинаний.",
+  "body": "",
+  "details": {
+    "schoolType": "standart",
+    "schoolTypeName": "Стандартные"
+  },
+  "sections": []
+}

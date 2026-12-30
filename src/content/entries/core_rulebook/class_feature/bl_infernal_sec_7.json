@@ -1,0 +1,17 @@
+{
+  "slug": "bl_infernal_sec_7",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Дьявольская устойчивость",
+  "nameEn": "Infernal Resistances",
+  "parentSlug": "bl_infernal",
+  "order": 8507,
+  "description": "",
+  "body": "На 3 уровне вы получаете устойчивость 5 к огню и +2 к испытаниям против ядов. На 9 уровне ваша устойчивость к огню возрастает до 10, а модификатор к испытаниям против ядов до +4.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

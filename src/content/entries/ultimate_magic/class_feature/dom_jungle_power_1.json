@@ -1,0 +1,17 @@
+{
+  "slug": "dom_jungle_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Брахиация",
+  "nameEn": "Description Source",
+  "parentSlug": "dom_jungle",
+  "order": 7595,
+  "description": "",
+  "body": "В качестве свободного действия, количество раундов в день, равное вашему уровню друида, вы можете лазать с быстрым лазанием, равным вашей скорости передвижения по земле, и получать бонус на проверки Акробатика, равный вашему уровню друида. Эти раунды не должны быть последовательными.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

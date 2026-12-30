@@ -1,0 +1,17 @@
+{
+  "slug": "bl_accursed_sec_7",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Убогая Выносливость",
+  "nameEn": "Wretched Endurance",
+  "parentSlug": "bl_accursed",
+  "order": 8523,
+  "description": "",
+  "body": "На 3-м уровне вы получаете бонус +2 ко всем испытаниям против эффектов обольщения, холода, ужаса, огня и сна. И на 9-м уровне эти бонусы увеличиваются до +4.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

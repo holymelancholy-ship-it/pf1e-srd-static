@@ -1,0 +1,14 @@
+{
+  "slug": "goblin_normal_speed",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Быстрый",
+  "nameEn": "Normal Speed",
+  "parentSlug": "goblin",
+  "order": 12,
+  "description": "",
+  "body": "невзирая на размер, гоблины очень быстры, их базовая скорость - 30 футов.",
+  "details": {},
+  "sections": []
+}

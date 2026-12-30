@@ -1,0 +1,16 @@
+{
+  "slug": "cleric_dopolnitelnye_yazyki",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Дополнительные языки",
+  "nameEn": "Bonus Languages",
+  "parentSlug": "cleric",
+  "order": 26,
+  "description": "",
+  "body": "Жрец может выбирать в качестве дополнительных языков небесный, демонический и дьявольский (языки добрых, хаотичных злых и принципиальных злых потусторонних существ соответственно). Эти языки даются в дополнение к списку возможных для его народа.",
+  "details": {
+    "featureOrder": 9
+  },
+  "sections": []
+}

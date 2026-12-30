@@ -1,0 +1,41 @@
+{
+  "slug": "feat_deathless_master",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Бессмертный Мастер",
+  "nameEn": "Deathless Master",
+  "parentSlug": "feat_deathless_initiate",
+  "order": 127,
+  "description": "Не теряйте ПЗ использовании черты Крепкий Орешек",
+  "body": "Даже если вы получили тяжелую рану, вы можете отмахнуться от урона и продолжить беспощадную атаку.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Вын 15, орк или полуорк, Бессмертный Посвященный, Крепкий Орешек, Двужильный, Железношкурый, БМА +9."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, Вын 15, орк или полуорк, [Бессмертный Посвященный](/entries/ultimate_combat/feat/feat_deathless_initiate), [Крепкий Орешек](/entries/core_rulebook/feat/feat_diehard), [Двужильный](/entries/core_rulebook/feat/feat_endurance), [Железношкурый](/entries/advanced_player_guide/feat/feat_ironhide), БМА +9.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда у вас 0 или меньше пунктов здоровья, вы не теряете 1 очко жизни при выполнении действия.",
+      "sections": []
+    }
+  ]
+}

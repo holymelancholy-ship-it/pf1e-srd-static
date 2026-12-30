@@ -1,0 +1,41 @@
+{
+  "slug": "feat_raging_vitality",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Яростная Жизненная Сила",
+  "nameEn": "Raging vitality",
+  "parentSlug": null,
+  "order": 949,
+  "description": "+2 бонус к Вын во время ярости, ярость продолжается, если вы без сознания",
+  "body": "Во время ярости вы полны сил и здоровья.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 15, Классовая способность Ярость"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 15, Классовая способность ярость.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы в ярости, бонус боевого духа к вашей Выносливости увеличивается на +2. Ваша ярость не заканчивается, если вы теряете сознание. Находясь в бессознательном состоянии, вы все равно должны тратить раунды ярости в день каждый раунд.",
+      "sections": []
+    }
+  ]
+}

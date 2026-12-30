@@ -1,0 +1,41 @@
+{
+  "slug": "feat_shrewd_tactician",
+  "book": "inner_sea_world_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Прирождённый тактик",
+  "nameEn": "Shrewd Tactician",
+  "parentSlug": null,
+  "order": 654,
+  "description": "Взятие в тиски менее эффективно против вас",
+  "body": "Общение с пиратами, ворами и убийцами научило вас чрезвычайной осторожности.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Джеймс Мэдрокс",
+        "isMain": true,
+        "alias": "https://vk.com/id538870181"
+      }
+    ],
+    "shortRequirements": "Бдительность, Боевые рефлексы."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Бдительность](/entries/core_rulebook/feat/feat_alertness), [Боевые рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "противники не получают бонуса +2 к проверкам атаки при взятии вас в тиски, хотя могут атаковать вас исподтишка. Также вы получаете бонус +3 к проверкам Проницательности против проверок Блефа противника с целью провести финт в бою.",
+      "sections": []
+    }
+  ]
+}

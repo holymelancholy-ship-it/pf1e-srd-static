@@ -1,0 +1,17 @@
+{
+  "slug": "sch_enchantment",
+  "book": "core_rulebook",
+  "entityType": "arcane_school",
+  "subtype": "Стандартные",
+  "title": "Школа очарования",
+  "nameEn": "Enchantment",
+  "parentSlug": null,
+  "order": 6954,
+  "description": "Специалист по очарованию управляет и манипулирует разумом своих жертв.",
+  "body": "",
+  "details": {
+    "schoolType": "standart",
+    "schoolTypeName": "Стандартные"
+  },
+  "sections": []
+}

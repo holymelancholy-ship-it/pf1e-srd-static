@@ -1,0 +1,34 @@
+{
+  "slug": "feat_shatter_defenses",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Неожиданный выпад",
+  "nameEn": "Shatter Defenses",
+  "parentSlug": "feat_dazzling_display",
+  "order": 512,
+  "description": "Вы застигаете врасплох противников в негативном состоянии",
+  "body": "Вы умеете пользоваться уязвимым состоянием противника.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Демонстрация силы, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Уверенное владение оружием](/entries/core_rulebook/feat/feat_weapon_focus), [Демонстрация силы](/entries/core_rulebook/feat/feat_dazzling_display), БМА +6, Обращение с оружием.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы попадаете по потрясенному, напуганному или впавшему в панику противнику, он считается застигнутым врасплох по отношению к вам до конца вашего следующего хода. Это относится ко всем вашим следующим атакам в этом раунде.",
+      "sections": []
+    }
+  ]
+}

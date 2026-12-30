@@ -1,0 +1,18 @@
+{
+  "slug": "rp_priliv_sil",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Прилив сил",
+  "nameEn": "Strength Surge",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 53,
+  "description": "",
+  "body": "Один раз за приступ ярости варвар может в качестве прерывающего действия добавить свой уровень варвара к проверке Силы, боевому маневру или ЗБМ.",
+  "details": {
+    "powerOrder": 53,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

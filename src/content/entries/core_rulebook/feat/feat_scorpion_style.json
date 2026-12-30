@@ -1,0 +1,34 @@
+{
+  "slug": "feat_scorpion_style",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стиль скорпиона",
+  "nameEn": "Scorpion Style",
+  "parentSlug": "feat_improved_unarmed_strike",
+  "order": 815,
+  "description": "Снижаете скорость противника до 5 футов",
+  "body": "Вы умеете замедлять противника атаками без оружия.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Мастер кулачного боя"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер кулачного боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве основного действия вы совершаете одну атаку без оружия.\nПри попадании вы наносите обычный урон, и базовая наземная скорость противника уменьшается до 5 футов на количество раундов, равное модификатору вашей Мудрости, если только противник не пройдет испытание Стойкости (СЛ 10 + 1/2 вашего уровня + модификатор вашей Мудрости).",
+      "sections": []
+    }
+  ]
+}

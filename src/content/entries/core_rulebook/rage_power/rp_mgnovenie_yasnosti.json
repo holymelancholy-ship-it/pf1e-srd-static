@@ -1,0 +1,18 @@
+{
+  "slug": "rp_mgnovenie_yasnosti",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Мгновение ясности",
+  "nameEn": "Moment of Clarity",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 28,
+  "description": "",
+  "body": "Варвар в течение одного раунда не получает ни преимуществ, ни штрафов за ярость (включая штраф к КБ и ограничения на действия). Активация этой способности требует быстрого действия. Раунд мгновенной ясности вычитается из общего числа доступных раундов ярости в день. Этот дар можно применять только один раз за приступ ярости.",
+  "details": {
+    "powerOrder": 28,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

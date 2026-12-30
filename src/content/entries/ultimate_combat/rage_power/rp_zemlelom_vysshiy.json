@@ -1,0 +1,18 @@
+{
+  "slug": "rp_zemlelom_vysshiy",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Землелом, Высший",
+  "nameEn": "Ground Breaker, Greater",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 20,
+  "description": "",
+  "body": "При использовании дара ярости Землелом варвар может увеличить радиус действия на 5 футов. Этот дар ярости может быть выбран до трех раз, и его эффекты складываются. Варвар должен иметь дар ярости Землелом и быть как минимум 8-го уровня, прежде чем выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 20,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

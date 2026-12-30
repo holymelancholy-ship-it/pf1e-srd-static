@@ -1,0 +1,32 @@
+{
+  "slug": "sch_foresight",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа предвидения",
+  "nameEn": "Foresight",
+  "parentSlug": null,
+  "order": 6970,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Прорицание](/entries/core_rulebook/arcane_school/sch_divination).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют [Совет Прорицателя](/entries/core_rulebook/school_power/sch_divination_sovet_proritsatelya_ps) и [Искусство Тайновидения](/entries/core_rulebook/school_power/sch_divination_iskusstvo_taynovideniya_sv) способности школы Прорицание.",
+      "sections": []
+    }
+  ]
+}

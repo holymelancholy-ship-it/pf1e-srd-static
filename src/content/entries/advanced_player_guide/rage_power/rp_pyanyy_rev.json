@@ -1,0 +1,18 @@
+{
+  "slug": "rp_pyanyy_rev",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Пьяный Рёв",
+  "nameEn": "Roaring Drunk",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 55,
+  "description": "",
+  "body": "Во время ярости варвар получает +1 бонус боевого духа на проверки Запугивания и на СЛ испытаний от всех эффектов страха, которые он создает за каждый алкогольный напиток, который он употребляет во время своей Ярости, максимум до +1 на четыре уровня варвара.",
+  "details": {
+    "powerOrder": 55,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

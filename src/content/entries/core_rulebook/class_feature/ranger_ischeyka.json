@@ -1,0 +1,17 @@
+{
+  "slug": "ranger_ischeyka",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Ищейка",
+  "nameEn": "Woodland Stride",
+  "parentSlug": "ranger",
+  "order": 30,
+  "description": "",
+  "body": "Начиная с 8 уровня следопыт не получает -5 к проверкам Выживания, когда идет по следу с обычной скоростью. Идя по следу с двойной скоростью, он получает всего -10 вместо -20.",
+  "details": {
+    "featureOrder": 11,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

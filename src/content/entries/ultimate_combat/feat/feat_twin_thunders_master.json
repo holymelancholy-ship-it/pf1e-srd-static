@@ -1,0 +1,41 @@
+{
+  "slug": "feat_twin_thunders_master",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер Громов-Близнецов",
+  "nameEn": "Twin Thunders Master",
+  "parentSlug": "feat_twin_thunders_flurry",
+  "order": 438,
+  "description": "Противник, пораженный Громами-Близнецами, потрясен",
+  "body": "Одновременно с громовыми ударами вы можете избить могущественного гиганта.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Дварф или гном; умение народа Умение Защищаться; Парное Оружие+ и Парное Оружие, или классовая черта Град Ударов; Громы-Близнецы; Шквал Громов-Близнецов; Уверенное Владение Оружием для обоих орудий в руках; БМА +9."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Дварф или гном; умение народа Умение Защищаться; [Парное Оружие+](/entries/core_rulebook/feat/feat_improved_two_weapon_fighting) и [Парное Оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting), или классовая черта Град Ударов; [Громы-Близнецы](/entries/ultimate_combat/feat/feat_twin_thunders); [Шквал Громов-Близнецов](/entries/ultimate_combat/feat/feat_twin_thunders_flurry); [Уверенное Владение Оружием](/entries/core_rulebook/feat/feat_weapon_focus) для обоих орудий в руках; БМА +9.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы наносите противнику дополнительный урон с чертой *Громы-Близнецы*, этот противник потрясен на 1 раунд. Вы также заставляете этого противника пройти испытание Стойкости (СЛ 10 + половина вашего уровня + ваш модификатор Силы) или стать ошеломленнным на 1 раунд. Если вы используете эту черту для ошеломления противника, который уже ошеломлен, вы вместо этого вводите противника в ступор. Подобным образом, вы можете оглушить противника, который уже в ступоре.",
+      "sections": []
+    }
+  ]
+}

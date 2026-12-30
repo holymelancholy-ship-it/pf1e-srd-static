@@ -1,0 +1,33 @@
+{
+  "slug": "feat_skilled_driver",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Опытный Водитель",
+  "nameEn": "Skilled Driver",
+  "parentSlug": null,
+  "order": 554,
+  "description": "Получите +4 бонуса к проверкам вождения с одним транспортным средством",
+  "body": "Выберите тип транспортного средства (воздушный, наземный или водный). Вы более опытны в управлении этим транспортным средством.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +4 на проверки с выбранным вами транспортным средством.",
+      "sections": []
+    }
+  ]
+}

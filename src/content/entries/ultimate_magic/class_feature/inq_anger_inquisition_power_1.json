@@ -1,0 +1,17 @@
+{
+  "slug": "inq_anger_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Гневное Парирование",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_anger_inquisition",
+  "order": 8099,
+  "description": "",
+  "body": "Один раз в день, как прерывающее действие после того, как вы были атакованы рукопашной атакой, вы можете проводить рукопашную атаку против существа, которое вас ударило. Эта атака ближнего боя имеет самый высокий бонус атаки, даже если вы уже атаковали в раунде.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

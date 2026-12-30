@@ -1,0 +1,41 @@
+{
+  "slug": "feat_racial_heritage",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Расовое Наследие",
+  "nameEn": "Racial heritage",
+  "parentSlug": null,
+  "order": 712,
+  "description": "На вас воздействуют эффекты как на человека и другой народ",
+  "body": "Кровь не человеческого предка течет по твоим венам.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Человек"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Человек.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите другую гуманоидную расу. Вы считаетесь как человеком, так и представителем выбранной расы для любых эффектов, связанных с расой. Например, если вы выберете дварфа, вы будете считаться человеком и дварфом с целью получения штрихов, черт, влияния заклинаний и магических предметов на вас и так далее.",
+      "sections": []
+    }
+  ]
+}

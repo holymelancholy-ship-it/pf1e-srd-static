@@ -1,0 +1,17 @@
+{
+  "slug": "inq_persistence_inquisition_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Внутренняя Сила",
+  "nameEn": "Inner Strength",
+  "parentSlug": "inq_persistence_inquisition",
+  "order": 8110,
+  "description": "",
+  "body": "На 6-м уровне, один раз в день, вы можете лечить себя как быстрое действие, исцеляя 1d6 пунктов здоровья за каждые два уровня инквизитора, которыми вы обладаете. Используя эту способность, вы также можете удалить одно из следующих состояний: слепота, замешательство, растерянность, глухота, испуг, тошнота, потрясение, дезориентация или ошеломление.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

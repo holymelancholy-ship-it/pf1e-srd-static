@@ -1,0 +1,16 @@
+{
+  "slug": "rs_boy_verhom",
+  "book": "advanced_player_guide",
+  "entityType": "ranger_style",
+  "subtype": "Боевые стили",
+  "title": "Бой Верхом",
+  "nameEn": "Mounted Combat",
+  "parentSlug": "ranger_cherta_boevogo_stilya",
+  "order": 9802,
+  "description": "",
+  "body": "Если рейнджер выбирает бой верхом, то черты боевого стиля он берет из следующего списка: Бой Верхом, Верховой Лучник, Удар На Скаку и Джигитовка. На 6-м уровне он добавляет в список Конный Щит и Лихой Натиск. На 10-м уровне он добавляет Конный Боец и Выбивание Из Седла.",
+  "details": {
+    "powerOrder": 2
+  },
+  "sections": []
+}

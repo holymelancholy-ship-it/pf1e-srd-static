@@ -1,0 +1,41 @@
+{
+  "slug": "feat_sap_adept",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Адепт Гири",
+  "nameEn": "Sap Adept",
+  "parentSlug": null,
+  "order": 102,
+  "description": "Получите дополнительный урон от несмертельных атак",
+  "body": "Вы просто знаете, куда поразить вашего врага.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Атака исподтишка +1d6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Атака исподтишка +1d6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы используете дробящее оружие для нанесения несмертельного урона атакой исподтишка, вы получаете бонус на бросок урона, равный количеству бросков костей атаки исподтишка, которые вы бросили.",
+      "sections": []
+    }
+  ]
+}

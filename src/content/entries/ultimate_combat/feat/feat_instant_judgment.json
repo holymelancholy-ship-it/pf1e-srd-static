@@ -1,0 +1,48 @@
+{
+  "slug": "feat_instant_judgment",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мгновенный Приговор",
+  "nameEn": "Instant Judgment",
+  "parentSlug": null,
+  "order": 462,
+  "description": "Произнесите или измените Приговор как прерывающее действие",
+  "body": "Ваш Приговор немедленно вступает в силу.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Двойной Приговор."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Двойной Приговор.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете потратить прерывающее действие, чтобы вынести Приговор или изменить активный Приговор.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Для произнесения или изменения Приговора требуется быстрое действие.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_voice_of_the_sibyl",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Неотразимый Голос",
+  "nameEn": "Voice Of The Sibyl",
+  "parentSlug": null,
+  "order": 513,
+  "description": "Получите бонус на все проверки навыков Блеф, Дипломатия и Исполнение (красноречие)",
+  "body": "Твой голос странно неотразим.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Хар 15"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Харизма 15.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +1 бонус на все проверки навыков Блеф, Дипломатия и Исполнение (красноречие). Если у вас есть 10 или более рангов в одном из этих умений, бонус увеличивается до +3 для этого умения. Вы не получите эти бонусы, если не используете свой голос при использовании навыка (например, использование Блеф для финтов в бою).",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "inq_conversion_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Обольщение Мудростью",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_conversion_inquisition",
+  "order": 8101,
+  "description": "",
+  "body": "Вы используете ваш модификатор Мудрости вместо ваших Модификаторов Харизмы при выполнении проверок Блефа, Дипломатии и Запугивания.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "bl_aberrant_sec_8",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Необычная анатомия",
+  "nameEn": "Unusual Anatomy",
+  "parentSlug": "bl_aberrant",
+  "order": 8525,
+  "description": "",
+  "body": "На 9 уровне ваша анатомия меняется, что дает вам 25%-ный шанс избежать критического удара или атаки исподтишка (они будут считаться обычным попаданием). На 13 уровне этот шанс возрастает до 50%.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

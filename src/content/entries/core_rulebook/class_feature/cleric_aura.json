@@ -1,0 +1,17 @@
+{
+  "slug": "cleric_aura",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Аура",
+  "nameEn": "Aura",
+  "parentSlug": "cleric",
+  "order": 26,
+  "description": "",
+  "body": "Жрец хаотичного, злого, доброго или принципиального божества имеет особую ауру, соответствующую мировоззрению божества (см. заклинание определение мировоззрения: зло).",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

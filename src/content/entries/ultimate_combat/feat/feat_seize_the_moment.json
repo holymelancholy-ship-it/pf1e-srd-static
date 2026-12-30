@@ -1,0 +1,42 @@
+{
+  "slug": "feat_seize_the_moment",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Воспользоваться Моментом",
+  "nameEn": "Seize The Moment",
+  "parentSlug": null,
+  "order": 206,
+  "description": "Когда союзник подтверждает критический удар, вы получаете внеочередную атаку",
+  "body": "Вы и ваши союзники готовы атаковать всякий раз, когда один из вас наносит критический удар.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта командной работы"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Боевые Рефлексы, Улучшенный Критический Удар."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Боевые Рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes), [Улучшенный Критический Удар](/entries/core_rulebook/feat/feat_improved_critical).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда союзник, у которого также есть эта черта, подтверждает критический удар по противнику, которому вы также угрожаете, вы можете совершить внеочередную атаку против этого противника.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_protection_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Наделение сопротивляемостью",
+  "nameEn": "Resistant Touch",
+  "parentSlug": "dom_protection",
+  "order": 7632,
+  "description": "",
+  "body": "Вы можете в качестве основного действия коснуться союзника и наделить его своим полученным от этой сферы модификатором сопротивляемости на 1 минуту. Пока этот модификатор у него, у вас его временно нет. Вы можете применять эту способность 3 + модификатор вашей Мудрости раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

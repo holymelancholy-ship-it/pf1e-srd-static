@@ -1,0 +1,41 @@
+{
+  "slug": "feat_rapid_grappler",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрый Захват",
+  "nameEn": "Rapid Grappler",
+  "parentSlug": null,
+  "order": 176,
+  "description": "Проведите быстрое действие для совершения проверки боевого маневра, чтобы совершить захват со штрафом -5 при использовании Захват++",
+  "body": "У вас быстрые руки в борьбе.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, Захват++, Захват+, Мастер Кулачного Боя, БМА +9 или монах 9-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Захват++](/entries/core_rulebook/feat/feat_greater_grapple), [Захват+](/entries/core_rulebook/feat/feat_improved_grapple), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), БМА +9 или монах 9-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы используете *Захват++* для успешного поддержания захвата в качестве сопутствующего действия, вы можете потратить быстрое действие, чтобы выполнить проверку боевого маневра захвата со штрафом -5.",
+      "sections": []
+    }
+  ]
+}

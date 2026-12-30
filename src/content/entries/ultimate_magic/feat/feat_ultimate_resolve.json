@@ -1,0 +1,48 @@
+{
+  "slug": "feat_ultimate_resolve",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Окончательная Решимость",
+  "nameEn": "Ultimate Resolve",
+  "parentSlug": null,
+  "order": 553,
+  "description": "Аура Решимости расширяется и не заканчивается, когда вы без сознания",
+  "body": "Ваша аура решимости не заканчивается если вы падаете без сознания.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Аура Решимости"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Аура Решимости.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Ваша аура решимости - это 20-футовая эманация, и она не заканчивается, если вы падаете без сознания.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Аура решимости влияет на каждого союзника в пределах 10 футов и заканчивается, когда вы падаете без сознания.",
+      "sections": []
+    }
+  ]
+}

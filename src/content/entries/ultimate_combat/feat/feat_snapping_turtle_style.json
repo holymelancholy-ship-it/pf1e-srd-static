@@ -1,0 +1,42 @@
+{
+  "slug": "feat_snapping_turtle_style",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стиль Черепахи",
+  "nameEn": "Snapping Turtle Style",
+  "parentSlug": null,
+  "order": 817,
+  "description": "Получите +1 бонус щита к КБ, когда хотя бы одна рука свободна",
+  "body": "Ваш ловкий безоружный стиль позволяет вам защитить свое тело от повреждений.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта стиля"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, БМА +1 или монах 1-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), БМА +1 или монах 1-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании черты Стиль Черепахи по крайней мере с одной свободной рукой вы получаете бонус +1 щита к КБ.",
+      "sections": []
+    }
+  ]
+}

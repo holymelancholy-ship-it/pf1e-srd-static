@@ -1,0 +1,26 @@
+{
+  "slug": "feat_iron_will",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стальная воля",
+  "nameEn": "Iron Will",
+  "parentSlug": null,
+  "order": 797,
+  "description": "+2 к испытаниям Воли",
+  "body": "Вы менее восприимчивы к воздействиям на разум.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 к испытаниям Воли.",
+      "sections": []
+    }
+  ]
+}

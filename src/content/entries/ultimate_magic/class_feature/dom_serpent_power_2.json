@@ -1,0 +1,17 @@
+{
+  "slug": "dom_serpent_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Невосприимчивость К Ядам",
+  "nameEn": "Venom Immunity",
+  "parentSlug": "dom_serpent",
+  "order": 7597,
+  "description": "",
+  "body": "На 6-м уровне вы получаете иммунитет к ядам змей, рептилий и существ с подтипом рептильий. На 12-м уровне вы получаете иммунитет ко всем ядам. Это заменяет невосприимчивость к ядам.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_quick_wild_shape",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрый Природный Облик",
+  "nameEn": "Quick Wild Shape",
+  "parentSlug": null,
+  "order": 177,
+  "description": "Природный облик быстрее в менее мощную форму",
+  "body": "Вы жертвуете силой за быстрое изменение формы.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Природный Облик, УЗ 8"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Природный Облик, УЗ 8.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете использовать Природный Облик как сопутствующее действие или быстрое действие. Тем не менее, вы ограничены формами, доступными друиду на два уровня ниже при смене формы как сопутствующее действие или на четыре уровня ниже как быстрое действие.",
+      "sections": []
+    }
+  ]
+}

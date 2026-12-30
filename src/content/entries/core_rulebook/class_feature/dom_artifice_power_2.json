@@ -1,0 +1,17 @@
+{
+  "slug": "dom_artifice_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Пляшущее оружие",
+  "nameEn": "Dancing Weapons",
+  "parentSlug": "dom_artifice",
+  "order": 7572,
+  "description": "",
+  "body": "Начиная с 8 уровня вы способны прикосновением придать оружию свойство пляшущее на 4 раунда. Вы можете применять эту способность раз в день на 8 уровне плюс еще раз в день за каждые следующие четыре уровня.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "rp_refleksivnyy_uvorot",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Рефлексивный Уворот",
+  "nameEn": "Reflexive Dodge",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 62,
+  "description": "",
+  "body": "Во время использования дара ярости Уклонение От Выстрелов варвар может применить бонус уклонения к КБ в качестве бонуса на испытание Реакции. Варвар должен иметь дар ярости Уклонение От Выстрелов и быть как минимум 6-го уровня, прежде чем выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 62,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

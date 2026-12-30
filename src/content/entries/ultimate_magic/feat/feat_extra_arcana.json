@@ -1,0 +1,48 @@
+{
+  "slug": "feat_extra_arcana",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительные Mагические Тайны",
+  "nameEn": "Extra Arcana",
+  "parentSlug": null,
+  "order": 278,
+  "description": "Получите дополнительные Магические Тайны",
+  "body": "Вы открыли секрет новой Магические Тайны.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Магические Тайны"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Магические Тайны.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете одну дополнительную Магическую Тайну. Вы должны соответствовать всем требованиям для этого.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить эту черту несколько раз. Его эффекты складываются, давая новые способности каждый раз, когда вы получаете эту черту.",
+      "sections": []
+    }
+  ]
+}

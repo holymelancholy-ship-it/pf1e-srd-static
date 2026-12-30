@@ -1,0 +1,14 @@
+{
+  "slug": "halfling_ability_score_modifiers",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "+2 Ловкость, +2 Харизма, -2 Сила",
+  "nameEn": "+2 Dexterity, +2 Charisma, –2 Strength",
+  "parentSlug": "halfling",
+  "order": 27,
+  "description": "",
+  "body": "Полурослики - ловкие и волевые создания, но из-за малых размеров они слабее прочих народов.",
+  "details": {},
+  "sections": []
+}

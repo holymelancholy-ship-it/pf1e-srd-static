@@ -1,0 +1,41 @@
+{
+  "slug": "feat_moonlight_stalker_master",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер-Лунный Охотник",
+  "nameEn": "Moonlight Stalker Master",
+  "parentSlug": "feat_moonlight_stalker_feint",
+  "order": 456,
+  "description": "Пока вы невидимы шанс промаха увеличивается на 10%",
+  "body": "Вы оставляете своих противников в тени, а вы скользите сквозь тьму.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Бой Вслепую, Защитная Стойка, Финт+, Лунный Сталкер, Финт Лунного Сталкера, Блеф 9 рангов, особенность народа ночное зрение или сумеречное зрение."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Бой Вслепую](/entries/core_rulebook/feat/feat_blind_fight), [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Финт+](/entries/core_rulebook/feat/feat_improved_feint), *Лунный Сталкер*, *Финт Лунного Сталкера*, Блеф 9 рангов, особенность народа ночное зрение или сумеречное зрение.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока вы невидимы для противника, шанс промаха у ваших противников увеличивается на 10%. Если оппонент промахивается по вам из-за плохой видимости, вы можете потратить прерывающее действие чтобы передвинутся на 5 футов, это движение не провоцирует внеочередные атаки и не считается Широким шагом.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_rending_fury",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Раздирающий Гнев+",
+  "nameEn": "Improved Rending Fury",
+  "parentSlug": "feat_rending_fury",
+  "order": 696,
+  "description": "Нанесите дополнительный урон при успешном раздирании",
+  "body": "Оттачивая остроту своих когтей, вы - живой ураган раздирающего гнева.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Раздирающий Гнев, БМА +9, особая атака Раздирание."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Раздирающий Гнев](/entries/ultimate_combat/feat/feat_rending_fury), БМА +9, особая атака Раздирание.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы успешно раздираете противника, вы наносите дополнительные 1d6 урона. Этот урон не увеличивается при критическом попадании.",
+      "sections": []
+    }
+  ]
+}

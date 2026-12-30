@@ -1,0 +1,16 @@
+{
+  "slug": "fam_bat",
+  "book": "core_rulebook",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Летучая мышь",
+  "nameEn": "Bat",
+  "parentSlug": null,
+  "order": 5916,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Полета",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Полета"
+  },
+  "sections": []
+}

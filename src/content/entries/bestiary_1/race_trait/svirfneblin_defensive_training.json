@@ -1,0 +1,14 @@
+{
+  "slug": "svirfneblin_defensive_training",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Умение защищаться",
+  "nameEn": "Defensive Training",
+  "parentSlug": "svirfneblin",
+  "order": 2,
+  "description": "",
+  "body": "Свирфнеблины получают бонус +2 (уклонение) к КБ.",
+  "details": {},
+  "sections": []
+}

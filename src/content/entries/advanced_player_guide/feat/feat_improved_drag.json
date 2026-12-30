@@ -1,0 +1,53 @@
+{
+  "slug": "feat_improved_drag",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Волочение+",
+  "nameEn": "Improved Drag",
+  "parentSlug": null,
+  "order": 202,
+  "description": "Вы умеете волочить противников по полю боя.",
+  "body": "Вы умеете волочить противников по полю боя.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "veryfnnice",
+        "isMain": true,
+        "alias": "https://vk.com/veryfnnice"
+      },
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Сокрушительный удар, БМА +1."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы не провоцируете внеочередные атаки, волоча противников. Вы получаете +2 к проверкам маневра волочение и +2 к ЗБМ против чужих попыток уволочить вас.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "При попытке волочения вы провоцируете внеочередные атаки.",
+      "sections": []
+    }
+  ]
+}

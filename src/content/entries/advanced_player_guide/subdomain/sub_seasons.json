@@ -1,0 +1,50 @@
+{
+  "slug": "sub_seasons",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Сезонов",
+  "nameEn": "Seasons",
+  "parentSlug": "dom_weather",
+  "order": 7647,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Валани",
+      "Войс",
+      "Гозрей",
+      "Дайкицу",
+      "Кетефис",
+      "Нг",
+      "Пулура",
+      "Расвоцел",
+      "Трелмариксиан",
+      "Халкамора",
+      "Эгирран"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_weather",
+        "title": "Сфера Погоды",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Порыв бури](/entries/core_rulebook/class_feature/dom_weather_power_1) ([Сфера Погоды](/entries/core_rulebook/domain/dom_weather)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - вкусные ягоды, 4 - увядание, 8 - солнечная вспышка.",
+      "sections": []
+    }
+  ]
+}

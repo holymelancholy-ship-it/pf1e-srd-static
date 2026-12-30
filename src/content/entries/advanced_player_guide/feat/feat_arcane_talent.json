@@ -1,0 +1,41 @@
+{
+  "slug": "feat_arcane_talent",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мистический Талант",
+  "nameEn": "Arcane talent",
+  "parentSlug": null,
+  "order": 477,
+  "description": "Использование заклинание 0 уровня 3 раза в день как псевдозаклинание",
+  "body": "Магия в твоей крови и в твоих руках.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Хар 10; эльф, полуэльф или гном"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Хар 10; эльф, полуэльф или гном.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите заклинание 0-го уровня из списка заклинаний *чародея*/*волшебника*. Вы можете разыграть это заклинание три раза в день как псевдозаклинание. Уровень заклинателя равен уровню вашего персонажа. СЛ испытания равена 10 + ваш модификатор Харизмы.",
+      "sections": []
+    }
+  ]
+}

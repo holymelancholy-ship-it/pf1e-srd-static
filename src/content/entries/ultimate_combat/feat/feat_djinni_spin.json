@@ -1,0 +1,41 @@
+{
+  "slug": "feat_djinni_spin",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Вращение Джина",
+  "nameEn": "Djinni Spin",
+  "parentSlug": "feat_djinni_spirit",
+  "order": 208,
+  "description": "Используйте Стихийный Кулак, чтобы окружить себя электричеством",
+  "body": "Вы можете окружить себя силой бури, вращающейся как ураган, чтобы выпустить сильный взрыв электрической энергии.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 15, Мдр 17, Стиль Джина, Дух Джина, Стихийный Кулак, Мастер Кулачного Боя, БМА +13 или монах 11 уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 15, Мдр 17, [Стиль Джина](/entries/ultimate_combat/feat/feat_djinni_style), [Дух Джина](/entries/ultimate_combat/feat/feat_djinni_spirit), [Стихийный Кулак](/entries/advanced_player_guide/feat/feat_elemental_fist), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), БМА +13 или монах 11 уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании стиля Джина в качестве основного действия вы можете потратить два использования черты *Стихийный Кулак*, чтобы окружить себя вихрем наэлектризованного воздуха. Существа, находящиеся рядом с вами, получают урон от невооруженного удара и урон от электричества от вашего *Стихийного Кулака* и становятся глухими в течение 1d4 раундов. Успешное испытание Стойкости (СЛ 10 + 1/2 уровня вашего персонажа + ваш модификатор Мдр) уменьшает урон вдвое и предотвращает глухоту.",
+      "sections": []
+    }
+  ]
+}

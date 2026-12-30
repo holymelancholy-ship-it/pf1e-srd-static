@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_monster_lore",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Знание Монстров+",
+  "nameEn": "Improved Monster Lore",
+  "parentSlug": null,
+  "order": 339,
+  "description": "Получите сакральный бонус к проверкам Знания Монстров",
+  "body": "Вы одержимы способностями и слабостями монстров.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Знание Монстров"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Знание Монстров.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете священный бонус на все проверки навыков, чтобы опознать способности и слабости существ, равный 1/2 вашего уровня в классах, которые предоставляют вам классовую черту Знание Монстров.",
+      "sections": []
+    }
+  ]
+}

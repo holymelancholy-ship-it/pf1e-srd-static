@@ -1,0 +1,17 @@
+{
+  "slug": "dom_sun_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Благословение солнца",
+  "nameEn": "Sun's Blessing",
+  "parentSlug": "dom_sun",
+  "order": 7575,
+  "description": "",
+  "body": "Когда вы проводите позитивную энергию, нанося урон нежити, вы добавляете к урону свой уровень жреца. При этом нежить не добавляет к броску на испытание свой показатель сопротивления проводимой энергии.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

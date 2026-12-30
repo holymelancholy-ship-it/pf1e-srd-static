@@ -1,0 +1,41 @@
+{
+  "slug": "feat_extra_lay_on_hands",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительные возложения рук",
+  "nameEn": "Extra Lay On Hands",
+  "parentSlug": null,
+  "order": 280,
+  "description": "Вы можете использовать возложение рук еще 2 раза в день",
+  "body": "Вы чаще можете применять свою способность возложения рук.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Классовая особенность возложение рук"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая особенность возложение рук.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы применяете возложение рук еще два раза в день.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете брать эту черту несколько раз. Ее эффекты складываются.",
+      "sections": []
+    }
+  ]
+}

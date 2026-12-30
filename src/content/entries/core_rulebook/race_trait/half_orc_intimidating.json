@@ -1,0 +1,14 @@
+{
+  "slug": "half_orc_intimidating",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Устрашающий вид",
+  "nameEn": "Intimidating",
+  "parentSlug": "half_orc",
+  "order": 26,
+  "description": "",
+  "body": "Полуорки получают +2 (народ) к проверкам Запугивания благодаря своему грозному виду.",
+  "details": {},
+  "sections": []
+}

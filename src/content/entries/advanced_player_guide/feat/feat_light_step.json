@@ -1,0 +1,41 @@
+{
+  "slug": "feat_light_step",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Легкий Шаг",
+  "nameEn": "Light step",
+  "parentSlug": null,
+  "order": 412,
+  "description": "Двигайтесь с нормальной скоростью по сложной местности",
+  "body": "Вы проворно выбираете дорогу даже по самой опасной и неровной местности.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Легкая Поступь+, Легкая Поступь, эльф"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Легкая Поступь+](/entries/core_rulebook/feat/feat_acrobatic_steps), [Легкая Поступь](/entries/core_rulebook/feat/feat_nimble_moves), эльф.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете игнорировать эффекты сложной местности в естественной среде, как если бы это была нормальная местность.",
+      "sections": []
+    }
+  ]
+}

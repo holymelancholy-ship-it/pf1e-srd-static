@@ -1,0 +1,17 @@
+{
+  "slug": "monk_yazyk_luny_i_solntsa",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Язык луны и солнца",
+  "nameEn": "Tongue of the Sun and Moon",
+  "parentSlug": "monk",
+  "order": 27,
+  "description": "",
+  "body": "Монах 17 уровня или выше может говорить с любым живым существом.",
+  "details": {
+    "featureOrder": 22,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

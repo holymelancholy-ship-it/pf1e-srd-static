@@ -1,0 +1,18 @@
+{
+  "slug": "rp_beshenyy_prygun",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Бешеный прыгун",
+  "nameEn": "Raging Leaper",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 5,
+  "description": "",
+  "body": "В ярости варвар добавляет свой уровень в качестве бонуса (усиление) ко всем проверкам Акробатики при прыжках. При этом варвар всегда считается прыгающим с разбега.",
+  "details": {
+    "powerOrder": 5,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

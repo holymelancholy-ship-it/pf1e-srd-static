@@ -1,0 +1,14 @@
+{
+  "slug": "half_orc_normal_speed",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Нормальная скорость",
+  "nameEn": "Normal Speed",
+  "parentSlug": "half_orc",
+  "order": 26,
+  "description": "",
+  "body": "Базовая скорость полуорков - 30 футов.",
+  "details": {},
+  "sections": []
+}

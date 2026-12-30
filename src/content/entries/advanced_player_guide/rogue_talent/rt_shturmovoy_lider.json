@@ -1,0 +1,18 @@
+{
+  "slug": "rt_shturmovoy_lider",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Штурмовой Лидер",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9559,
+  "description": "",
+  "body": "Один раз в день, когда плут не попадает атакой во взятого в тиски противника, он может назначить единственного союзника, который также фланкирует цель, в которую плут не попал. Этот союзник может сделать одну рукопашную атаку против этого оппонента в качестве прерывающего действия.",
+  "details": {
+    "powerOrder": 59,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

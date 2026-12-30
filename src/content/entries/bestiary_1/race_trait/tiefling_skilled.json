@@ -1,0 +1,14 @@
+{
+  "slug": "tiefling_skilled",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Умелый",
+  "nameEn": "Skilled",
+  "parentSlug": "tiefling",
+  "order": 9,
+  "description": "",
+  "body": "Тифлинги получают +2 (народ) к проверкам Блефа и Скрытности.",
+  "details": {},
+  "sections": []
+}

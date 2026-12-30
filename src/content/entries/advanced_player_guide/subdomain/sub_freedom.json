@@ -1,0 +1,53 @@
+{
+  "slug": "sub_freedom",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Свободы",
+  "nameEn": "Freedom",
+  "parentSlug": "dom_liberation",
+  "order": 7644,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Аршей",
+      "Дезна",
+      "Заигаснар",
+      "Заснафар",
+      "Лламолаек",
+      "Лоррис",
+      "Милани",
+      "Нешен",
+      "Сан Вуконг",
+      "Фалайна",
+      "Ферония",
+      "Чёрная Бабочка",
+      "Шей",
+      "Экео"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_liberation",
+        "title": "Сфера Освобождения",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Освобождение](/entries/core_rulebook/class_feature/dom_liberation_power_1) ([Сфера Освобождения](/entries/core_rulebook/domain/dom_liberation)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - убежище, 5 - планарный переход.",
+      "sections": []
+    }
+  ]
+}

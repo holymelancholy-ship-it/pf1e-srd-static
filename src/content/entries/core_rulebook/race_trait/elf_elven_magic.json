@@ -1,0 +1,14 @@
+{
+  "slug": "elf_elven_magic",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Эльфийская магия",
+  "nameEn": "Elven Magic",
+  "parentSlug": "elf",
+  "order": 29,
+  "description": "",
+  "body": "Эльфы получают +2 (народ) к проверкам преодоления УкМ. Кроме того, эльфы получают +2 (народ) к проверкам Колдовства для определения свойств волшебных вещей.",
+  "details": {},
+  "sections": []
+}

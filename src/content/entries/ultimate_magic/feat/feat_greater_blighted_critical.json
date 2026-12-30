@@ -1,0 +1,48 @@
+{
+  "slug": "feat_greater_blighted_critical",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Критическое Увядание+",
+  "nameEn": "Greater Blighted Critical",
+  "parentSlug": "feat_blighted_critical",
+  "order": 398,
+  "description": "Ваш критический удар от заклинания или псевдозаклинания поражает цель случайной высшей порчей",
+  "body": "Ваш критический удар от заклинания или псевдозаклинания поражает цель высшей порчей.",
+  "details": {
+    "featTypes": [
+      "Критическая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Критическое Увядание, УЗ 12"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Критическое Увядание](/entries/ultimate_magic/feat/feat_blighted_critical), УЗ 12.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы подтверждаете критическое попадание заклинанием касания, заклинанием касания дальнего боя или псевдозаклинанием, жертва получает случайную высшую порчу.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете применять эффекты только одной критической черты к данному критическому удару, если только вы не обладаете чертой *Мастер Критических Ударов*.",
+      "sections": []
+    }
+  ]
+}

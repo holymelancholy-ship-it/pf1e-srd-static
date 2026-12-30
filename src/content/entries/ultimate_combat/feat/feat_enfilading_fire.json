@@ -1,0 +1,42 @@
+{
+  "slug": "feat_enfilading_fire",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Анфиладный Огонь",
+  "nameEn": "Enfilading Fire",
+  "parentSlug": null,
+  "order": 109,
+  "description": "Когда союзник берет в тиски противника, вы получаете +2 к броскам атаки дальнего боя по противнику",
+  "body": "Ваши дальние атаки точнее во взятых в тиски противников.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта командной работы"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Стрельба Вблизи, Прицельная Стрельба, еще одна командная черта."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Стрельба Вблизи](/entries/core_rulebook/feat/feat_point_blank_shot), [Прицельная Стрельба](/entries/core_rulebook/feat/feat_precise_shot), еще одна командная черта.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +2 к дальним атакам против врага, взятого в тиски одним или несколькими союзниками с этой чертой.",
+      "sections": []
+    }
+  ]
+}

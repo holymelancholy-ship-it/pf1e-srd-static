@@ -1,0 +1,48 @@
+{
+  "slug": "feat_rebuffing_reduction",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Отпор Снижения",
+  "nameEn": "Rebuffing Reduction",
+  "parentSlug": null,
+  "order": 573,
+  "description": "Тараньте противника, который не может пробить ваше СУ",
+  "body": "Ваше снижение урона может повернуть силу ударов в ваших врагов.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, снижение урона, Таран+, Сокрушительный Удар, БМА +1."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, снижение урона, [Таран+](/entries/core_rulebook/feat/feat_improved_bull_rush), [Сокрушительный Удар](/entries/core_rulebook/feat/feat_power_attack), БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда противник, который находится рядом с вами, не может пробить ваш СУ с помощью рукопашной атаки, вы можете провести прерывающее действие, чтобы предпринять боевой маневр Таран против этого противника. Если вам это удастся, вы не можете двигаться с противником.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Боевой маневр таран является основным действием.",
+      "sections": []
+    }
+  ]
+}

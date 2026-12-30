@@ -1,0 +1,41 @@
+{
+  "slug": "feat_expanded_assertion_pool",
+  "book": "legendary_mediums",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Расширенный запас указаний",
+  "nameEn": "Expanded Assertion Pool",
+  "parentSlug": null,
+  "order": 719,
+  "description": "Ваш запас указаний увеличивается в размере на 2 очка.",
+  "body": "Вашими стараниями ваш запас духовной энергии был расширен.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Классовая особенность Запас указаний"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая особенность Запас указаний.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Ваш запас указаний увеличивается в размере на 2 очка.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Эту черту можно выбирать больше 1 раза.",
+      "sections": []
+    }
+  ]
+}

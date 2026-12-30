@@ -1,0 +1,34 @@
+{
+  "slug": "feat_wind_stance",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стремительность",
+  "nameEn": "Wind Stance",
+  "parentSlug": "feat_dodge",
+  "order": 829,
+  "description": "Когда вы движетесь, противник атакует вас с вероятностью промаха 20%",
+  "body": "Вы двигаетесь настолько быстро, что противники не успевают за вами следить.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Уворот, Лвк 15, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 15, [Уворот](/entries/core_rulebook/feat/feat_dodge), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы перемещаетесь в свой ход больше чем на 5 футов, то вас становится сложно разглядеть (вероятность промаха противника 20%, только для дистанционных атак) на 1 раунд.",
+      "sections": []
+    }
+  ]
+}

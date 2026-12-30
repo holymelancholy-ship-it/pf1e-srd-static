@@ -1,0 +1,41 @@
+{
+  "slug": "feat_felling_escape",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Валящий Выход",
+  "nameEn": "Felling Escape",
+  "parentSlug": null,
+  "order": 183,
+  "description": "Сбейте с ног противника, когда выходите из захвата",
+  "body": "Благодаря использованию гибкости и боевых искусств, вы можете бросить своего противника на землю после выхода из захвата.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная Стойка, Сбивание С Ног+."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная Стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Сбивание С Ног+](/entries/core_rulebook/feat/feat_improved_trip).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы вышли из захвата противника с помощью проверки боевого маневра или Изворотливости, вы можете провести быстрое действие, чтобы совершить попытку сбить с ног против этого противника.",
+      "sections": []
+    }
+  ]
+}

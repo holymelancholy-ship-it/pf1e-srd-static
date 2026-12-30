@@ -1,0 +1,18 @@
+{
+  "slug": "rp_zhidkaya_smelost",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Жидкая Смелость",
+  "nameEn": "Liquid Courage",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 14,
+  "description": "",
+  "body": "Во время ярости варвар увеличивает свой моральный бонус на испытания против воздействующих на разум эффектов на +1 за каждый алкогольный напиток, который он употребляет во время своей Ярости, до максимального +1 повышения за четыре уровня варвара.",
+  "details": {
+    "powerOrder": 14,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

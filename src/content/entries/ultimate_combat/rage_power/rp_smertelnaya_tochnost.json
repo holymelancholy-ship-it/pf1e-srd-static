@@ -1,0 +1,18 @@
+{
+  "slug": "rp_smertelnaya_tochnost",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Смертельная Точность",
+  "nameEn": "Deadly Accuracy",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 69,
+  "description": "",
+  "body": "Если варвар выбрасывает значение критического диапазона, когда использует свой дар ярости Внезапная Точность, он применяет двойной бонус Внезапной Точности при броске, чтобы подтвердить критическое попадание. Варвар должен обладать силой ярости Внезапная Точность и быть как минимум 4-го уровня, прежде чем выбирать этот дар ярости.",
+  "details": {
+    "powerOrder": 69,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

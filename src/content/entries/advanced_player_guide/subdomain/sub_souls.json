@@ -1,0 +1,51 @@
+{
+  "slug": "sub_souls",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Души",
+  "nameEn": "Souls",
+  "parentSlug": "dom_repose",
+  "order": 7686,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Алажра",
+      "Долорас",
+      "Кагнацо",
+      "Коросбел",
+      "Лоркан",
+      "Магрим",
+      "Надери",
+      "Синашакти",
+      "Фаразма",
+      "Фумеёши",
+      "Цукиё",
+      "Чавазвуг"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_repose",
+        "title": "Сфера Упокоения",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Покой](/entries/core_rulebook/class_feature/dom_repose_power_1) ([Сфера Упокоения](/entries/core_rulebook/domain/dom_repose)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "3 - оживить мертвецов, 6 - барьер для жизни, 9 - ловушка для души.",
+      "sections": []
+    }
+  ]
+}

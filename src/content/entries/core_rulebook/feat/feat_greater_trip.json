@@ -1,0 +1,41 @@
+{
+  "slug": "feat_greater_trip",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Сбивание с ног++",
+  "nameEn": "Greater Trip",
+  "parentSlug": "feat_improved_trip",
+  "order": 734,
+  "description": "Внеочередные атаки по сбитым с ног противникам",
+  "body": "Вы получаете дополнительный шанс атаковать врага, которого сбили с ног.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Сбивание с ног+, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Сбивание с ног+](/entries/core_rulebook/feat/feat_improved_trip), БМА +6, Инт 13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +2 к проверкам попыток сбить противника с ног. Он складывается с бонусом, полученным от черты *Сбивание с ног+*. Когда вы удачно сбиваете противника с ног, он провоцирует внеочередную атаку.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Сбитое с ног существо не провоцирует внеочередных атак.",
+      "sections": []
+    }
+  ]
+}

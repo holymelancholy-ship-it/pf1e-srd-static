@@ -1,0 +1,17 @@
+{
+  "slug": "ranger_uklonenie_14",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Уклонение+",
+  "nameEn": "Camouflage",
+  "parentSlug": "ranger",
+  "order": 30,
+  "description": "",
+  "body": "Начиная с 16 уровня способность следопыта уклоняться от опасностей совершенствуется. Следопыт по-прежнему не получает урона в случае успешного испытания Реакции и к тому же получает всего половину урона в случае провала. Если следопыт беспомощен, способность не работает.",
+  "details": {
+    "featureOrder": 15,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "dwarf_languages",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Languages",
+  "parentSlug": "dwarf",
+  "order": 24,
+  "description": "",
+  "body": "Дварфы начинают игру со знанием дварфийского и всеобщего языков. Дварфы с высоким значением Интеллекта могут выбрать дополнительные языки из следующего списка: великаний, гномий, гоблинский, орочий, подземный, терран.",
+  "details": {},
+  "sections": []
+}

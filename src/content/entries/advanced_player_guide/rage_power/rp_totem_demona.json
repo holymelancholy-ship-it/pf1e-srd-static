@@ -1,0 +1,18 @@
+{
+  "slug": "rp_totem_demona",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Тотемные дары ярости",
+  "title": "Тотем Демона",
+  "nameEn": "Fiend Totem",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 2,
+  "description": "",
+  "body": "Во время ярости из тела варвара вырастают сотни острых игл. Любой, ударивший варвара оружием ближнего боя, безоружным ударом или естественным оружием, получает 1d6 пунктов колющего урона. У варвара должен быть Малый Тотем Демона, чтобы выбрать этот дар ярости. Варвар должен быть как минимум 6-го уровня, чтобы выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 2,
+    "abilityType": "Su",
+    "powerGroup": "Fiend Totem"
+  },
+  "sections": []
+}

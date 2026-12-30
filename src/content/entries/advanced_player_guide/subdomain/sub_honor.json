@@ -1,0 +1,47 @@
+{
+  "slug": "sub_honor",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Чести",
+  "nameEn": "Honor",
+  "parentSlug": "dom_glory",
+  "order": 7668,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Генерал Сусуму",
+      "Даммерих",
+      "Иомедэй",
+      "Киндиоватос",
+      "Рубиканте",
+      "Смиад",
+      "Урускрейл",
+      "Шизуру"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_glory",
+        "title": "Сфера Славы",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Прикосновение славы](/entries/core_rulebook/class_feature/dom_glory_power_1) ([Сфера Славы](/entries/core_rulebook/domain/dom_glory)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - место истины, 6 - гейс/миссия.",
+      "sections": []
+    }
+  ]
+}

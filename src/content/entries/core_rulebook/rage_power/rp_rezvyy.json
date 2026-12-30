@@ -1,0 +1,18 @@
+{
+  "slug": "rp_rezvyy",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Резвый",
+  "nameEn": "Swift Foot",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 61,
+  "description": "",
+  "body": "Варвар получает бонус (усиление) +5 футов к своей базовой скорости, пока находится в ярости. Этот дар можно брать до трех раз, а его эффекты складываются.",
+  "details": {
+    "powerOrder": 61,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

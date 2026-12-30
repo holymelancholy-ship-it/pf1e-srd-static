@@ -1,0 +1,16 @@
+{
+  "slug": "rogue_poisk_lovushek",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Поиск ловушек",
+  "nameEn": "Trapfinding",
+  "parentSlug": "rogue",
+  "order": 29,
+  "description": "",
+  "body": "Плут добавляет 1/2 своего уровня (минимум +1) к проверкам Внимания для обнаружения ловушек, а также к проверкам Механики. Он может применять Механику для обезвреживания магических ловушек.",
+  "details": {
+    "featureOrder": 3
+  },
+  "sections": []
+}

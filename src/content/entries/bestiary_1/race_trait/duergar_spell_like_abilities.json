@@ -1,0 +1,14 @@
+{
+  "slug": "duergar_spell_like_abilities",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Псевдозаклинания",
+  "nameEn": "Spell-Like Abilities",
+  "parentSlug": "duergar",
+  "order": 14,
+  "description": "",
+  "body": "Двергары могут по разу в день сотворить псевдозаклинания невидимость и увеличение гуманоида. Оба эти псевдозаклинания двергар может сотворить только на себя. УЗ для них равен уровню персонажа.",
+  "details": {},
+  "sections": []
+}

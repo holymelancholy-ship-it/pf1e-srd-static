@@ -1,0 +1,17 @@
+{
+  "slug": "dom_frog_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Вездеход",
+  "nameEn": "All-Terrain Stride",
+  "parentSlug": "dom_frog",
+  "order": 7594,
+  "description": "",
+  "body": "На 6-м уровне вы получаете особенность амфибий и скорость плавания, равную скорости вашего перемещения по земле. На 12-м уровне вы получаете скорость лазания, равную скорости вашего перемещения по земле.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

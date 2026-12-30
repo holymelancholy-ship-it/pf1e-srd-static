@@ -1,0 +1,41 @@
+{
+  "slug": "feat_ironhide",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Железношкурый",
+  "nameEn": "Ironhide",
+  "parentSlug": null,
+  "order": 309,
+  "description": "+1 бонус естественной брони к КБ",
+  "body": "Ваша кожа толще и эластичнее, чем у большинства ваших людей.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 13; дварф, полуорк или орк"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 13; дварф, полуорк или орк.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +1 бонус естественной брони из-за вашей необычайной жесткой кожи.",
+      "sections": []
+    }
+  ]
+}

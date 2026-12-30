@@ -1,0 +1,32 @@
+{
+  "slug": "sch_enhancement",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа усиления",
+  "nameEn": "Enhancement",
+  "parentSlug": null,
+  "order": 6969,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Превращение](/entries/core_rulebook/arcane_school/sch_transmutation).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют [Телекинетический Удар](/entries/core_rulebook/school_power/sch_transmutation_telekineticheskiy_udar_ps) и [Смена Формы](/entries/core_rulebook/school_power/sch_transmutation_smena_formy_ps) способности школы Превращение.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "halfling_keen_senses",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Острые чувства",
+  "nameEn": "Keen Senses",
+  "parentSlug": "halfling",
+  "order": 27,
+  "description": "",
+  "body": "Полурослики получают +2 (народ) к проверкам Внимания.",
+  "details": {},
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_community_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Ободряющее прикосновение",
+  "nameEn": "Calming Touch",
+  "parentSlug": "dom_community",
+  "order": 7578,
+  "description": "",
+  "body": "Вы можете в качестве основного действия коснуться существа и снять 1d6 пунктов несмертельного урона +1 за уровень жреца. При этом вы также снимаете утомление, потрясение и дезориентацию (но не более тяжелые состояния). Вы можете применять эту способность 3 + модификатор вашей Мудрости раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

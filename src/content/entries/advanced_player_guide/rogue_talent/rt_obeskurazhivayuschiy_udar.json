@@ -1,0 +1,18 @@
+{
+  "slug": "rt_obeskurazhivayuschiy_udar",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Обескураживающий Удар*",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9535,
+  "description": "",
+  "body": "Когда плут наносит урон атакой исподтишка противнику, этот противник получает -2 штраф на броски атаки против плута в течение 1d4 раундов.",
+  "details": {
+    "powerOrder": 35,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

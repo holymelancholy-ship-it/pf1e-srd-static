@@ -1,0 +1,32 @@
+{
+  "slug": "sch_pride",
+  "book": "rise_of_the_runelords",
+  "entityType": "arcane_school",
+  "subtype": "Тассилонские",
+  "title": "Школа гордыни",
+  "nameEn": "Pride",
+  "parentSlug": null,
+  "order": 6986,
+  "description": "Усовершенствование своего внешнего вида и доминирование путём обмана и иллюзий.",
+  "body": "",
+  "details": {
+    "schoolType": "thassilonian",
+    "schoolTypeName": "Тассилонские"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[иллюзия](/entries/core_rulebook/arcane_school/sch_illusion).",
+      "sections": []
+    },
+    {
+      "id": "isklyuchennye_shkoly",
+      "title": "Исключенные школы",
+      "nameEn": "Opposed Schools",
+      "body": "[воплощение](/entries/core_rulebook/arcane_school/sch_conjuration), [превращение](/entries/core_rulebook/arcane_school/sch_transmutation).",
+      "sections": []
+    }
+  ]
+}

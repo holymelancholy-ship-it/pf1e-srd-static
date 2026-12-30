@@ -1,0 +1,14 @@
+{
+  "slug": "orc_light_sensitivity",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Светочувствительность",
+  "nameEn": "Light Sensitivity",
+  "parentSlug": "orc",
+  "order": 30,
+  "description": "",
+  "body": "Орк становится растерянным, пока находятся на ярком солнечном свету или в области действия заклинания дневной свет.",
+  "details": {},
+  "sections": []
+}

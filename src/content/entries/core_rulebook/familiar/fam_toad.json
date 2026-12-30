@@ -1,0 +1,16 @@
+{
+  "slug": "fam_toad",
+  "book": "core_rulebook",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Жаба",
+  "nameEn": "Toad",
+  "parentSlug": null,
+  "order": 5907,
+  "description": "",
+  "body": "Хозяин получает +3 ПЗ",
+  "details": {
+    "masterBonus": "Хозяин получает +3 ПЗ"
+  },
+  "sections": []
+}

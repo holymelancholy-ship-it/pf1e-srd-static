@@ -1,0 +1,41 @@
+{
+  "slug": "feat_sure_grasp",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Уверенная Хватка",
+  "nameEn": "Sure Grasp",
+  "parentSlug": null,
+  "order": 857,
+  "description": "При лазании дважды бросьте кости и получите наивысший результат",
+  "body": "Ваша быстрая Реакция и навык Лазания помогут вам не упасть.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лазание 1 ранг."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лазание 1 ранг.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Бросайте дважды, когда вы лазаете, или когда проходите испытание Реакции, чтобы избежать падения, и используйте более высокий результат.",
+      "sections": []
+    }
+  ]
+}

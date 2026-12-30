@@ -1,0 +1,16 @@
+{
+  "slug": "druid_molitvy",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Молитвы",
+  "nameEn": "Orisons",
+  "parentSlug": "druid",
+  "order": 980,
+  "description": "",
+  "body": "Друиды могут каждый день подготавливать несколько молитв (заклинаний 0 круга), как указано в таблице «Друид». Эти заклинания похожи на любые другие, но не тратятся при применении, и их можно использовать сколько угодно раз.",
+  "details": {
+    "featureOrder": 5
+  },
+  "sections": []
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "feat_improved_steal",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Кража+",
+  "nameEn": "Improved Steal",
+  "parentSlug": null,
+  "order": 380,
+  "description": "Вы приноровились снимать предметы с противников.",
+  "body": "Вы приноровились снимать предметы с противников.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "veryfnnice",
+        "isMain": true,
+        "alias": "https://vk.com/veryfnnice"
+      },
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная стойка."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы не провоцируете внеочередные атаки при краже у противников. Вы получаете +2 к проверкам кражи предмета у противника и +2 к ЗБМ против чужих попыток украсть предмет у вас.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "При попытке кражи вы провоцируете внеочередные атаки.",
+      "sections": []
+    }
+  ]
+}

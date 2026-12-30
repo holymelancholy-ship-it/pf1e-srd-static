@@ -1,0 +1,17 @@
+{
+  "slug": "bl_unicorn_pure_of_mind",
+  "book": "heroes_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Чистый разум (Pure of Mind)",
+  "nameEn": "",
+  "parentSlug": "bl_unicorn",
+  "order": 8513,
+  "description": "",
+  "body": "на 3 уровне вы получаете +2 к испытаниям против эффектов очарования и +4 к испытаниям против заклинаний с дескриптором зло. На 9 уровне бонус к испытаниям против эффектов очарования увеличивается до +4, а бонус к испытаниям против заклинаний с дескриптором зло увеличивается до +6.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

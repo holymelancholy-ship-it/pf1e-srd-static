@@ -1,0 +1,69 @@
+{
+  "slug": "sub_memory",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Памяти",
+  "nameEn": "Memory",
+  "parentSlug": "dom_knowledge",
+  "order": 7625,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Абраксас",
+      "Андолетта",
+      "Бергельмир",
+      "Бресмуа",
+      "Вапула",
+      "Дрангвит",
+      "Ирори",
+      "Йог-Сотот",
+      "Кабрири",
+      "Калистрия",
+      "Калкабрина",
+      "Кройна",
+      "Кросель",
+      "Лиссала",
+      "Мальтус",
+      "Мефистофель",
+      "Норгорбер",
+      "Ньярлатхотеп",
+      "Потерянный Принц",
+      "Сивана",
+      "Стигидвод",
+      "Титивилус",
+      "Фандарра",
+      "Фаразма",
+      "Фарфарелло",
+      "Харон",
+      "Ци Чжун",
+      "Эрекура",
+      "Эритрис",
+      "Юэлрал"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_knowledge",
+        "title": "Сфера Знания",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Хранитель знаний](/entries/core_rulebook/class_feature/dom_knowledge_power_1) ([Сфера Знания](/entries/core_rulebook/domain/dom_knowledge)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - провал памяти, 6 - манипуляция памятью, 8 - миг предвидения.",
+      "sections": []
+    }
+  ]
+}

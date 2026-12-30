@@ -1,0 +1,41 @@
+{
+  "slug": "feat_disrupting_shot",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разрушающий Выстрел",
+  "nameEn": "Disrupting shot",
+  "parentSlug": null,
+  "order": 703,
+  "description": "Дальние атаки увеличивают СЛ концентрации врага дл чтения заклинания",
+  "body": "При удачном выстреле ближнему противнику становится сложнее читать заклинания.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, Стрельба Вблизи, воин 6 уровня"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Стрельба Вблизи](/entries/core_rulebook/feat/feat_point_blank_shot), воин 6 уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы были готовы выполнить действие, чтобы выстрелить в противника, разыгрывающего заклинание, в радиусе 30 футов и успешно поразили этого противника с помощью дистанционной атаки, СЛ концентрации для успешного чтения заклинания увеличивается на +4.",
+      "sections": []
+    }
+  ]
+}

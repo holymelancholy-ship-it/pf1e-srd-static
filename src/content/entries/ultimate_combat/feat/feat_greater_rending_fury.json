@@ -1,0 +1,41 @@
+{
+  "slug": "feat_greater_rending_fury",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Раздирающий Гнев++",
+  "nameEn": "Greater Rending Fury",
+  "parentSlug": "feat_improved_rending_fury",
+  "order": 697,
+  "description": "Когда вы раздираете противника, вы наносите урон кровотечением",
+  "body": "Когда ваши когти цепляются за противника, эффект кровавый и ужасающий.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Раздирающий Гнев+, Раздирающий Гнев, БМА +12, особая атака Раздирание."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Раздирающий Гнев+](/entries/ultimate_combat/feat/feat_improved_rending_fury), [Раздирающий Гнев](/entries/ultimate_combat/feat/feat_rending_fury), БМА +12, особая атака Раздирание.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы раздираете противника, вы наносите 1d6 урона кровотечением этому противнику. Это дополнение к эффектам Раздирания.",
+      "sections": []
+    }
+  ]
+}

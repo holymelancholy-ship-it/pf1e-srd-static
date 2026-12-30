@@ -1,0 +1,17 @@
+{
+  "slug": "bl_accursed_sec_10",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Ужасное Выживание",
+  "nameEn": "Witch Child",
+  "parentSlug": "bl_accursed",
+  "order": 8523,
+  "description": "",
+  "body": "На 20-м уровне ваша коварная кровь дает вам значительную устойчивость. Вы получаете СУ 10/холодное железо и получаете УкМ, равный 6 + ваш уровень чародея.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

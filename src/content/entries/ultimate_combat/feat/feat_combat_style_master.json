@@ -1,0 +1,48 @@
+{
+  "slug": "feat_combat_style_master",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мастер Боевого Стиля",
+  "nameEn": "Combat Style Master",
+  "parentSlug": null,
+  "order": 436,
+  "description": "Можете менять стили как свободное действие",
+  "body": "Вы переключаетесь между стилями боя, комбинируя их для усиления эффекта.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, две или более черты стиля, БМА +6 или монах 5-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), две или более черты стиля, БМА +6 или монах 5-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете изменить свой стиль как свободное действие. В начале боя выберите один из ваших стилей. Вы начинаете бой в этом стиле, даже в предбоевом раунде.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Требуется быстрое действие, чтобы начать или изменить ваш стиль.",
+      "sections": []
+    }
+  ]
+}

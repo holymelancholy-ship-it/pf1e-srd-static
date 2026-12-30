@@ -1,0 +1,14 @@
+{
+  "slug": "gnome_defensive_training",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Умение защищаться",
+  "nameEn": "Defensive Training",
+  "parentSlug": "gnome",
+  "order": 23,
+  "description": "",
+  "body": "Гномы получают +4 (уклонение) к КБ от атак противников с подтипом «великан».",
+  "details": {},
+  "sections": []
+}

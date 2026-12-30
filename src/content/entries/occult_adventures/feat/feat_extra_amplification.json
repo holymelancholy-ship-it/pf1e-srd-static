@@ -1,0 +1,41 @@
+{
+  "slug": "feat_extra_amplification",
+  "book": "occult_adventures",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительное френическое усиление",
+  "nameEn": "Extra Amplification",
+  "parentSlug": null,
+  "order": 277,
+  "description": "Получите одно дополнительное френическое усиление.",
+  "body": "Вы мастер манипулирования своей ментальной энергией для получения усиленных эффектов.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Классова особенность Френическое усиление"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классова особенность Френическое усиление.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете одно дополнительное френическое усиление. Оно не может быть крупным усилением.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете взять эту черту несколько раз. Каждый раз, когда вы это делаете, вы получаете еще одно френическое усиление.",
+      "sections": []
+    }
+  ]
+}

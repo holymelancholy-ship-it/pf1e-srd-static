@@ -1,0 +1,41 @@
+{
+  "slug": "feat_shadow_strike",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Теневой Удар",
+  "nameEn": "Shadow strike",
+  "parentSlug": null,
+  "order": 844,
+  "description": "Наносите точный урон целям с маскировкой",
+  "body": "Вы точно поражаете даже тех, кого не можете ясно увидеть.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "БМА +1"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете нанести точный урон, например, скрытую атаку, против целей с сокрытием (но не с полным сокрытием).",
+      "sections": []
+    }
+  ]
+}

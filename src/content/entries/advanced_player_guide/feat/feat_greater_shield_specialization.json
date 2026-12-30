@@ -1,0 +1,48 @@
+{
+  "slug": "feat_greater_shield_specialization",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Специализация На Щите+",
+  "nameEn": "Greater shield specialization",
+  "parentSlug": "feat_shield_specialization",
+  "order": 792,
+  "description": "+2 бонус к КБ против критических ударов и отменяете критический удар один раз в день",
+  "body": "Ваше мастерство со щитом обеспечивает еще большую защиту ваших жизненно важных частей.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Уверенное Владение Щитом+, Специализация На Щите, 12 уровень воина"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Обращение со щитом](/entries/core_rulebook/feat/feat_shield_proficiency) (с выбранным щитом), [Уверенное владение щитом+](/entries/core_rulebook/feat/feat_greater_shield_focus), [Уверенное владение щитом](/entries/core_rulebook/feat/feat_shield_focus), [Специализация на Щите](/entries/advanced_player_guide/feat/feat_shield_specialization) (с выбранным щитом), уровень воина 12-й.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите один тип щита (баклер, легкий, тяжелый или башенный щит), для которого у вас есть черта *Специализация на Щите*. С выбранным щитом вы получаете бонус +2 к классу брони против бросков подтверждения критического удара (этот бонус суммируется с бонусом *Специализации на щите*). Кроме того, один раз в день вы можете отменить критический удар, и вместо этого наносится обычный урон.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить эту черту несколько раз. Его эффекты не складываются. Каждый раз, когда вы берете черту, она применяется к новому типу щита.",
+      "sections": []
+    }
+  ]
+}

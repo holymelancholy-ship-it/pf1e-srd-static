@@ -1,0 +1,42 @@
+{
+  "slug": "feat_crane_style",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стиль Журавля",
+  "nameEn": "Crane Style",
+  "parentSlug": null,
+  "order": 807,
+  "description": "Получите -2 штрафа при атаке в защите",
+  "body": "Ваши безоружные боевые приемы уравновешивают атаку с обороной.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта стиля"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Уворот, Мастер Кулачного Боя, БМА +2 или монах 1-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Уворот](/entries/core_rulebook/feat/feat_dodge), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), БМА +2 или монах 1-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете только -2 штраф за броски атаки при уходе в защиту. Используя этот стиль и уход в защиту или используя глухую оборону, вы получаете дополнительно +1 Бонус уклонения к вашему КБ.",
+      "sections": []
+    }
+  ]
+}

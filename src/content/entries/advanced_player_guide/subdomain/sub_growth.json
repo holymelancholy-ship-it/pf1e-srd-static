@@ -1,0 +1,57 @@
+{
+  "slug": "sub_growth",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Роста",
+  "nameEn": "Growth",
+  "parentSlug": "dom_plant",
+  "order": 7659,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Ангажан",
+      "Барбаричча",
+      "Валани",
+      "Гозрей",
+      "Дайкицу",
+      "Зелёная Матерь",
+      "Иммонхиэль",
+      "Кетефис",
+      "Киф-В'Зуг",
+      "Ор-Унг",
+      "Пириас",
+      "Тамеде",
+      "Фандарра",
+      "Фуркас",
+      "Халкамора",
+      "Цернуннос",
+      "Шуб-Ниггурат",
+      "Эрастил"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_plant",
+        "title": "Сфера Растений",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Деревянный кулак](/entries/core_rulebook/class_feature/dom_plant_power_1) ([Сфера Растений](/entries/core_rulebook/domain/dom_plant)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - увеличение гуманоида, 5 - праведная мощь.",
+      "sections": []
+    }
+  ]
+}

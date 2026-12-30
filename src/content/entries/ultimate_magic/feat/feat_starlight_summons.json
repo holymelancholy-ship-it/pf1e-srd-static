@@ -1,0 +1,41 @@
+{
+  "slug": "feat_starlight_summons",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Призыв Звездного Света",
+  "nameEn": "Starlight Summons",
+  "parentSlug": null,
+  "order": 647,
+  "description": "Призванные существа получают бонус к проверкам Внимания и Скрытности",
+  "body": "Ваши призванные миньоны скрыты тенями звезд.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Любимая Школа Магии (Воплощение), способность сотворить призыв природного союзника"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Любимая Школа Магии](/entries/core_rulebook/feat/feat_spell_focus) (*Воплощение*), способность сотворить призыв природного союзника.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Существа, которых вы вызываете, получают черту *Бой Вслепую*, +5 бонус к проверкам Внимание и Скрытности в тусклом свете или тьме, а их естественное оружие рассматривается как холодное железо для преодоления снижения урона.",
+      "sections": []
+    }
+  ]
+}

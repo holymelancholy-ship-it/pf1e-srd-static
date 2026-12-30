@@ -1,0 +1,41 @@
+{
+  "slug": "feat_judgment_surge",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Поток Правосудия",
+  "nameEn": "Judgment Surge",
+  "parentSlug": null,
+  "order": 623,
+  "description": "Получити улучшенную версию ваших приговоров",
+  "body": "Один раз в день сила вашей веры возрастает, еще больше расширяя ваши приговоры.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Приговор"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Приговор.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Раз в день вы можете оценивать свой уровень класса, как если бы он был на 3 уровня выше, чем обычно для использования классовой черты Приговор. Если у вас есть несколько активных Приговоров одновременно, это преимущество распространяется на все из них.",
+      "sections": []
+    }
+  ]
+}

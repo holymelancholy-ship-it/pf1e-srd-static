@@ -1,0 +1,34 @@
+{
+  "slug": "feat_nedusas_wrath",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Гнев медузы",
+  "nameEn": "Nedusas Wrath",
+  "parentSlug": "feat_gorgons_fist",
+  "order": 234,
+  "description": "Две дополнительные атаки по противнику в негативном состоянии",
+  "body": "Вы пользуетесь замешательством противника, чтобы нанести ему серию ударов.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Кулак горгоны, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Кулак горгоны](/entries/core_rulebook/feat/feat_gorgons_fist), [Мастер кулачного боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Стиль скорпиона](/entries/core_rulebook/feat/feat_scorpion_style), БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Применяя полную атаку и нанося хотя бы один удар без оружия, вы можете нанести два дополнительных удара без оружия со своим полным БМА. Это работает только против оппонентов, которые застигнуты врасплох, находятся в ступоре или в шоке, без сознания, парализованы или ошеломлены.",
+      "sections": []
+    }
+  ]
+}

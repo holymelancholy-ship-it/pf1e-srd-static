@@ -1,0 +1,17 @@
+{
+  "slug": "dom_cave_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Чувство Вибрации",
+  "nameEn": "Note from Nethys",
+  "parentSlug": "dom_cave",
+  "order": 7628,
+  "description": "",
+  "body": "На 6-м уровне вы получаете виброчувствительность 30 футов. На 12-м уровне вы получаете виброчувствительность 60 футов.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

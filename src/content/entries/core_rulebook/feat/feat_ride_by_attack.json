@@ -1,0 +1,34 @@
+{
+  "slug": "feat_ride_by_attack",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Удар на скаку",
+  "nameEn": "Ride By Attack",
+  "parentSlug": "feat_mounted_combat",
+  "order": 867,
+  "description": "Атака в процессе перемещения верхом",
+  "body": "Сражаясь верхом, вы можете атаковать противника с разбега и продолжить движение.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Бой верхом"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Верховая езда 1 пункт, [Бой верхом](/entries/core_rulebook/feat/feat_mounted_combat).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Совершая атаку с разбега верхом, вы можете, ударив противника, двигаться дальше по прямой линии. Ваше общее перемещение за раунд не должно превышать удвоенной скорости вашего скакуна. При этом вы не провоцируете внеочередную атаку от того, кого атаковали.",
+      "sections": []
+    }
+  ]
+}

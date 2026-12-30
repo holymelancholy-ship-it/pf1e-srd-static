@@ -1,0 +1,58 @@
+---
+import { getCollection, render } from "astro:content";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { getBookMap, withBase } from "../../../lib/srd";
+
+export async function getStaticPaths() {
+  const rules = await getCollection("rules");
+  return rules.map((entry) => ({
+    params: { book: entry.data.book, slug: entry.data.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const bookMap = await getBookMap();
+const abbr = bookMap.get(entry.data.book)?.abbr ?? entry.data.book;
+
+const allRules = await getCollection("rules");
+const parent = entry.data.parentSlug
+  ? allRules.find((r) => r.data.slug === entry.data.parentSlug)
+  : undefined;
+const children = allRules
+  .filter((r) => r.data.parentSlug === entry.data.slug)
+  .sort((a, b) => a.data.order - b.data.order || a.data.slug.localeCompare(b.data.slug));
+---
+<BaseLayout title={entry.data.title}>
+  <h1>
+    {entry.data.title} <span class="badge">{abbr}</span>
+  </h1>
+  {entry.data.nameEn && <p class="muted">{entry.data.nameEn}</p>}
+  {parent && (
+    <p class="muted">
+      Родитель:{" "}
+      <a href={withBase(`/rules/${parent.data.book}/${parent.data.slug}`)}>
+        {parent.data.title}
+      </a>
+    </p>
+  )}
+  <article class="card">
+    <Content />
+  </article>
+  {children.length > 0 && (
+    <div class="card">
+      <h2>Подразделы</h2>
+      <ul>
+        {children.map((child) => (
+          <li>
+            <a href={withBase(`/rules/${child.data.book}/${child.data.slug}`)}>
+              {child.data.title}
+            </a>
+            {child.data.nameEn && <span class="muted"> ({child.data.nameEn})</span>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+</BaseLayout>

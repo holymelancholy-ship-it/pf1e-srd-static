@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_stalwart",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Непоколебимый+",
+  "nameEn": "Improved Stalwart",
+  "parentSlug": "feat_stalwart",
+  "order": 515,
+  "description": "СУ, полученное от черты Непоколебимый, удваивается",
+  "body": "Вы можете атаковать, одновременно нанося ответные удары по атакующим.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Крепкий Орешек, Двужильный, Непоколебимый, БМА +11."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Крепкий Орешек](/entries/core_rulebook/feat/feat_diehard), [Двужильный](/entries/core_rulebook/feat/feat_endurance), [Непоколебимый](/entries/ultimate_combat/feat/feat_stalwart), БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Удвойте СУ, которую вы получаете от черты *Непоколебимый*, до максимума СУ 10/-.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_haunted_gnome",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Призрачный Гном",
+  "nameEn": "Haunted Gnome",
+  "parentSlug": null,
+  "order": 646,
+  "description": "Получите аспект призрачной феи",
+  "body": "Вы используете свою магию гномов, чтобы принять жуткий иллюзорный облик.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Хар 13, особенность народа гномья магия, Знание (магия) 1 ранг."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Хар 13, особенность народа гномья магия, Знание (магия) 1 ранг.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы добавляете *аспект призрачной феи* в свой список магии гномов как псевдозаклинание, и вы можете использовать это псевдозаклинание дважды в день.",
+      "sections": []
+    }
+  ]
+}

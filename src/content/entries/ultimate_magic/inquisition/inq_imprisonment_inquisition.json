@@ -1,0 +1,20 @@
+{
+  "slug": "inq_imprisonment_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Тюрьмы",
+  "nameEn": "Imprisonment Inquisition",
+  "parentSlug": null,
+  "order": 8106,
+  "description": "Иногда лучше поймать врагов, чем убивать их - независимо от того, намерены ли вы наказать их за их преступления или пытать их, собирая информацию.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Абадар",
+      "Асмодей",
+      "Тораг"
+    ]
+  },
+  "sections": []
+}

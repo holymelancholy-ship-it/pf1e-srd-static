@@ -1,0 +1,32 @@
+{
+  "slug": "sch_teleportation",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа телепортации",
+  "nameEn": "Teleportation",
+  "parentSlug": null,
+  "order": 6978,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Воплощение](/entries/core_rulebook/arcane_school/sch_conjuration).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemaya_sposobnost",
+      "title": "Заменяемая способность",
+      "nameEn": "Replacement Power",
+      "body": "Следующая способность школы заменяет [Кислотный Дротик](/entries/core_rulebook/school_power/sch_conjuration_kislotnyy_drotik_ps) способности школы Воплощение.",
+      "sections": []
+    }
+  ]
+}

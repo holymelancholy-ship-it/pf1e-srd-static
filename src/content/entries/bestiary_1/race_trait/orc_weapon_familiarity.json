@@ -1,0 +1,14 @@
+{
+  "slug": "orc_weapon_familiarity",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Оружие орков",
+  "nameEn": "Weapon Familiarity",
+  "parentSlug": "orc",
+  "order": 30,
+  "description": "",
+  "body": "Орки умеют обращаться с двуручными топорами и фальшионами; любое оружие со словом «орочий» в наименовании относится для них к категории особого оружия.",
+  "details": {},
+  "sections": []
+}

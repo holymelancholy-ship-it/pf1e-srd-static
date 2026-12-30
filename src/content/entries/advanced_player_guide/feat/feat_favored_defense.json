@@ -1,0 +1,48 @@
+{
+  "slug": "feat_favored_defense",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Одобренная Защита",
+  "nameEn": "Favored defense",
+  "parentSlug": null,
+  "order": 548,
+  "description": "Бонус к ЗБМ и КБ, когда атакован заклятым врагом",
+  "body": "Ваша хитрость - ваш щит против атак вашего врага.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая способность Заклятый враг"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая способность Заклятый враг",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите один из ваших типов заклятых врагов. Вы добавляете половину своего бонуса за заклятого врага к своему ЗБМ и в качестве бонуса уклонения к КБ, когда атакованы заклятым врагом.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить эту черту несколько раз. Его эффекты не складываются. Каждый раз, когда вы берете эту черту, она применяется к новому типу врага.",
+      "sections": []
+    }
+  ]
+}

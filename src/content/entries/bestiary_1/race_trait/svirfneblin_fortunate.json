@@ -1,0 +1,14 @@
+{
+  "slug": "svirfneblin_fortunate",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Удачливый",
+  "nameEn": "Fortunate",
+  "parentSlug": "svirfneblin",
+  "order": 2,
+  "description": "",
+  "body": "Свирфнеблины получают +2 (народ) ко всем испытаниям.",
+  "details": {},
+  "sections": []
+}

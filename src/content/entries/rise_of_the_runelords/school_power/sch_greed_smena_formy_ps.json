@@ -1,0 +1,17 @@
+{
+  "slug": "sch_greed_smena_formy_ps",
+  "book": "rise_of_the_runelords",
+  "entityType": "school_power",
+  "subtype": "Sp",
+  "title": "Смена формы",
+  "nameEn": "Change Shape",
+  "parentSlug": "sch_greed",
+  "order": 6984,
+  "description": "",
+  "body": "Начиная с 8 уровня вы можете преобразиться на количество раундов в день, равное вашему уровню волшебника. Эти раунды необязательно должны идти подряд.\n\nВ остальном эта способность работает как заклинания облик зверя II или стихийная форма I. Начиная с 12 уровня она работает как облик зверя III или стихийная форма II.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

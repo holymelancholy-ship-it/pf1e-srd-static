@@ -1,0 +1,41 @@
+{
+  "slug": "feat_landing_roll",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Перекат",
+  "nameEn": "Landing Roll",
+  "parentSlug": null,
+  "order": 592,
+  "description": "Если вы сбиты с ног, передвиньтесь на 5 футов прерывающим действием",
+  "body": "Вы выучили технику безопасного переката после подсечки.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, Уворот, Подвижность."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Уворот](/entries/core_rulebook/feat/feat_dodge), [Подвижность](/entries/core_rulebook/feat/feat_mobility).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы сбиты с ног, вы можете потратить прерывающее действие чтобы переместится на 5 футов, не провоцируя внеочередную атаку. Это не считается широким шагом. Вы падаете распластанным после этого движения.",
+      "sections": []
+    }
+  ]
+}

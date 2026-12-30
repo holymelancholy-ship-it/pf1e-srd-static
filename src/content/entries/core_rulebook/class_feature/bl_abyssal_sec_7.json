@@ -1,0 +1,17 @@
+{
+  "slug": "bl_abyssal_sec_7",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Демоническая устойчивость",
+  "nameEn": "Demon Resistances",
+  "parentSlug": "bl_abyssal",
+  "order": 8505,
+  "description": "",
+  "body": "На 3 уровне вы получаете устойчивость 5 к электричеству и +2 к испытаниям против яда.\n\nНа 9 уровне устойчивость к электричеству увеличивается до 10, а бонус к испытаниям против яда до +4.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

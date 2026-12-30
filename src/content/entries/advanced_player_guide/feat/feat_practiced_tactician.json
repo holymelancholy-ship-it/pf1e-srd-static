@@ -1,0 +1,48 @@
+{
+  "slug": "feat_practiced_tactician",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Практикующий Тактик",
+  "nameEn": "Practiced tactician",
+  "parentSlug": null,
+  "order": 627,
+  "description": "Используйте способность тактик один дополнительный раз в день",
+  "body": "С помощью всего лишь нескольких быстрых жестов и команд, вы можете направлять других в бою.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая способность Тактик"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая способность Тактик.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете использовать свою способность Тактик, чтобы дать союзникам командную черту еще один раз в день.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить Практикующий Тактик несколько раз. Эффекты складывая.",
+      "sections": []
+    }
+  ]
+}

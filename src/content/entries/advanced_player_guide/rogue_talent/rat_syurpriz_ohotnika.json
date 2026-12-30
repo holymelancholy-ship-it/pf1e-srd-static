@@ -1,0 +1,18 @@
+{
+  "slug": "rat_syurpriz_ohotnika",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Сюрприз Охотника",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9724,
+  "description": "",
+  "body": "Один раз в день плут с этим приемом может выбрать единственного врага, с которым он соседствует, в качестве своей добычи. До конца своего следующего хода, он может добавить свой урон Атаки Исподтишка ко всем атакам, сделанным против его добычи, даже если он не фланкирует ее или если цель не застигнута врасплох.",
+  "details": {
+    "powerOrder": 24,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

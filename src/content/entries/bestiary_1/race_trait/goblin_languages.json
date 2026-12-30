@@ -1,0 +1,14 @@
+{
+  "slug": "goblin_languages",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Languages",
+  "parentSlug": "goblin",
+  "order": 12,
+  "description": "",
+  "body": "гоблины начинают игру со знанием гоблинского языка. Гоблины с высоким значением Интеллекта могут выбрать дополнительные языки из следующего списка: всеобщий, гнолльский, гномий, дварфийский, драконий, орочий, полуросличий.",
+  "details": {},
+  "sections": []
+}

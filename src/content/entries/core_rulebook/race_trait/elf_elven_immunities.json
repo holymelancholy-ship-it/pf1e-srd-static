@@ -1,0 +1,14 @@
+{
+  "slug": "elf_elven_immunities",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Эльфийский иммунитет",
+  "nameEn": "Elven Immunities",
+  "parentSlug": "elf",
+  "order": 29,
+  "description": "",
+  "body": "Эльфы невосприимчивы к магическому сну и получают +2 (народ) к испытаниям против заклинаний и эффектов школы очарования.",
+  "details": {},
+  "sections": []
+}

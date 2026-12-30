@@ -1,0 +1,33 @@
+{
+  "slug": "feat_agile_maneuvers",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Ловкий маневр",
+  "nameEn": "Agile Maneuvers",
+  "parentSlug": null,
+  "order": 415,
+  "description": "При подсчете МБМ учитывается модификатор Ловкости",
+  "body": "Применяя боевые маневры, вы полагаетесь на скорость вместо грубой силы.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Определяя МБМ, вы добавляете к БМА и модификатору размера бонус Ловкости вместо бонуса Силы.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Определяя МБМ, вы прибавляете к БМА модификаторы Силы и размера.",
+      "sections": []
+    }
+  ]
+}

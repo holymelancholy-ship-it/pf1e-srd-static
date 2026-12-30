@@ -1,0 +1,26 @@
+{
+  "slug": "feat_improved_initiative",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Улучшенная инициатива",
+  "nameEn": "Improved Initiative",
+  "parentSlug": null,
+  "order": 879,
+  "description": "+4 к проверкам инициативы",
+  "body": "Вы очень быстро реагируете на опасность.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +4 к инициативе.",
+      "sections": []
+    }
+  ]
+}

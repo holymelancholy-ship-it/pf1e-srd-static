@@ -1,0 +1,17 @@
+{
+  "slug": "dom_law_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Посох закона",
+  "nameEn": "Staff of Order",
+  "parentSlug": "dom_law",
+  "order": 7549,
+  "description": "",
+  "body": "Начиная с 8 уровня вы способны прикосновением придать оружию свойство праведное на количество раундов, равное 1/2 вашего уровня жреца. Вы можете применять эту способность раз в день на 8 уровне плюс еще по разу в день за каждые следующие четыре уровня.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

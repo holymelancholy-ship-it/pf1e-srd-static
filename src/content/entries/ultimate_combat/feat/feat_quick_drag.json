@@ -1,0 +1,48 @@
+{
+  "slug": "feat_quick_drag",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрое Перетаскивание",
+  "nameEn": "Quick Drag",
+  "parentSlug": null,
+  "order": 171,
+  "description": "Можете выполнить маневр перетаскивания вместо одной из ваших рукопашных атак",
+  "body": "Вы тащите своего врага и наносите сокрушительный удар.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Перетаскивание+, Сокрушительный Удар, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, *Перетаскивание+*, [Сокрушительный Удар](/entries/core_rulebook/feat/feat_power_attack), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В свой ход вы можете использовать один боевой маневр Перетаскивание вместо одной из ваших рукопашных атак. Вы должны выбрать рукопашную атаку с самым высоким базовым бонусом атаки, чтобы совершить боевой маневр Перетаскивание.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Боевой маневр Перетаскивание - основное действие.",
+      "sections": []
+    }
+  ]
+}

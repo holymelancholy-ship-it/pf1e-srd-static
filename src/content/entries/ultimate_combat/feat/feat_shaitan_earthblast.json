@@ -1,0 +1,41 @@
+{
+  "slug": "feat_shaitan_earthblast",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Взрыв Земли Шайтана",
+  "nameEn": "Shaitan Earthblast",
+  "parentSlug": "feat_shaitan_skin",
+  "order": 194,
+  "description": "Выпустите 20-футовый столб кислоты",
+  "body": "С помощью мощного удара вы выпускаете из земли взрыв кислоты, чтобы сжечь врагов.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Вын 15, Мдр 17, Стихийный Кулак, Мастер Кулачного Боя, Кожа Шайтана, Стиль Шайтана, БМА +13 или монах 11-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вын 15, Мдр 17, [Стихийный Кулак](/entries/advanced_player_guide/feat/feat_elemental_fist), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Кожа Шайтана](/entries/ultimate_combat/feat/feat_shaitan_skin), [Стиль Шайтана](/entries/ultimate_combat/feat/feat_shaitan_style), БМА +13 или монах 11-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании черты *Стиль Шайтана* в качестве основного действия вы можете потратить два использования *Стихийного Кулака*, чтобы выпустить 20-футовый столб кислоты, имеющий радиус 5 футов и прорывающийся из исходной точки в пределах 30 футов от вас. Существа, в зоне действия, получают ваш урон от невооруженного удара, а также кислотный урон от вашего *Стихийного Кулака* и ошеломляются на 1 раунд. Успешная проверка Реакции (СЛ 10 + 1/2 уровня вашего персонажа + ваш модификатор Мдр) уменьшает урон наполовину и предотвращает ошеломление цели.",
+      "sections": []
+    }
+  ]
+}

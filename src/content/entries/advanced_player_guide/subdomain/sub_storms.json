@@ -1,0 +1,56 @@
+{
+  "slug": "sub_storms",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Шторма",
+  "nameEn": "Storms",
+  "parentSlug": "dom_weather",
+  "order": 7648,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Бесмара",
+      "Бокруг",
+      "Валани",
+      "Войс",
+      "Дайсейд",
+      "Рангинори",
+      "Расвоцел",
+      "Ровагуг",
+      "Рокоролос",
+      "Рулл",
+      "Ситхуд",
+      "Толк",
+      "Уркзел",
+      "Хей Фенг",
+      "Хшурха",
+      "Эгирран",
+      "Ян-гант-и-тан"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_weather",
+        "title": "Сфера Погоды",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Владыка молний](/entries/core_rulebook/class_feature/dom_weather_power_2) ([Сфера Погоды](/entries/core_rulebook/domain/dom_weather)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "5 - вызов грозы, 6 - сирокко.",
+      "sections": []
+    }
+  ]
+}

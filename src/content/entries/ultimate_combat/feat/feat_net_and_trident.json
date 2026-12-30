@@ -1,0 +1,48 @@
+{
+  "slug": "feat_net_and_trident",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Сеть И Трезубец",
+  "nameEn": "Net And Trident",
+  "parentSlug": "feat_net_adept",
+  "order": 748,
+  "description": "Можете владеть полуторным или одноручным оружием вместе с сетью",
+  "body": "Ваш навык с облегченным оружием позволяет вам использовать его вместе с вашей сетью.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 15, Обращение С Экзотическим Оружием (сеть), Адепт Сети, Парное Оружие."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 15, [Обращение С Экзотическим Оружием](/entries/core_rulebook/feat/feat_exotic_weapon_proficiency) (сеть), [Адепт Сети](/entries/ultimate_combat/feat/feat_net_adept), [Парное Оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете рассматривать сеть как полуторное оружие дальнего боя, а также использовать одноручное или полуторное оружием ближнего боя и при этом наносить дальние атаки своей сетью. Когда вы используете свое одноручное или полуторное оружие ближнего боя для атаки опутанного противника, вы получаете бонус +2 к броскам урона и броскам атаки для подтверждения критического удара.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Сеть - двуручное оружие.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "bl_phoenix_rebirth",
+  "book": "heroes_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Возрождение (Rebirth)",
+  "nameEn": "",
+  "parentSlug": "bl_phoenix",
+  "order": 8519,
+  "description": "",
+  "body": "на 20 уровне полная сила феникса вырывается из вас, если вы погибаете. Когда вы умираете, вы возвращаетесь к жизни через 1 минуту, аналогично истинному воскрешению. Эту способность можно использовать только один раз в 24 часа, и если вас снова убьют в течение этого периода, ваша смерть окончательна.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

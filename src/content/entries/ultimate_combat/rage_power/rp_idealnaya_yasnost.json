@@ -1,0 +1,18 @@
+{
+  "slug": "rp_idealnaya_yasnost",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Идеальная Ясность",
+  "nameEn": "Perfect Clarity",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 21,
+  "description": "",
+  "body": "Используя дар ярости Мгновение Ясности, варвар может бросить дважды, перебрасывая неудачное испытание Воли, чтобы не поверить Иллюзиям, получая лучший результат. Варвар должен иметь дар ярости Мгновение Ясности, прежде чем выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 21,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

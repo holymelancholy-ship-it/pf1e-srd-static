@@ -1,0 +1,14 @@
+{
+  "slug": "svirfneblin_senses",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Восприятие",
+  "nameEn": "Senses",
+  "parentSlug": "svirfneblin",
+  "order": 2,
+  "description": "",
+  "body": "Свирфнеблины обладают ночным зрением 120 футов и сумеречным зрением.",
+  "details": {},
+  "sections": []
+}

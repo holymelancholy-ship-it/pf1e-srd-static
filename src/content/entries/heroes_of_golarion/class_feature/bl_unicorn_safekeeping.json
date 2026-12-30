@@ -1,0 +1,17 @@
+{
+  "slug": "bl_unicorn_safekeeping",
+  "book": "heroes_of_golarion",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Сохранение (Safekeeping)",
+  "nameEn": "",
+  "parentSlug": "bl_unicorn",
+  "order": 8513,
+  "description": "",
+  "body": "на 1 уровне вы можете прикоснуться к существу в качестве основного действия и дать ему +2 (интуитивный) к КБ на 1 раунд. Вы можете применять эту способность 3 + модификатор вашей Харизмы раз в день.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

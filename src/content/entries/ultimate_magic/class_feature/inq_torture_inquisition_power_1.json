@@ -1,0 +1,17 @@
+{
+  "slug": "inq_torture_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Прикосновение Мучителя",
+  "nameEn": "Torturer's Touch",
+  "parentSlug": "inq_torture_inquisition",
+  "order": 8112,
+  "description": "",
+  "body": "Вы можете использовать утомляющее касание в качестве псевдозаклинания. Существа, невосприимчивые к болевым эффектам, невосприимчивы к этому прикосновению. Вы можете использовать эту способность количество раз в день, равное 3 + ваш модификатор Мудрость.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

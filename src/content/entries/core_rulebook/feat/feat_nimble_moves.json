@@ -1,0 +1,34 @@
+{
+  "slug": "feat_nimble_moves",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Легкая поступь",
+  "nameEn": "Nimble Moves",
+  "parentSlug": null,
+  "order": 409,
+  "description": "При движении вы игнорируете до 5 футов пересеченной местности",
+  "body": "Вы легко преодолеваете небольшие препятствия.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Лвк 13"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При перемещении вы каждый раунд преодолеваете 5 футов пересеченной местности, как если бы это была ровная поверхность. Эта черта также позволяет вам делать широкий шаг на пересеченной местности.",
+      "sections": []
+    }
+  ]
+}

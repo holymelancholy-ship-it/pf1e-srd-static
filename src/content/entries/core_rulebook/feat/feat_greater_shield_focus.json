@@ -1,0 +1,34 @@
+{
+  "slug": "feat_greater_shield_focus",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Уверенное владение щитом+",
+  "nameEn": "Greater Shield Focus",
+  "parentSlug": "feat_shield_focus",
+  "order": 861,
+  "description": "+1 к КБ при использовании щита",
+  "body": "Вы хорошо умеете отражать удары щитом.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Уверенное владение щитом, 8 уровень воина"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Уверенное владение щитом](/entries/core_rulebook/feat/feat_shield_focus), [Обращение со щитом](/entries/core_rulebook/feat/feat_shield_proficiency), БМА +1, 8 уровень воина.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Бонус к КБ от любого щита для вас увеличивается на 1. Этот бонус складывается с полученным от черты *Уверенное владение щитом*.",
+      "sections": []
+    }
+  ]
+}

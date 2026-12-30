@@ -1,0 +1,16 @@
+{
+  "slug": "cleric_molitvy",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Молитвы",
+  "nameEn": "Orisons",
+  "parentSlug": "cleric",
+  "order": 26,
+  "description": "",
+  "body": "Каждый день жрец может подготовить некоторое число молитв (заклинаний 0 круга) в соответствии с таблицей «Жрец». Эти заклинания действуют так же, как и любые другие, но они не тратятся при применении, и их можно использовать сколько угодно раз.",
+  "details": {
+    "featureOrder": 6
+  },
+  "sections": []
+}

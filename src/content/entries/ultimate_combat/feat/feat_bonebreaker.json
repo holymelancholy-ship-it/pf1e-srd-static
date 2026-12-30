@@ -1,0 +1,41 @@
+{
+  "slug": "feat_bonebreaker",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Костелом",
+  "nameEn": "Bonebreaker",
+  "parentSlug": "feat_jawbreaker",
+  "order": 375,
+  "description": "Наносите урон Сил или Лвк при использовании Шокирующего Кулака",
+  "body": "Когда ваш противник не может адекватно защищаться, ваши точные безоружные удары ломают кости и рвут ткани мышц.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, Захват+, Мастер Кулачного Боя, Зубодробитель, Шокирующий Кулак, Лечение 9 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Захват+](/entries/core_rulebook/feat/feat_improved_grapple), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Зубодробитель](/entries/ultimate_combat/feat/feat_jawbreaker), [Шокирующий Кулак](/entries/core_rulebook/feat/feat_stunning_fist), Лечение 9 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы делаете успешную атаку *Шокирующим Кулаком* против противника, который захвачен, беспомощен или шокирован, вы можете отказаться от любого другого эффекта *Шокирующего Кулака*, нанося этому противнику урон 1d6 Силе или Ловкости.",
+      "sections": []
+    }
+  ]
+}

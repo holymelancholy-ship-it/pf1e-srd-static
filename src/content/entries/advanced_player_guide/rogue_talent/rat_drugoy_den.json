@@ -1,0 +1,18 @@
+{
+  "slug": "rat_drugoy_den",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Другой День",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9704,
+  "description": "",
+  "body": "Один раз в день, когда здоровье плута будет уменьшено до 0 или меньше единиц здоровья в результате атаки ближнего боя, он может сделать шаг в 5 футов в качестве прерывающего действия. Если движение делает его недоступным для атаки, он не получает урона от атаки. Плут ошеломлен на 1 раунд в свой следующий ход.",
+  "details": {
+    "powerOrder": 4,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

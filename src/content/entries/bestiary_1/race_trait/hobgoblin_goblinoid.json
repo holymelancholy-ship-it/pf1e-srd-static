@@ -1,0 +1,14 @@
+{
+  "slug": "hobgoblin_goblinoid",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Goblinoid",
+  "parentSlug": "hobgoblin",
+  "order": 22,
+  "description": "",
+  "body": "Хобгоблины начинают игру со знанием всеобщего и гоблинского языков. Хобгоблины с высоким значением Интеллекта могут выбрать дополнительные языки из следующего списка: великаний, дварфийский, драконий, дьявольский, орочий.",
+  "details": {},
+  "sections": []
+}

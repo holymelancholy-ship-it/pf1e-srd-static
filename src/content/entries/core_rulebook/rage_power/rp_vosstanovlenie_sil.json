@@ -1,0 +1,18 @@
+{
+  "slug": "rp_vosstanovlenie_sil",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Восстановление сил",
+  "nameEn": "Renewed Vigor",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 10,
+  "description": "",
+  "body": "В качестве основного действия варвар может восстановить себе 1d8 + модификатор Выносливости потерянных ПЗ. За каждые четыре уровня варвара выше 4 он восстанавливает еще +1d8 ПЗ до максимума в 5d8 ПЗ на 20 уровне. Выбрать этот дар ярости варвар может не раньше 4 уровня. Применяется он только раз в день и только когда варвар в ярости.",
+  "details": {
+    "powerOrder": 10,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

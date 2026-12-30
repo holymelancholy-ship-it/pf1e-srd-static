@@ -1,0 +1,17 @@
+{
+  "slug": "monk_chistota_tela",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Чистота тела",
+  "nameEn": "Purity of Body",
+  "parentSlug": "monk",
+  "order": 27,
+  "description": "",
+  "body": "Начиная с 5 уровня монах становится невосприимчивым ко всем болезням, включая магические и сверхъестественные.",
+  "details": {
+    "featureOrder": 14,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

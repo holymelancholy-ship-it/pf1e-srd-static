@@ -1,0 +1,41 @@
+{
+  "slug": "feat_intimidating_gaze",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Пугающий Взгляд",
+  "nameEn": "Intimidating Gaze",
+  "parentSlug": null,
+  "order": 685,
+  "description": "Когда используете Запугивание, бросьте дважды и возьмите лучший результат",
+  "body": "В твоих глазах есть что-то, что пугает людей.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Хар 13+, Классовая черта Непреклонный Взор, Запугивание 5 рангов"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Харизма 13+, Классовая черта Непреклонный Взор, Запугивание 5 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Раз в день, выполняя проверку навыка Запугивания, вы можете бросить два кубика и получить более высокий результат.",
+      "sections": []
+    }
+  ]
+}

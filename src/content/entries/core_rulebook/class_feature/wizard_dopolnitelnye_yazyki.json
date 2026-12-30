@@ -1,0 +1,16 @@
+{
+  "slug": "wizard_dopolnitelnye_yazyki",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Дополнительные языки",
+  "nameEn": "Bonus Languages",
+  "parentSlug": "wizard",
+  "order": 24,
+  "description": "",
+  "body": "Волшебник может заменить любой из дополнительных языков, доступных ему в связи с принадлежностью к народу, на драконий.",
+  "details": {
+    "featureOrder": 3
+  },
+  "sections": []
+}

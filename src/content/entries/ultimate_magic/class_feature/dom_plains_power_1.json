@@ -1,0 +1,17 @@
+{
+  "slug": "dom_plains_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Мигрирующее Стадо",
+  "nameEn": "Description Source",
+  "parentSlug": "dom_plains",
+  "order": 7593,
+  "description": "",
+  "body": "Когда вы призываете зубра, бизона, слона, лошадь, мастодонта, пони или подобное четвероногое растительноядное животное заклинанием призыва, продолжительность заклинания увеличивается на 100% (это не складывается с чертой Длительное Заклинание), скорость быстрого создания увеличивается на 10 футов.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

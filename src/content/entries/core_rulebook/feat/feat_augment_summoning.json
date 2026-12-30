@@ -1,0 +1,34 @@
+{
+  "slug": "feat_augment_summoning",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Усиленный призыв",
+  "nameEn": "Augment Summoning",
+  "parentSlug": null,
+  "order": 887,
+  "description": "Призванные существа получают +4 к Силе и Выносливости",
+  "body": "Призванные вами существа более сильны и крепки.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Любимая школа магии (школа воплощения)"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Любимая школа магии](/entries/core_rulebook/feat/feat_spell_focus) (*воплощение*).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Каждое существо, призванное вами при помощи любого заклинания призывания, получает +4 (усиление) к Силе и Выносливости на все время действия заклинания.",
+      "sections": []
+    }
+  ]
+}

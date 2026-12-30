@@ -1,0 +1,53 @@
+{
+  "slug": "feat_greater_drag",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Волочение++",
+  "nameEn": "Greater Drag",
+  "parentSlug": "feat_improved_drag",
+  "order": 203,
+  "description": "Уволакиваемые вами противники теряют равновесие.",
+  "body": "Уволакиваемые вами противники теряют равновесие.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "veryfnnice",
+        "isMain": true,
+        "alias": "https://vk.com/veryfnnice"
+      },
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Волочение+, Сокрушительный удар, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, [Волочение+](/entries/advanced_player_guide/feat/feat_improved_drag), [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +2 на проверки волочения противников. Этот бонус складывается с бонусом от черты *Волочение+*. Когда вы волочете противника, его перемещение провоцирует внеочередные атаки от всех ваших союзников (но не от вас).",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Существа, которых перемещают волочением, не провоцируют внеочередных атак.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_final_embrace_horror",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Ужас Последнего Объятия",
+  "nameEn": "Final Embrace Horror",
+  "parentSlug": "feat_final_embrace",
+  "order": 875,
+  "description": "Существа, которые получают от вас урон от сжатия, также потрясены",
+  "body": "Ваша сдавливающая атака стала более сильной и смертельной.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 15, Инт 3; нага, змеелюд или существа, которые имеют специальную атаку сдавливание; Последнее Объятие; БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 15, Инт 3; нага, змеелюд или существа, которые имеют специальную атаку сдавливание; [Последнее Объятие](/entries/ultimate_combat/feat/feat_final_embrace); БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Существо, которое получает урон от вашей атаки сдавливанием, также потрясены до начала вашего следующего хода.",
+      "sections": []
+    }
+  ]
+}

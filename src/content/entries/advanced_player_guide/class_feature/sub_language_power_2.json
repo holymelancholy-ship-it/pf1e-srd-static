@@ -1,0 +1,17 @@
+{
+  "slug": "sub_language_power_2",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Руна Сдвига",
+  "nameEn": "Shift Glyph",
+  "parentSlug": "sub_language",
+  "order": 7661,
+  "description": "",
+  "body": "На 6 уровне, быстрым действием, вы можете изменить местоположение одной из ваших взрывных Рун. Руна должна быть в пределах 30 футов. Вы можете поместить взрывную Руну в любой соседний с вами квадрат, включая тот, который занят другим существом.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

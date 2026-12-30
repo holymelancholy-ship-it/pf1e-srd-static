@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_bull_rush",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Таран+",
+  "nameEn": "Improved Bull Rush",
+  "parentSlug": "feat_power_attack",
+  "order": 840,
+  "description": "+2 к попыткам тарана, не провоцируете внеочередных атак",
+  "body": "Вы умеете отталкивать противников.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Сокрушительный удар"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), БМА +1.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы не провоцируете внеочередные атаки, тараня противников. Вы получаете +2 к проверкам маневра тарана и +2 к ЗБМ против чужих попыток таранить вас.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "При попытке тарана вы провоцируете внеочередные атаки.",
+      "sections": []
+    }
+  ]
+}

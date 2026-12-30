@@ -1,0 +1,17 @@
+{
+  "slug": "bard_eruditsiya_barda",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Эрудиция барда",
+  "nameEn": "Bardic Knowledge",
+  "parentSlug": "bard",
+  "order": 21,
+  "description": "",
+  "body": "Бард добавляет половину своего уровня (минимум 1) ко всем проверкам Знаний. Он может совершать проверки даже тех Знаний, которые он не изучал.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

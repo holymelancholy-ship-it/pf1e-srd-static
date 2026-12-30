@@ -1,0 +1,18 @@
+{
+  "slug": "rp_totem_zver_malyy",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Тотемные дары ярости",
+  "title": "Тотем-Зверь, Малый",
+  "nameEn": "Beast Totem, Lesser",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 10,
+  "description": "",
+  "body": "В ярости варвар получает две атаки когтями. Эти атаки считаются основными атаками и совершаются при полном БМА Варвара. Когти наносят 1d6 очков урона (1d4, для небольшого размера) плюс модификатор Силы Варвара.",
+  "details": {
+    "powerOrder": 10,
+    "abilityType": "Su",
+    "powerGroup": "Beast Totem"
+  },
+  "sections": []
+}

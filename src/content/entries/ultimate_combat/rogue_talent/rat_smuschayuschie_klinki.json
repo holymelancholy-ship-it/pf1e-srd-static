@@ -1,0 +1,18 @@
+{
+  "slug": "rat_smuschayuschie_klinki",
+  "book": "ultimate_combat",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Смущающие Клинки*",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9719,
+  "description": "",
+  "body": "Когда плут с этим приемом поражает существо оружием ближнего боя, которое наносит урон атаки исподтишка, его цель не может совершать внеочередные атаки в течение 1d4+1 раундов. Плут должен обладать приемом Замедленная Реакция, прежде чем он сможет выбрать этот прием.",
+  "details": {
+    "powerOrder": 19,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

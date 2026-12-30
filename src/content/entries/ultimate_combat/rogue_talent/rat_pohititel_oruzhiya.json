@@ -1,0 +1,18 @@
+{
+  "slug": "rat_pohititel_oruzhiya",
+  "book": "ultimate_combat",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Похититель Оружия",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9712,
+  "description": "",
+  "body": "Плут с этим приемом может сделать проверку Ловкости Рук вместо проверки боевого маневра при попытке разоружить противника.",
+  "details": {
+    "powerOrder": 12,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

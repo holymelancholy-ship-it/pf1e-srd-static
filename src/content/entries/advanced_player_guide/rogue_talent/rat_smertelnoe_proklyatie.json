@@ -1,0 +1,18 @@
+{
+  "slug": "rat_smertelnoe_proklyatie",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Смертельное Проклятие*",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9717,
+  "description": "",
+  "body": "Всякий раз, когда плут с этим приемом использует прием Сильный Удар Исподтишка, он рассматривает все 1 и 2 на кубике урона Атаки Исподтишка как 3. Для выбора этого приема у плута должен быть прием Сильный Удар Исподтишка.",
+  "details": {
+    "powerOrder": 17,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

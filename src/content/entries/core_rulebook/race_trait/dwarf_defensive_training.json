@@ -1,0 +1,14 @@
+{
+  "slug": "dwarf_defensive_training",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Умение защищаться",
+  "nameEn": "Defensive Training",
+  "parentSlug": "dwarf",
+  "order": 24,
+  "description": "",
+  "body": "Дварфы получают бонус +4 (уклонение) к КБ от атак противников с подтипом «великан».",
+  "details": {},
+  "sections": []
+}

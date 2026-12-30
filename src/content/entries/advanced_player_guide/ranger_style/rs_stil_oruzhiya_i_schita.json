@@ -1,0 +1,16 @@
+{
+  "slug": "rs_stil_oruzhiya_i_schita",
+  "book": "advanced_player_guide",
+  "entityType": "ranger_style",
+  "subtype": "Боевые стили",
+  "title": "Стиль Оружия И Щита",
+  "nameEn": "Weapon and Shield",
+  "parentSlug": "ranger_cherta_boevogo_stilya",
+  "order": 9806,
+  "description": "",
+  "body": "Если рейнджер выбирает стиль оружия и щита, то черты боевого стиля он берет из следующего списка: Удар Щитом+, Уверенное Владение Щитом, Таран Щитом и Парное Оружие. На 6-м уровне он добавляет в список Спасительный Щит и Мастер Щита. На 10-м уровне он добавляет Финишный Удар и Уверенное Владение Щитом+.",
+  "details": {
+    "powerOrder": 6
+  },
+  "sections": []
+}

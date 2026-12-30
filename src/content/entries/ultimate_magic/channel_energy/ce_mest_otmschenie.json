@@ -1,0 +1,18 @@
+{
+  "slug": "ce_mest_otmschenie",
+  "book": "ultimate_magic",
+  "entityType": "channel_energy",
+  "subtype": "Божественная сила",
+  "title": "Месть/Отмщение",
+  "nameEn": "",
+  "parentSlug": "cleric_bozhestvennaya_sila",
+  "order": 7019,
+  "description": "",
+  "body": "Лечение - работает как стандартный канал (не половина). Повреждение - Существа получают штраф канала на броски атаки до конца вашего следующего хода.",
+  "details": {
+    "featureOrder": 19,
+    "healEffect": "работает как стандартный канал (не половина).",
+    "harmEffect": "Существа получают штраф канала на броски атаки до конца вашего следующего хода."
+  },
+  "sections": []
+}

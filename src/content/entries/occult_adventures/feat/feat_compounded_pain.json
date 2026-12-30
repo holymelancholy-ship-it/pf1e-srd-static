@@ -1,0 +1,48 @@
+{
+  "slug": "feat_compounded_pain",
+  "book": "occult_adventures",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Смешанная боль",
+  "nameEn": "Compounded Pain",
+  "parentSlug": null,
+  "order": 771,
+  "description": "Ваш Болезненный взгляд вызывает 2 дополнительных эффекта",
+  "body": "Ваш болезненный взгляд вызывает два дополнительных эффекта.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Андрей Игнатьев",
+        "isMain": true,
+        "alias": "https://vk.com/id236176443"
+      }
+    ],
+    "shortRequirements": "Гипнотизёр 13 уровня, классовая способность Болезненный взгляд"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Гипнотизёр 13 уровня, классовая способность Болезненный взгляд",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете применить эффекты двух умений взгляда к своему болезненному взгляду.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы можете применить эффекты только одного умения взгляда к своему болезненному взгляду.",
+      "sections": []
+    }
+  ]
+}

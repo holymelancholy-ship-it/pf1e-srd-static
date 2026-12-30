@@ -1,0 +1,17 @@
+{
+  "slug": "sub_curse_power_1",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Зловещий Глаз",
+  "nameEn": "Malign Eye",
+  "parentSlug": "sub_curse",
+  "order": 7682,
+  "description": "",
+  "body": "В качестве основного действия вы можете атаковать одну цель в пределах 30 футов Зловещим Глазом, цель получает штраф -2 на все испытания против ваших заклинаний. Эффект длится 1 минуту или пока цель не атакует вас. Вы можете использовать эту силу несколько раз за день, равную 3 + ваш Модификатор Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

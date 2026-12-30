@@ -1,0 +1,41 @@
+{
+  "slug": "feat_locked_will",
+  "book": "the_world_of_vampire_hunter_d",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Заблокированная воля",
+  "nameEn": "Locked Will",
+  "parentSlug": null,
+  "order": 315,
+  "description": "Получите бонус против воздействующих на разум эффектов.",
+  "body": "Как только вы вырветесь из психологических оков, вас практически невозможно снова сковать.",
+  "details": {
+    "featTypes": [
+      "Техника охотника на вампиров"
+    ],
+    "helpers": [
+      {
+        "name": "Виктор Systemdeamon Барсуков",
+        "isMain": true,
+        "alias": "https://vk.com/vist269"
+      }
+    ],
+    "shortRequirements": "Мудрость 14"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Мудрость 14.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +4 бонус к испытаниям против эффектов, воздействующих на разум. В дополнение, после провала испытания против эффекта, воздействующего на разум, вы получаете бонус +10 на испытания против такого же эффекта, воздействующего на разум, в течении следующих 24 часов.",
+      "sections": []
+    }
+  ]
+}

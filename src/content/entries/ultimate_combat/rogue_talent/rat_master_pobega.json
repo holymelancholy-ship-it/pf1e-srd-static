@@ -1,0 +1,18 @@
+{
+  "slug": "rat_master_pobega",
+  "book": "ultimate_combat",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Мастер Побега",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9708,
+  "description": "",
+  "body": "Плут с этим приемом получает бонус +10 ко всем проверкам вождения. Перед тем, как выбрать этот прием, плут должен обладать приемом Артист Побега.",
+  "details": {
+    "powerOrder": 8,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

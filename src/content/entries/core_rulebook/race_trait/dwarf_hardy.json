@@ -1,0 +1,14 @@
+{
+  "slug": "dwarf_hardy",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Крепкий",
+  "nameEn": "Hardy",
+  "parentSlug": "dwarf",
+  "order": 24,
+  "description": "",
+  "body": "Дварфы получают +2 (народ) к испытаниям против ядов, заклинаний и псевдозаклинаний.",
+  "details": {},
+  "sections": []
+}

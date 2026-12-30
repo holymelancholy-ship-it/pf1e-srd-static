@@ -1,0 +1,41 @@
+{
+  "slug": "feat_rebounding_leap",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Прыжок С Отскоком",
+  "nameEn": "Rebounding Leap",
+  "parentSlug": null,
+  "order": 684,
+  "description": "Переоседлайте своего скакуна как быстрое действие с успешной проверкой Акробатики",
+  "body": "Ваш опыт верховой езды и прыжках на лошади позволяет вам быстро и без проблем входить и выходить из седла.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Прыгающее Копье, Акробатика 5 рангов, Верховая езда 11 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Прыгающее Копье, [Акробат](/entries/core_rulebook/feat/feat_acrobatic)ика 5 рангов, Верховая езда 11 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы успешно пройдете проверку Акробатики на прыжок как часть проверки классовой черты Прыгающее Копье, вы можете снова оседлать своего коня как быстрое действие.",
+      "sections": []
+    }
+  ]
+}

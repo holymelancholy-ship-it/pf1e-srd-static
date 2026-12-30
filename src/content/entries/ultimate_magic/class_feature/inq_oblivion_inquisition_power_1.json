@@ -1,0 +1,17 @@
+{
+  "slug": "inq_oblivion_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Жизненный Якорь",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_oblivion_inquisition",
+  "order": 8108,
+  "description": "",
+  "body": "Вы получаете ауру радиусом 10 футов, которая помогает при смерти существам цепляться за жизнь. Внутри этой ауры существо при смерти (включая вас) добавляет свой бонус Мудрости к проверке стабилизации (в дополнение к любым другим модификаторам проверки стабилизации).",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

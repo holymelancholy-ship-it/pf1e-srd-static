@@ -1,0 +1,17 @@
+{
+  "slug": "dom_chaos_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Клинок хаоса",
+  "nameEn": "Chaos Blade",
+  "parentSlug": "dom_chaos",
+  "order": 7587,
+  "description": "",
+  "body": "Начиная с 8 уровня вы способны прикосновением придать оружию свойство бунтарское на количество раундов, равное 1/2 вашего уровня жреца. Вы можете применять эту способность раз в день на 8 уровне плюс еще раз в день за каждые четыре уровня после 8.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

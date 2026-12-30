@@ -1,0 +1,18 @@
+{
+  "slug": "rat_schastlivyy_shans",
+  "book": "core_rulebook",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Счастливый шанс",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9723,
+  "description": "",
+  "body": "Плут, владеющий этим приемом, может раз в раунд провести внеочередную атаку по противнику, которого только что ранил в ближнем бою другой персонаж. Эта атака входит в лимит доступных плуту внеочередных атак в раунд. Даже плут с чертой Боевые рефлексы не может применять эту способность чаще одного раза в раунд.",
+  "details": {
+    "powerOrder": 23,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

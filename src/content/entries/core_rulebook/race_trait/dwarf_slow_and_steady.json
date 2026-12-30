@@ -1,0 +1,14 @@
+{
+  "slug": "dwarf_slow_and_steady",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Медленно, но верно",
+  "nameEn": "Slow and Steady",
+  "parentSlug": "dwarf",
+  "order": 24,
+  "description": "",
+  "body": "Базовая скорость дварфов - 20 футов, но она никогда не снижается из-за доспехов или нагрузки.",
+  "details": {},
+  "sections": []
+}

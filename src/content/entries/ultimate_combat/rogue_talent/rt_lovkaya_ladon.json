@@ -1,0 +1,18 @@
+{
+  "slug": "rt_lovkaya_ladon",
+  "book": "ultimate_combat",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Ловкая Ладонь",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9530,
+  "description": "",
+  "body": "Плут с этим приемом может сделать проверку Ловкости Рук, чтобы спрятать оружие, держа его на виду, даже когда за ним наблюдают.",
+  "details": {
+    "powerOrder": 30,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

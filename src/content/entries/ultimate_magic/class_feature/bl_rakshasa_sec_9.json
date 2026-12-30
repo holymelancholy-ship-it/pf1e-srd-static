@@ -1,0 +1,17 @@
+{
+  "slug": "bl_rakshasa_sec_9",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Иной Облик",
+  "nameEn": "Alter Self",
+  "parentSlug": "bl_rakshasa",
+  "order": 8517,
+  "description": "",
+  "body": "На 15-м уровне вы можете изменить свою форму на форму любого гуманоида. Эта способность действует как иной облик, за исключением того, что вы можете оставаться в выбранной форме столько, сколько захотите.",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

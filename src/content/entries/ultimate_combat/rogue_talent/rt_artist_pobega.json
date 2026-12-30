@@ -1,0 +1,18 @@
+{
+  "slug": "rt_artist_pobega",
+  "book": "ultimate_combat",
+  "entityType": "rogue_talent",
+  "subtype": "Воровские приемы",
+  "title": "Артист Побега",
+  "nameEn": "",
+  "parentSlug": "rogue_vorovskie_priemy",
+  "order": 9501,
+  "description": "",
+  "body": "Плут с этим приемом добавляет Полет, Дрессировка и Верховая езда в свой список классовых навыков и получает бонус +2 на все проверки вождения.",
+  "details": {
+    "powerOrder": 1,
+    "talentTier": "basic",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

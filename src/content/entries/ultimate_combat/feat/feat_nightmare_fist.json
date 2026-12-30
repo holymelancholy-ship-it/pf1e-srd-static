@@ -1,0 +1,41 @@
+{
+  "slug": "feat_nightmare_fist",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Кошмарный Кулак",
+  "nameEn": "Nightmare Fist",
+  "parentSlug": null,
+  "order": 377,
+  "description": "Сражаясь в магической тьме, вы наносите +2 урона",
+  "body": "Вы еще более смертельны в магической тьме.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, Запугивание 1 ранга, умение создавать магическую тьму."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), Запугивание 1 ранга, умение создавать магическую тьму.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Во время сражения в области магической тьмы вы получаете бонус +2 к броскам урона безоружных ударов или бонус +4 против противников, которые потрясены, испуганы или паникуют. Вы также получаете +2 бонус боевого духа на проверки Акробатики и Запугивания.",
+      "sections": []
+    }
+  ]
+}

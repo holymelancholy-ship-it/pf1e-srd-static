@@ -1,0 +1,48 @@
+{
+  "slug": "feat_improved_snap_shot",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Выстрел Навскидку+",
+  "nameEn": "Improved Snap Shot",
+  "parentSlug": "feat_snap_shot",
+  "order": 222,
+  "description": "Вы угрожаете еще 5 футам с помощью Выстрела Навскидку",
+  "body": "Вы можете воспользоваться уязвимостью вашего оппонента с большого расстояния, и не подвергая себя опасности.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 15, Стрельба Вблизи, Быстрый Выстрел, Выстрел Навскидку, Уверенное Владение Оружием, БМА +9."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 15, [Стрельба Вблизи](/entries/core_rulebook/feat/feat_point_blank_shot), [Быстрый Выстрел](/entries/core_rulebook/feat/feat_rapid_shot), [Выстрел Навскидку](/entries/ultimate_combat/feat/feat_snap_shot), [Уверенное Владение Оружием](/entries/core_rulebook/feat/feat_weapon_focus), БМА +9.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы угрожаете дополнительным 5 футам с *Выстрелом Навскидку*.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Проведение дистанционной атаки провоцирует внеочередные атаки.",
+      "sections": []
+    }
+  ]
+}

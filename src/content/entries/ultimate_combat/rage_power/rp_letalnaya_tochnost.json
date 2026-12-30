@@ -1,0 +1,18 @@
+{
+  "slug": "rp_letalnaya_tochnost",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Летальная Точность",
+  "nameEn": "Lethal Accuracy",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 27,
+  "description": "",
+  "body": "При использовании дара ярости Внезапная Точность критический множитель варвара для урона увеличивается на 1 (множитель x2 становится x3, множитель 19-20/x2 становится 19-20/x3, множитель x3 становится x4, а множитель x4 становится x5). Варвар должен обладать даром ярости Внезапная Точность и Смертельная Точность и быть 16-го уровня, прежде чем выбрать этот дар ярости.",
+  "details": {
+    "powerOrder": 27,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

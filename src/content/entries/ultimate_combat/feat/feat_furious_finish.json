@@ -1,0 +1,41 @@
+{
+  "slug": "feat_furious_finish",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Яростный Финиш",
+  "nameEn": "Furious Finish",
+  "parentSlug": null,
+  "order": 954,
+  "description": "Нанесите максимальный урон и закончите свою ярость",
+  "body": "Вы направите всю свою ярость в один мощный удар, чтобы сокрушить врага.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Ярость, Жестокий Удар, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Ярость, [Жестокий Удар](/entries/core_rulebook/feat/feat_vital_strike), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Во время ярости, когда вы используете черту *Жестокий Удар*, вы можете не бросать свои кубики урона и вместо этого нанести урон, равный максимально возможному броску на этих кубиках урона. Если вы это сделаете, ваша ярость немедленно заканчивается, и вы утомлены (даже если вы обычно не утомлены).",
+      "sections": []
+    }
+  ]
+}

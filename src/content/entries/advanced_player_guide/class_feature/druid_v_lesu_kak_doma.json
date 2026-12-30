@@ -1,0 +1,17 @@
+{
+  "slug": "druid_v_lesu_kak_doma",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "В лесу как дома",
+  "nameEn": "Woodland Stride",
+  "parentSlug": "druid",
+  "order": 980,
+  "description": "",
+  "body": "Начиная со 2 уровня друид может без помех двигаться по любому подлеску (включая колючие кустарники, заросли и иную подобную местность) со своей обычной скоростью, не получая урона. Магически созданные или заколдованные заросли и колючки действуют на него по обычным правилам.",
+  "details": {
+    "featureOrder": 10,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

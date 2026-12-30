@@ -1,0 +1,42 @@
+{
+  "slug": "feat_tiring_critical",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Критическое утомление",
+  "nameEn": "Tiring Critical",
+  "parentSlug": "feat_critical_focus",
+  "order": 399,
+  "description": "Ваши критические удары утомляют противников",
+  "body": "От ваших критических ударов противник становится утомленным.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Критическая"
+    ],
+    "shortRequirements": "Критическая точность, БМА +13"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Критическая точность](/entries/core_rulebook/feat/feat_critical_focus), БМА +13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Противник, которому вы нанесли критический удар, становится утомленным. Это не действует на тех, кто уже утомлен или обессилен.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете применить к каждому критическому удару эффекты только одной критической черты, если у вас нет черты *Мастер критических ударов*.",
+      "sections": []
+    }
+  ]
+}

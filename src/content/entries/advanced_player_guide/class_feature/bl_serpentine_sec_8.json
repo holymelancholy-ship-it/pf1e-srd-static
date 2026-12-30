@@ -1,0 +1,17 @@
+{
+  "slug": "bl_serpentine_sec_8",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Змеиная Кожа",
+  "nameEn": "Snakeskin",
+  "parentSlug": "bl_serpentine",
+  "order": 8510,
+  "description": "",
+  "body": "На 9-м уровне вы получаете +1 бонус естественной брони, +2 бонус народа на испытания против яда и +2 бонус на проверки Изворотливости. На 13-м и 17-м уровнях эти бонусы увеличиваются на +1.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

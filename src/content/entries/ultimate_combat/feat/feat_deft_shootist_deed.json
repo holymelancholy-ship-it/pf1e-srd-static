@@ -1,0 +1,41 @@
+{
+  "slug": "feat_deft_shootist_deed",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Подвиг Ловкого Стрелка",
+  "nameEn": "Deft Shootist Deed",
+  "parentSlug": null,
+  "order": 606,
+  "description": "Не провоцируете внеочередные атаки при использовании огнестрельного оружия",
+  "body": "Вы внимательно следите за своим оружием, позволяя избежать атак во время стрельбы и перезарядки огнестрельного оружия.",
+  "details": {
+    "featTypes": [
+      "Черта выдержки"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Выдержка или черта Стрелок-Любитель, Уворот, Подвижность."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Выдержка или черта [Стрелок-Любитель](/entries/ultimate_combat/feat/feat_amateur_gunslinger), [Уворот](/entries/core_rulebook/feat/feat_dodge), [Подвижность](/entries/core_rulebook/feat/feat_mobility).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока у вас есть хотя бы 1 пункт выдержки, вы не провоцируете внеочередные атаки при стрельбе или перезарядке огнестрельного оружия.",
+      "sections": []
+    }
+  ]
+}

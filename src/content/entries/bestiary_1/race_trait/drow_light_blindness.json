@@ -1,0 +1,14 @@
+{
+  "slug": "drow_light_blindness",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Световая слепота",
+  "nameEn": "Light Blindness",
+  "parentSlug": "drow",
+  "order": 15,
+  "description": "",
+  "body": "Кратковременный яркий свет ослепляет дроу на 1 раунд, в последующих раундах на ярком свету дроу становится растерянным до тех пор, пока не покинет ярко освещённую область.",
+  "details": {},
+  "sections": []
+}

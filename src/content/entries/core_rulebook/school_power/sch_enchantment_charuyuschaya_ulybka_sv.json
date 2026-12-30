@@ -1,0 +1,17 @@
+{
+  "slug": "sch_enchantment_charuyuschaya_ulybka_sv",
+  "book": "core_rulebook",
+  "entityType": "school_power",
+  "subtype": "Su",
+  "title": "Чарующая улыбка",
+  "nameEn": "Enchanting Smile",
+  "parentSlug": "sch_enchantment",
+  "order": 6954,
+  "description": "",
+  "body": "Вы получаете бонус +2 (усиление) к Блефу, Дипломатии и Запугиванию. Этот бонус возрастает на 1 за каждые пять ваших уровней волшебника до максимума в +6 на 20 уровне.\n\nКроме того, на 20 уровне любое заклинание школы очарования, против которого вы успешно прошли испытание, отражается в того, кто его сотворил, как при действии отражения заклинаний.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

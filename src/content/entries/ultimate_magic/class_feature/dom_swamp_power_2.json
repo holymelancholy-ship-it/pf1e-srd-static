@@ -1,0 +1,17 @@
+{
+  "slug": "dom_swamp_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Зверолов",
+  "nameEn": "Note from Nethys",
+  "parentSlug": "dom_swamp",
+  "order": 7600,
+  "description": "",
+  "body": "На 6-м уровне вы получаете слепое чувство на 30 футов относительно маскировки и укрытия от тумана, растительности или воды. На 12-м уровне это улучшается до слепого зрения 30 футов по отношению к этим условиям.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

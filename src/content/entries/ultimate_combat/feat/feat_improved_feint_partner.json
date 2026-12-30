@@ -1,0 +1,42 @@
+{
+  "slug": "feat_improved_feint_partner",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Партнерский Финт+",
+  "nameEn": "Improved Feint Partner",
+  "parentSlug": "feat_feint_partner",
+  "order": 591,
+  "description": "Когда союзник успешно совершает финт, вы получаете возможность атаковать противника",
+  "body": "Знание приемов ваших компаньонов позволяет вам еще больше использовать преимущества своих союзников.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта командной работы"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Блеф 1 ранг, Боевые Рефлексы, Партнерский Финт, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Блеф 1 ранг, [Боевые Рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes), [Партнерский Финт](/entries/ultimate_combat/feat/feat_feint_partner), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда союзник, у которого есть эта черта, успешно проводит финт против противника, этот противник провоцирует у вас внеочередную атаку.",
+      "sections": []
+    }
+  ]
+}

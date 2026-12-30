@@ -1,0 +1,16 @@
+{
+  "slug": "fam_compsognathus",
+  "book": "bestiary_2",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Компсогнат",
+  "nameEn": "Compsognathus",
+  "parentSlug": null,
+  "order": 5911,
+  "description": "",
+  "body": "Хозяин получает +4 к проверкам инициативы",
+  "details": {
+    "masterBonus": "Хозяин получает +4 к проверкам инициативы"
+  },
+  "sections": []
+}

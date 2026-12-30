@@ -1,0 +1,41 @@
+{
+  "slug": "feat_greater_eldritch_heritage",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Сверхъестественное Наследие++",
+  "nameEn": "Greater Eldritch Heritage",
+  "parentSlug": "feat_improved_eldritch_heritage",
+  "order": 740,
+  "description": "Получите способность наследия высшего уровня",
+  "body": "Ваш дар наследия достигает своего зенита.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Хар 17, Сверхъестественное Наследие, Сверхъестественное Наследие+, уровень персонажа 17"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Харизма 17, [Сверхъестественное Наследие](/entries/ultimate_magic/feat/feat_eldritch_heritage), [Сверхъестественное Наследие+](/entries/ultimate_magic/feat/feat_improved_eldritch_heritage), уровень персонажа 17.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете дополнительную силу от наследия, которое вы выбрали с чертой *Сверхъестественное Наследие*. Вы получаете дар чародейского наследия 15-го уровня (или ниже), которого у вас еще нет. В целях использования этой силы рассматривайте уровень своего персонажа как свой уровень чародея для всех своих наследий, предоставленных этой чертой, и *Сверхъестественным Наследием* или *Сверхъестественным Наследием+*.",
+      "sections": []
+    }
+  ]
+}

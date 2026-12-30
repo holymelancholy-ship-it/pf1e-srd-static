@@ -1,0 +1,16 @@
+{
+  "slug": "fam_octopus",
+  "book": "advanced_player_guide",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Осьминог",
+  "nameEn": "Octopus",
+  "parentSlug": null,
+  "order": 5920,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Плавания",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Плавания"
+  },
+  "sections": []
+}

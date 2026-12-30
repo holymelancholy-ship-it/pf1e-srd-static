@@ -1,0 +1,17 @@
+{
+  "slug": "ac_improved_evasion",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Уклонение+",
+  "nameEn": "Improved Evasion",
+  "parentSlug": "druid_svyaz_s_prirodoy",
+  "order": 990,
+  "description": "",
+  "body": "Когда верный зверь подвергается воздействию, позволяющему проходить испытание Реакции для уменьшения урона вдвое, то в случае успеха он не получает урона вовсе, а в случае провала - только половину урона.",
+  "details": {
+    "featureOrder": 7,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_tenacious_transmutation",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стойкое Превращение",
+  "nameEn": "Tenacious transmutation",
+  "parentSlug": null,
+  "order": 825,
+  "description": "+2 к СЛ, чтобы развеять ваши превращения",
+  "body": "Ваше мастерство в магии превращения делает ваши заклинания более долговечными.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Любимая Школа Магии (превращение)"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Любимая Школа Магии](/entries/core_rulebook/feat/feat_spell_focus) (*превращение*).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "СЛ проверки уровня заклинателя для рассеивания или удаления ваших превращений увеличивается на 2; даже если заклинание отменено, его эффекты сохраняются в течение 1 дополнительного раунда до рассеивания.",
+      "sections": []
+    }
+  ]
+}

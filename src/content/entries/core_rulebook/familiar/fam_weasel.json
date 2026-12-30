@@ -1,0 +1,16 @@
+{
+  "slug": "fam_weasel",
+  "book": "core_rulebook",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Ласка",
+  "nameEn": "Weasel",
+  "parentSlug": null,
+  "order": 5915,
+  "description": "",
+  "body": "Хозяин получает +2 к испытаниям Реакции",
+  "details": {
+    "masterBonus": "Хозяин получает +2 к испытаниям Реакции"
+  },
+  "sections": []
+}

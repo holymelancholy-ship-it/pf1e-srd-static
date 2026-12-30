@@ -1,0 +1,48 @@
+{
+  "slug": "feat_extra_bombs",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Дополнительные Бомбы",
+  "nameEn": "Extra bombs",
+  "parentSlug": null,
+  "order": 279,
+  "description": "Бросайте две дополнительные бомбы в день",
+  "body": "Вы можете бросать больше бомб в день.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая способность Бомба"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая способность Бомба",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы можете бросать две дополнительные бомбы в день.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Вы можете получить *Дополнительные Бомбы* несколько раз.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "feat_binding_throw",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Сковывающий Бросок",
+  "nameEn": "Binding Throw",
+  "parentSlug": null,
+  "order": 756,
+  "description": "После успешного Броска Ци вы можете попытаться схватиться противника",
+  "body": "Вы можете ударить своего врага и использовать этот удар чтобы внеочередно схватить и удерживать его.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Захват+, Сбивание С Ног+, Мастер Кулачного Боя, Бросок Ци."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Захват+](/entries/core_rulebook/feat/feat_improved_grapple), [Сбивание С Ног+](/entries/core_rulebook/feat/feat_improved_trip), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Бросок Ци](/entries/advanced_player_guide/feat/feat_ki_throw).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "После того, как вы успешно применили черту *Бросок Ци* на противнике, вы можете использовать быстрое действие, чтобы предпринять боевой маневр захват против этого противника.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Боевой маневр захвата является основным действием.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Монах может получить *Сковывающий Бросок* как дополнительную черту, начиная с 14-го уровня.",
+      "sections": []
+    }
+  ]
+}

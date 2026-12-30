@@ -1,0 +1,41 @@
+{
+  "slug": "feat_crane_riposte",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Ответный Удар Журавля",
+  "nameEn": "Crane Riposte",
+  "parentSlug": "feat_crane_wing",
+  "order": 572,
+  "description": "Когда вы избегаете атаки из-за черты Крылья Журавля, вы можете совершить внеочередную атаку",
+  "body": "Вы используете свои защитные способности, чтобы совершать сильные контратаки.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Стиль Журавля, Крылья Журавля, Уворот, Мастер Кулачного Боя, БМА +8 или монах 7-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Стиль Журавля](/entries/ultimate_combat/feat/feat_crane_style), [Крылья Журавля](/entries/ultimate_combat/feat/feat_crane_wing), [Уворот](/entries/core_rulebook/feat/feat_dodge), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), БМА +8 или монах 7-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете только -1 штраф к броскам атаки при уходе в защиту. Всякий раз, когда вы отклоняете атаку противника, используя *Крылья Журавля*, или теряете бонус уклонения от *Крыльев Журавля*, т.к. атака промахнулась по вам на 4 или меньше, вы можете совершить внеочередную атаку против атакующего после того, как атака промахнулась.",
+      "sections": []
+    }
+  ]
+}

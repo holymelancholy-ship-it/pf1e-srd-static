@@ -1,0 +1,41 @@
+{
+  "slug": "feat_vicious_stomp",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Злобный Топот",
+  "nameEn": "Vicious Stomp",
+  "parentSlug": null,
+  "order": 335,
+  "description": "Когда противник падает в состояние распластан, это провоцирует внеочередную атаку от вас",
+  "body": "Вы используете момент, чтобы жестоко ударить врага, когда он падает.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Боевые Рефлексы, Мастер Кулачного Боя."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Боевые Рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда противник падает и распластан рядом с вами, этот противник провоцирует внеочередную атаку от вас. Эта атака должна быть безоружным ударом.",
+      "sections": []
+    }
+  ]
+}

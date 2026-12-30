@@ -1,0 +1,63 @@
+{
+  "slug": "sub_tactics",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Тактики",
+  "nameEn": "Tactics",
+  "parentSlug": "dom_war",
+  "order": 7612,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Анград",
+      "Аркерос",
+      "Ачакек",
+      "Бесмара",
+      "Варг",
+      "Генерал Сусуму",
+      "Горум",
+      "Дескари",
+      "Зелишкар",
+      "Зуриэль",
+      "Идерсий",
+      "Изягна",
+      "Имери",
+      "Иомедэй",
+      "Кощище",
+      "Малакода",
+      "Молох",
+      "Руапсерас",
+      "Смиад",
+      "Тремыр",
+      "Уразра",
+      "Фумеёши",
+      "Чалдира",
+      "Шиггарреб"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_war",
+        "title": "Сфера Войны",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Боевая ярость](/entries/core_rulebook/class_feature/dom_war_power_1) ([Сфера Войны](/entries/core_rulebook/domain/dom_war)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - помощь, 5 - приказ, высший, 8 - потусторонний союзник, высший.",
+      "sections": []
+    }
+  ]
+}

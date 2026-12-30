@@ -1,0 +1,20 @@
+{
+  "slug": "inq_tactics_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Тактики",
+  "nameEn": "Tactics Inquisition",
+  "parentSlug": null,
+  "order": 8111,
+  "description": "Это холодный и тактический ум, который часто побеждает. Правильная, тщательно продуманная жертва может вдохновить союзников на служение вашему делу.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Горум",
+      "Ирори",
+      "Тораг"
+    ]
+  },
+  "sections": []
+}

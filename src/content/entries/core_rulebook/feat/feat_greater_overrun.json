@@ -1,0 +1,41 @@
+{
+  "slug": "feat_greater_overrun",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Вторжение++",
+  "nameEn": "Greater Overrun",
+  "parentSlug": "feat_improved_overrun",
+  "order": 211,
+  "description": "Враги, к которым вы вторгаетесь, провоцируют внеочередные атаки",
+  "body": "Под вашим натиском трудно устоять.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Вторжение+, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Вторжение+‚ [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), БМА +6, Сил 13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете +2 ко всем проверкам вторжения на клетку противника. Этот модификатор складывается с полученным от Вторжения+. Противники, которые оказались распластаны в результате вашего вторжения, также провоцируют внеочередные атаки.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Противники, которые оказались распластаны в результате вашего вторжения, не провоцируют внеочередных атак.",
+      "sections": []
+    }
+  ]
+}

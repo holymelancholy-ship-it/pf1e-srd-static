@@ -1,0 +1,48 @@
+{
+  "slug": "feat_improved_second_chance",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Второй Шанс+",
+  "nameEn": "Improved second chance",
+  "parentSlug": "feat_second_chance",
+  "order": 213,
+  "description": "Получите штраф -5 на последующие атаки, чтобы перебросить атаку, которой промахнулись",
+  "body": "Вы можете превратить пропущенный удар во второй шанс, не жертвуя последующими атаками.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Второй Шанс, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Второй Шанс](/entries/advanced_player_guide/feat/feat_second_chance), БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы перебрасываете неудачную атаку с помощью черты *Второй Шанс*, вы все равно можете сделать остальные атаки, хотя и со штрафом -5 к каждой атаке.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "При использовании *Второго Шанса*, вы должны отказаться от остальных ваших атак в этот ход.",
+      "sections": []
+    }
+  ]
+}

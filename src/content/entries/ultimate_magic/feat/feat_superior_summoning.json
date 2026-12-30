@@ -1,0 +1,41 @@
+{
+  "slug": "feat_superior_summoning",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Превосходное Призывание",
+  "nameEn": "Superior Summoning",
+  "parentSlug": null,
+  "order": 629,
+  "description": "При вызове более одного существа призовите еще одно",
+  "body": "Вы можете призвать больше существ.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Усиленный Призыв, УЗ 3"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Усиленный Призыв](/entries/core_rulebook/feat/feat_augment_summoning), УЗ 3.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Каждый раз, когда вы разыгрываете заклинание призывания, которое вызывает более одного существа, добавляйте еще одно к общему количеству вызванных существ.",
+      "sections": []
+    }
+  ]
+}

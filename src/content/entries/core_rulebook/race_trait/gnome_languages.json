@@ -1,0 +1,14 @@
+{
+  "slug": "gnome_languages",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Языки",
+  "nameEn": "Languages",
+  "parentSlug": "gnome",
+  "order": 23,
+  "description": "",
+  "body": "Гномы начинают игру со знанием всеобщего, гномьего и сильван. Гномы с высоким значением Интеллекта могу выбрать дополнительные языки из следующего списка: великаний, гоблинский, дварфийских, драконий, орочий, эльфийский.",
+  "details": {},
+  "sections": []
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_deadly_finish",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Смертельный Финал",
+  "nameEn": "Deadly Finish",
+  "parentSlug": null,
+  "order": 764,
+  "description": "Поверженные вами враги должны пройти испытание Стойкости или умереть",
+  "body": "Ваши атаки не просто калечат ваших противников - они их прямо убивают.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "БМА +11."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы наносите удар в ближнем бою и уменьшаете здоровье противника до -1 или менее пунктов здоровья, вы можете заставить этого противника преуспеть в испытании Стойкости (СЛ 15 + урон, нанесенный вашей атакой) или умереть.",
+      "sections": []
+    }
+  ]
+}

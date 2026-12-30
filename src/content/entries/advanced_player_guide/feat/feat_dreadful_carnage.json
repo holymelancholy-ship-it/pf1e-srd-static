@@ -1,0 +1,41 @@
+{
+  "slug": "feat_dreadful_carnage",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Ужасная Бойня",
+  "nameEn": "Dreadful carnage",
+  "parentSlug": "feat_furious_focus",
+  "order": 876,
+  "description": "Совершите свободную проверку Запугивания, когда вы сбиваете врага с ног",
+  "body": "Убийство врага деморализует других ваших ближайших противников.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 15, Яростный Фокус, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 15, [Сокрушительный удар](/entries/core_rulebook/feat/feat_power_attack), [Яростный фокус](/entries/advanced_player_guide/feat/feat_furious_focus), БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы уменьшаете ПЗ противника до 0 или меньше очков жизни, вы можете сделать проверку Запугивания, чтобы деморализовать всех врагов в пределах 30 футов в качестве свободного действия. Враги, которые не видят ни вас, ни врага, ПЗ которого вы сократили до 0 или меньше, не затрагиваются.",
+      "sections": []
+    }
+  ]
+}

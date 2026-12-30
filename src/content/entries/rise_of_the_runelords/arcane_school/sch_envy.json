@@ -1,0 +1,32 @@
+{
+  "slug": "sch_envy",
+  "book": "rise_of_the_runelords",
+  "entityType": "arcane_school",
+  "subtype": "Тассилонские",
+  "title": "Школа зависти",
+  "nameEn": "Envy",
+  "parentSlug": null,
+  "order": 6982,
+  "description": "Искусство подавлять любую магию, кроме собственной.",
+  "body": "",
+  "details": {
+    "schoolType": "thassilonian",
+    "schoolTypeName": "Тассилонские"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[преграждение](/entries/core_rulebook/arcane_school/sch_abjuration).",
+      "sections": []
+    },
+    {
+      "id": "isklyuchennye_shkoly",
+      "title": "Исключенные школы",
+      "nameEn": "Opposed Schools",
+      "body": "[разрушение](/entries/core_rulebook/arcane_school/sch_evocation), [некромантия](/entries/core_rulebook/arcane_school/sch_necromancy).",
+      "sections": []
+    }
+  ]
+}

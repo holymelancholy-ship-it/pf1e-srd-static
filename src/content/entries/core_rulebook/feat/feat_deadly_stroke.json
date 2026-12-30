@@ -1,0 +1,34 @@
+{
+  "slug": "feat_deadly_stroke",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Смертоносный взмах",
+  "nameEn": "Deadly Stroke",
+  "parentSlug": "feat_shatter_defenses",
+  "order": 766,
+  "description": "Вы наносите двойной урон и вызываете кровотечение (1 пункт урона Выносливости)",
+  "body": "Вы умеете приносить смерть одним точным ударом.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Неожиданный выпад, Неожиданный выпад, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Демонстрация силы](/entries/core_rulebook/feat/feat_dazzling_display), [Неожиданный выпад](/entries/core_rulebook/feat/feat_shatter_defenses), [Уверенное владение оружием](/entries/core_rulebook/feat/feat_weapon_focus), [Уверенное владение оружием+](/entries/core_rulebook/feat/feat_greater_weapon_focus), Обращение с (выбранным) оружием, БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве основного действия вы атакуете любого противника, которого застали врасплох или который пребывает в шоке, оружием, для которого уже взяли черту *Уверенное владение оружием+*.\nЕсли вы попадаете, то наносите двойной урон по сравнению с обычным, а также у вашей жертвы открывается кровотечение (1 урон Выносливости в начале каждого его хода). Этот дополнительный урон и урон от кровотечения не умножаются при критическом ударе.",
+      "sections": []
+    }
+  ]
+}

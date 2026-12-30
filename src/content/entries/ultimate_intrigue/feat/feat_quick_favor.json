@@ -1,0 +1,48 @@
+{
+  "slug": "feat_quick_favor",
+  "book": "ultimate_intrigue",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Быстрая услуга",
+  "nameEn": "Quick Favor",
+  "parentSlug": null,
+  "order": 166,
+  "description": "Быстро соберите информацию 1 раз в день.",
+  "body": "Вы можете быстро воспользоваться своим обаянием.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Денис TaRs_WoLk Вишневский",
+        "isMain": true,
+        "alias": "https://vk.com/tars_wolk"
+      }
+    ],
+    "shortRequirements": "Убедительность"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Убедительность](/entries/core_rulebook/feat/feat_persuasive).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Один раз в день вы можете уменьшить время, необходимое на проверку Дипломатии для сбора информации, до 4d10 минут, когда используете Дипломатию для повторного сбора информации сразу после того, как ранее уже делали это (независимо от того, была ли предыдущая проверка успешной).",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вы должны потратить 1d4 часа, чтобы собрать информацию с помощью Дипломатии.",
+      "sections": []
+    }
+  ]
+}

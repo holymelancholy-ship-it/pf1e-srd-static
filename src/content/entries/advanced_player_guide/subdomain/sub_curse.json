@@ -1,0 +1,45 @@
+{
+  "slug": "sub_curse",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Проклятий",
+  "nameEn": "Curse",
+  "parentSlug": "dom_luck",
+  "order": 7682,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Андирифку",
+      "Граффиакан",
+      "Дезна",
+      "Калистрия",
+      "Лао Шу По",
+      "Магд"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_luck",
+        "title": "Сфера Удачи",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Толика удачи](/entries/core_rulebook/class_feature/dom_luck_power_1) ([Сфера Удачи](/entries/core_rulebook/domain/dom_luck)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - отповедь, 3 - проклятие, 6 - грозные очи.",
+      "sections": []
+    }
+  ]
+}

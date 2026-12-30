@@ -1,0 +1,41 @@
+{
+  "slug": "feat_spellbreaker",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Разрушитель заклинаний",
+  "nameEn": "Spellbreaker",
+  "parentSlug": "feat_disruptive",
+  "order": 706,
+  "description": "Заклинатели рядом с вами провоцируют внеочередные атаки",
+  "body": "Вы получаете возможность провести внеочередную атаку по заклинателю на контролируемой вами клетке, если он не справляется с оборонительным сотворением.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Помеха для заклинаний, 10 уровень воина"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Помеха для заклинаний](/entries/core_rulebook/feat/feat_disruptive), 10 уровень воина.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Враг в вашей зоне досягаемости, не справившийся с оборонительным сотворением заклинания, провоцирует вашу внеочередную атаку.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Те, кто не справился с оборонительным сотворением заклинания, не провоцирует внеочередных атак.",
+      "sections": []
+    }
+  ]
+}

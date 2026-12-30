@@ -1,0 +1,14 @@
+{
+  "slug": "half_elf_multitalented",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Разносторонний",
+  "nameEn": "Multitalented",
+  "parentSlug": "half_elf",
+  "order": 28,
+  "description": "",
+  "body": "Полуэльфы выбирают два предпочитаемых класса на 1 уровне и получают 1 пункт навыков или 1 пункт здоровья каждый раз, когда берут уровень в одном из этих классов.",
+  "details": {},
+  "sections": []
+}

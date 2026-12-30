@@ -1,0 +1,32 @@
+{
+  "slug": "sch_undead",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа нежити",
+  "nameEn": "Undead",
+  "parentSlug": null,
+  "order": 6979,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Некромантия](/entries/core_rulebook/arcane_school/sch_necromancy).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemaya_sposobnost",
+      "title": "Заменяемая способность",
+      "nameEn": "Replacement Power",
+      "body": "Следующая способность школы заменяет [Могильное Прикосновение](/entries/core_rulebook/school_power/sch_necromancy_mogilnoe_prikosnovenie_ps) способности школы Некромантия.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_deathless_zealot",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Бессмертный Фанатик",
+  "nameEn": "Deathless Zealot",
+  "parentSlug": "feat_deathless_master",
+  "order": 129,
+  "description": "Противники должны перебросить подтверждение критических атак",
+  "body": "Только самые серьезные раны могут остановить тебя.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Вын 17, орк или полуорк, Бессмертный Посвященный, Бессмертный Мастер, Крепкий Орешек, Двужильный, Железношкурый, БМА +12."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, Вын 17, орк или полуорк, [Бессмертный Посвященный](/entries/ultimate_combat/feat/feat_deathless_initiate), [Бессмертный Мастер](/entries/ultimate_combat/feat/feat_deathless_master), [Крепкий Орешек](/entries/core_rulebook/feat/feat_diehard), [Двужильный](/entries/core_rulebook/feat/feat_endurance), [Железношкурый](/entries/advanced_player_guide/feat/feat_ironhide), БМА +12.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда существо делает бросок, чтобы подтвердить критический удар по вам, оно должно бросить дважды и получить самый низкий результат.",
+      "sections": []
+    }
+  ]
+}

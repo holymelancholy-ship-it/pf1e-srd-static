@@ -1,0 +1,18 @@
+{
+  "slug": "rp_yarostnyy_natisk",
+  "book": "advanced_player_guide",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Яростный Натиск",
+  "nameEn": "Ferocious Trample",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 85,
+  "description": "",
+  "body": "Во время ярости варвар наносит урон, равный его бонусу Силы, всякий раз, когда он преуспевает в боевом маневре Вторжение.",
+  "details": {
+    "powerOrder": 85,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

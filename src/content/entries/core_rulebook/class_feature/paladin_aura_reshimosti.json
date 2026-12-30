@@ -1,0 +1,17 @@
+{
+  "slug": "paladin_aura_reshimosti",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Аура решимости",
+  "nameEn": "Aura of Resolve",
+  "parentSlug": "paladin",
+  "order": 28,
+  "description": "",
+  "body": "Начиная с 8 уровня паладин становится неуязвимым к заклинаниям и псевдозаклинаниям обольщения.\n\nКаждый союзник в радиусе 10 футов от него получает +4 (боевой дух) к испытаниям против обольщения. Эта способность действует, только пока паладин жив и в сознании.",
+  "details": {
+    "featureOrder": 13,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

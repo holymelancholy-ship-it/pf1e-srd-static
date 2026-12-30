@@ -1,0 +1,17 @@
+{
+  "slug": "monk_bystroe_peremeschenie",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Быстрое перемещение",
+  "nameEn": "Fast Movement",
+  "parentSlug": "monk",
+  "order": 27,
+  "description": "",
+  "body": "Начиная с 3 уровня базовая скорость монаха увеличивается, как показано в таблице «Монах». Это увеличение является бонусом (усиление). Если монах тяжело или средне нагружен либо облачен в доспехи, этот бонус не действует.",
+  "details": {
+    "featureOrder": 8,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

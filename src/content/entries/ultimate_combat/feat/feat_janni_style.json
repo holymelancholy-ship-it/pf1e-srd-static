@@ -1,0 +1,42 @@
+{
+  "slug": "feat_janni_style",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стиль Джанна",
+  "nameEn": "Janni Style",
+  "parentSlug": null,
+  "order": 804,
+  "description": "Получите только -1 штраф к КБ при атаке с разбега, фланкирующие противники получают только +1 бонус атаки против вас",
+  "body": "Ваша крутящаяся боевая техника делает вас трудной мишенью.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта стиля"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мастер Кулачного Боя, Акробатика 3 ранга, Исполнение (танец) 3 ранга."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), Акробатика 3 ранга, Исполнение (танец) 3 ранга.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании этого стиля вы получаете только штраф -1 к КБ за атаку с разбега. Кроме того, оппоненты, которые, взяли вас в тиски, получают только +1 бонус на броски атаки против вас.",
+      "sections": []
+    }
+  ]
+}

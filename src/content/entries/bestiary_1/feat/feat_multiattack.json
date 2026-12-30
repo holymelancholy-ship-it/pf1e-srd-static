@@ -1,0 +1,41 @@
+{
+  "slug": "feat_multiattack",
+  "book": "bestiary_1",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Мультиатака",
+  "nameEn": "Multiattack",
+  "parentSlug": null,
+  "order": 493,
+  "description": "Существо хорошо умеет сражаться естественным оружием.",
+  "body": "Существо хорошо умеет сражаться естественным оружием.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Три и более естественных атаки."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Три и более естественных атаки.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вспомогательные атаки естественным оружием получают штраф -2.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Вспомогательные атаки естественным оружием получают штраф -5.",
+      "sections": []
+    }
+  ]
+}

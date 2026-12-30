@@ -1,0 +1,14 @@
+{
+  "slug": "dwarf_hatred",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Ненависть",
+  "nameEn": "Hatred",
+  "parentSlug": "dwarf",
+  "order": 24,
+  "description": "",
+  "body": "Дварфы получают +1 (народ) к атакам по гуманоидам с подтипами «орк» или «гоблиноид», так как обучены сражаться против своих кровных врагов.",
+  "details": {},
+  "sections": []
+}

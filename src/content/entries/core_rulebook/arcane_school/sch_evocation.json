@@ -1,0 +1,17 @@
+{
+  "slug": "sch_evocation",
+  "book": "core_rulebook",
+  "entityType": "arcane_school",
+  "subtype": "Стандартные",
+  "title": "Школа разрушения",
+  "nameEn": "Evocation",
+  "parentSlug": null,
+  "order": 6958,
+  "description": "Специалисты по разрушению работают с чистой магией и с пугающей легкостью могут использовать ее как для созидания, так и для уничтожения.",
+  "body": "",
+  "details": {
+    "schoolType": "standart",
+    "schoolTypeName": "Стандартные"
+  },
+  "sections": []
+}

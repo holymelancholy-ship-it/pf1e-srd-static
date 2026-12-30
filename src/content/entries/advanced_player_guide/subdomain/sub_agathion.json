@@ -1,0 +1,62 @@
+{
+  "slug": "sub_agathion",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Агатионов",
+  "nameEn": "Agathion",
+  "parentSlug": "dom_good",
+  "order": 7614,
+  "description": "",
+  "body": "Агатионы - раса нейтральных добрых потусторонних существ.",
+  "details": {
+    "gods": [
+      "Аршей",
+      "Бенорус",
+      "Бхарнарол",
+      "Даленидра",
+      "Джайдз",
+      "Ирез",
+      "Йлиманча",
+      "Корада",
+      "Кургесс",
+      "Литертида",
+      "Лоррис",
+      "Ондиссо",
+      "Роудрош",
+      "Саренрэй",
+      "Серамайдиэль",
+      "Трудд",
+      "Ускиерия",
+      "Халкамора",
+      "Ци Чжун",
+      "Чалдира",
+      "Шей",
+      "Шелин",
+      "Эритрис"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_good",
+        "title": "Сфера Добра",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Священное копье](/entries/core_rulebook/class_feature/dom_good_power_2) ([Сфера Добра](/entries/core_rulebook/domain/dom_good)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - щит веры, 3 - полиглот, 6 - потусторонний союзник (только <a href=\"/bestiary/beast/agathion\" class=\"link\">агатионы</a>).",
+      "sections": []
+    }
+  ]
+}

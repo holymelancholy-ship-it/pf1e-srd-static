@@ -1,0 +1,18 @@
+{
+  "slug": "rat_effektnyy_lovets",
+  "book": "advanced_player_guide",
+  "entityType": "rogue_talent",
+  "subtype": "Продвинутые приемы",
+  "title": "Эффектный Ловец",
+  "nameEn": "",
+  "parentSlug": "rogue_prodvinutye_priemy",
+  "order": 9729,
+  "description": "",
+  "body": "Когда плут с этим приемом строит механическую ловушку, он платит только 75% от обычной стоимости.",
+  "details": {
+    "powerOrder": 29,
+    "talentTier": "advanced",
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

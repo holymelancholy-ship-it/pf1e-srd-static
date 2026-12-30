@@ -1,0 +1,17 @@
+{
+  "slug": "barbarian_sokrushitelnaya_yarost",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Сокрушительная ярость",
+  "nameEn": "Mighty Rage",
+  "parentSlug": "barbarian",
+  "order": 22,
+  "description": "",
+  "body": "Начиная с 20 уровня варвар, впадая в ярость, получает бонус +8 (боевой дух) к Силе и Выносливости, и +4 (боевой дух) к испытаниям Воли. Эти числа заменяют прежние соответствующие модификаторы.",
+  "details": {
+    "featureOrder": 12,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

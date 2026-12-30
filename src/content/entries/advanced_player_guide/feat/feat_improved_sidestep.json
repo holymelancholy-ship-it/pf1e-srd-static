@@ -1,0 +1,48 @@
+{
+  "slug": "feat_improved_sidestep",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Шаг В Сторону+",
+  "nameEn": "Improved sidestep",
+  "parentSlug": "feat_sidestep",
+  "order": 915,
+  "description": "Шаг В Сторону с возможностью сделать 5-футовый шаг в следующем ходе",
+  "body": "Вы способны обходить рукопашные атаки противника, не ставя под угрозу свою Подвижность.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 15, Шаг В Сторону"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 15, [Уворот](/entries/core_rulebook/feat/feat_dodge), [Подвижность](/entries/core_rulebook/feat/feat_mobility), [Шаг В Сторону](/entries/advanced_player_guide/feat/feat_sidestep).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "После обхода пропущенной атаки противника с помощью *Шага В Сторону* вы все равно можете сделать 5 футовый шаг во время вашего следующего хода, или вы можете перейти на полную скорость, если вы предпримете какое-либо действие, чтобы двигаться во время вашего следующего хода.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Если вы используете *Шаг В Сторону*, вы не сможете сделать 5-футовый шаг во время следующего хода.",
+      "sections": []
+    }
+  ]
+}

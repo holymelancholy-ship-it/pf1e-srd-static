@@ -1,0 +1,41 @@
+{
+  "slug": "feat_improved_feint",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Финт+",
+  "nameEn": "Improved Feint",
+  "parentSlug": "feat_combat_expertise",
+  "order": 898,
+  "description": "Финт как сопутствующее действие",
+  "body": "Вы умеете сбивать противника с толку.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Защитная стойка"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В качестве сопутствующего действия вы можете совершать проверки Блефа для исполнения финта.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Для финта требуется основное действие.",
+      "sections": []
+    }
+  ]
+}

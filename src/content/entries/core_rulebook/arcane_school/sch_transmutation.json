@@ -1,0 +1,17 @@
+{
+  "slug": "sch_transmutation",
+  "book": "core_rulebook",
+  "entityType": "arcane_school",
+  "subtype": "Стандартные",
+  "title": "Школа превращения",
+  "nameEn": "Transmutation",
+  "parentSlug": null,
+  "order": 6955,
+  "description": "Специалисты по превращениям меняют своей магией мир.",
+  "body": "",
+  "details": {
+    "schoolType": "standart",
+    "schoolTypeName": "Стандартные"
+  },
+  "sections": []
+}

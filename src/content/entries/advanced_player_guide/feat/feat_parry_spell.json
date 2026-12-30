@@ -1,0 +1,41 @@
+{
+  "slug": "feat_parry_spell",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Отраженное Заклинание",
+  "nameEn": "Parry spell",
+  "parentSlug": null,
+  "order": 575,
+  "description": "Отражайте обратно в заклинателя заклинание, против которого успешно применили контрзаклинание",
+  "body": "Вы можете бросить вражеское заклинание обратно в заклинателя.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "15 пунктов в навыке Колдовство, Мастер Контрзаклинаний"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "15 пунктов в навыке Колдовство, [Мастер Контрзаклинаний](/entries/core_rulebook/feat/feat_improved_counterspell).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Всякий раз, когда вы успешно противостоите заклинанию, оно возвращается обратно к заклинателю. Это работает точно так же, как *отражение заклинаний*.",
+      "sections": []
+    }
+  ]
+}

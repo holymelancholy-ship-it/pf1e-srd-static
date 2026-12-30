@@ -1,0 +1,17 @@
+{
+  "slug": "sub_ferocity_power_1",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Свирепый удар",
+  "nameEn": "Ferocious Strike",
+  "parentSlug": "sub_ferocity",
+  "order": 7664,
+  "description": "",
+  "body": "Всякий раз, когда вы проводите ближнюю атаку, вы можете обозначить эту атаку как свирепый удар. Если атака попадает, она наносит дополнительный урон, равный 1/2 вашего уровня жреца (минимум +1). Вы можете использовать эту способность количество раз в день, равное 3 + ваш модификатор Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

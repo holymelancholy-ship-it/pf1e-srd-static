@@ -1,0 +1,14 @@
+{
+  "slug": "duergar_duergar_immunities",
+  "book": "bestiary_1",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Невосприимчивость двергаров",
+  "nameEn": "Duergar Immunities",
+  "parentSlug": "duergar",
+  "order": 14,
+  "description": "",
+  "body": "Двергары невосприимчивы к параличу, фантазмам и ядам. Они получают +2 (народ) к испытаниям против заклинаний и псевдозаклинаний.",
+  "details": {},
+  "sections": []
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "sch_controller",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа контроля",
+  "nameEn": "Controller",
+  "parentSlug": null,
+  "order": 6966,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Очарование](/entries/core_rulebook/arcane_school/sch_enchantment).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют [Чарующая Улыбка](/entries/core_rulebook/school_power/sch_enchantment_charuyuschaya_ulybka_sv) и [Аура Отчаяния](/entries/core_rulebook/school_power/sch_enchantment_aura_otchayaniya_sv) способности школы Очарование.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "bl_draconic_sec_9",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Крылья",
+  "nameEn": "Wings",
+  "parentSlug": "bl_draconic",
+  "order": 8506,
+  "description": "",
+  "body": "На 15 уровне у вас на спине вырастают кожистые драконьи крылья (основное действие), дающие вам скорость полета 60 футов и среднюю маневренность. Вы можете убирать эти крылья (свободное действие).",
+  "details": {
+    "featureOrder": 4,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

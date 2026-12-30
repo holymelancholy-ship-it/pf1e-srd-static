@@ -1,0 +1,41 @@
+{
+  "slug": "feat_uncanny_alertness",
+  "book": "ultimate_magic",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Невероятная Бдительность",
+  "nameEn": "Uncanny Alertness",
+  "parentSlug": null,
+  "order": 509,
+  "description": "+1 на проверки Внимания и Проницательности и +2 бонус на испытания против эффектов сна и обольщения",
+  "body": "Ваше исследование тайны и природы реальности дало вам обостренные чувства.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Бдительность"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Бдительность](/entries/core_rulebook/feat/feat_alertness).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Эта черта дает вам дополнительный бонус +1 на проверки Внимания и Проницательности, и вы получаете +2 бонус на испытания против эффектов сна и обольщения.",
+      "sections": []
+    }
+  ]
+}

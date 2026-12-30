@@ -1,0 +1,34 @@
+{
+  "slug": "feat_two_weapon_rend",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Двойной удар",
+  "nameEn": "Two Weapon Rend",
+  "parentSlug": "feat_double_slice",
+  "order": 252,
+  "description": "Вы наносите дополнительный урон, если успешны две атаки сразу",
+  "body": "Совершив одновременно две успешные атаки, вы наносите особо серьезные ранения.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Сила двух рук, Парное оружие+, БМА +11"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 17, Сила двух рук, [Парное оружие](/entries/core_rulebook/feat/feat_two_weapon_fighting), [Парное оружие+](/entries/core_rulebook/feat/feat_improved_two_weapon_fighting)‚ БМА +11.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы разом попадаете по противнику оружием и в ведущей, и в неведущей руке, то наносите дополнительные 1d10 урона плюс ваш модификатор Силы х 1,5. Вы можете наносить этот дополнительный урон только один раз за раунд.",
+      "sections": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "dom_healing_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Благословение целителя",
+  "nameEn": "Healer's Blessing",
+  "parentSlug": "dom_healing",
+  "order": 7527,
+  "description": "",
+  "body": "Начиная с 6 уровня все ваши заклинания исцеления ранений являются мощными, что увеличивает восстанавливаемые ими ПЗ на 50%. Это не влияет на урон, наносимый заклинаниями исцеления нежити, и не складывается с эффектами черты Мощное заклинание.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

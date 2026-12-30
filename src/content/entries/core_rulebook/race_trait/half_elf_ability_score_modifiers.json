@@ -1,0 +1,14 @@
+{
+  "slug": "half_elf_ability_score_modifiers",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "+2 к значению одной характеристики",
+  "nameEn": "+2 to One Ability Score",
+  "parentSlug": "half_elf",
+  "order": 28,
+  "description": "",
+  "body": "Персонаж-полуэльф получает +2 к одной характеристике по выбору игрока, что отражает разностороннюю природу этого народа.",
+  "details": {},
+  "sections": []
+}

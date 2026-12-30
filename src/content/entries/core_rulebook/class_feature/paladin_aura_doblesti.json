@@ -1,0 +1,17 @@
+{
+  "slug": "paladin_aura_doblesti",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Аура доблести",
+  "nameEn": "Aura of Courage",
+  "parentSlug": "paladin",
+  "order": 28,
+  "description": "",
+  "body": "На 3 уровне паладин становится невосприимчивым к ужасу, магическому и обычному. Все союзники в радиусе 10 футов от него получают бонус +4 (боевой дух) к испытаниям против ужаса. Эта способность действует, только пока паладин жив и в сознании.",
+  "details": {
+    "featureOrder": 7,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

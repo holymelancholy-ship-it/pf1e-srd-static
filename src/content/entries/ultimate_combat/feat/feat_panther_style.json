@@ -1,0 +1,42 @@
+{
+  "slug": "feat_panther_style",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Стиль Пантеры",
+  "nameEn": "Panther Style",
+  "parentSlug": null,
+  "order": 814,
+  "description": "Принимайте ответные меры против противников, которые атакуют вас внеочередной атакой",
+  "body": "Вы можете отвечать на удары врагов, которые атакуют вас, когда вы двигаетесь.",
+  "details": {
+    "featTypes": [
+      "Боевая",
+      "Черта стиля"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мдр 13, Боевые Рефлексы, Мастер Кулачного Боя."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Мдр 13, [Боевые Рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании этого стиля, когда противник совершает внеочередную атаку против вас при перемещении через контролируемые им клетки, вы можете провести быстрое действие, чтобы нанести ответный удар без оружия против этого противника. Ваша атака происходит после срабатывания внеочередной атаки противника.",
+      "sections": []
+    }
+  ]
+}

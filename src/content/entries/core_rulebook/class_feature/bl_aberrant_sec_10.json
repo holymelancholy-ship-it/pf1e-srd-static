@@ -1,0 +1,17 @@
+{
+  "slug": "bl_aberrant_sec_10",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Неестественное тело",
+  "nameEn": "Aberrant Form",
+  "parentSlug": "bl_aberrant",
+  "order": 8525,
+  "description": "",
+  "body": "На 20 уровне строение вашего тела неестественно преображается. Теперь вы невосприимчивы к критическим ударам и атакам исподтишка. Кроме того, у вас появляется слепозрение (60 футов) и снижение урона 5/-.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

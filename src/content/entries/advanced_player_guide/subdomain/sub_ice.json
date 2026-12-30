@@ -1,0 +1,47 @@
+{
+  "slug": "sub_ice",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Льда",
+  "nameEn": "Ice",
+  "parentSlug": "dom_water",
+  "order": 7605,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Кощище",
+      "Оргеш",
+      "Ситхуд",
+      "Толк",
+      "Тремыр",
+      "Фаразма",
+      "Харон",
+      "Ямацуми"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_water",
+        "title": "Сфера Воды",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Устойчивость к холоду](/entries/core_rulebook/class_feature/dom_water_power_2) ([Сфера Воды](/entries/core_rulebook/domain/dom_water)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "7 - морозный шар, 9 - морозный луч.",
+      "sections": []
+    }
+  ]
+}

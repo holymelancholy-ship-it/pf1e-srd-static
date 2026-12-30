@@ -1,0 +1,49 @@
+{
+  "slug": "sub_restoration",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Восстановления",
+  "nameEn": "Restoration",
+  "parentSlug": "dom_healing",
+  "order": 7629,
+  "description": "",
+  "body": "",
+  "details": {
+    "gods": [
+      "Болка",
+      "Даленидра",
+      "Джиравиддайн",
+      "Иммонхиэль",
+      "Ирори",
+      "Литертида",
+      "Мариши",
+      "Рейменда",
+      "Саренрэй",
+      "Ци Чжун"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_healing",
+        "title": "Сфера Лечения",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Отринуть смерть](/entries/core_rulebook/class_feature/dom_healing_power_1) ([Сфера Лечения](/entries/core_rulebook/domain/dom_healing)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "2 - исцеление от болезней, 4 - нейтрализация яда, 5 - разрушение чар.",
+      "sections": []
+    }
+  ]
+}

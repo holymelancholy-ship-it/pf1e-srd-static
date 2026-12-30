@@ -1,0 +1,18 @@
+{
+  "slug": "rp_zverinyy_verholaz",
+  "book": "ultimate_combat",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Звериный Верхолаз",
+  "nameEn": "Bestial Climber",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 16,
+  "description": "",
+  "body": "Во время ярости варвар получает естественную скорость лазания, равную его скорости передвижения по земле. Варвар должен иметь дар ярости Бешеный Верхолаз и быть как минимум 6-го уровня, прежде чем выбирать этот дар ярости.",
+  "details": {
+    "powerOrder": 16,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

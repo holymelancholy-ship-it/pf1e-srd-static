@@ -1,0 +1,17 @@
+{
+  "slug": "inq_order_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Мантия против Хаоса",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_order_inquisition",
+  "order": 8109,
+  "description": "",
+  "body": "Вы можете использовать защиту от хаоса на себе или на другом существе в качестве псевдозаклинания. Вы можете использовать эту способность количество минут в день, равное вашему уровню инквизитора (минимум 1). Эта продолжительность не должна быть последовательной, но она должна использоваться с шагом в 1 минуту.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

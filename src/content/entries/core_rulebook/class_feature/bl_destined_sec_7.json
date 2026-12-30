@@ -1,0 +1,17 @@
+{
+  "slug": "bl_destined_sec_7",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Хранимый судьбой",
+  "nameEn": "Fated",
+  "parentSlug": "bl_destined",
+  "order": 8530,
+  "description": "",
+  "body": "Начиная с 3 уровня вы получаете бонус +1 (удача) ко всем испытаниям, а также к КБ в предбоевом раунде и от всех атак, о которых вы еще не знаете. На 7 уровне и каждые четыре уровня спустя этот модификатор увеличивается на 1, до максимума в +5 на 19.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

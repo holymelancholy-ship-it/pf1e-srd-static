@@ -1,0 +1,41 @@
+{
+  "slug": "feat_spell_bane",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Магия Отповеди",
+  "nameEn": "Spell Bane",
+  "parentSlug": null,
+  "order": 429,
+  "description": "СЛ ваших заклинаний увеличивается на 2, когда действует Отповедь",
+  "body": "Пока ваше оружие убийцы активно, существам, на которых действует ваша отповедь, становится труднее противостоять вашим заклинаниям.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Классовая черта Отповедь."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая черта Отповедь.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В то время как ваша классовая черта Отповедь влияет на тип существа, СЛ проверок для защиты от ваших заклинаний увеличивается на +2 для существ этого типа.",
+      "sections": []
+    }
+  ]
+}

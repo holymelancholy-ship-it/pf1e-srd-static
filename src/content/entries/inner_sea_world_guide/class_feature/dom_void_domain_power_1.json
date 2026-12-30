@@ -1,0 +1,17 @@
+{
+  "slug": "dom_void_domain_power_1",
+  "book": "inner_sea_world_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Защита разума",
+  "nameEn": "Description Source",
+  "parentSlug": "dom_void_domain",
+  "order": 7619,
+  "description": "",
+  "body": "Вы получаете бонус +2 (интуитивный) к испытаниям против всех эффектов, воздействующих на разум.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

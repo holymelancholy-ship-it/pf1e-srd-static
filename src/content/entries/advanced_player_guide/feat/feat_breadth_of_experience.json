@@ -1,0 +1,41 @@
+{
+  "slug": "feat_breadth_of_experience",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Широта Опыта",
+  "nameEn": "Breadth of experience",
+  "parentSlug": null,
+  "order": 919,
+  "description": "+2 бонус на все проверки Знания и Профессии",
+  "body": "Хотя вы еще молоды для своего вида, у вас есть знания и обучение на протяжении всей жизни.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Дварф, эльф или гном; 100+ лет"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Дварф, эльф или гном; 100+ лет.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +2 на все проверки Знаний и Профессий, а также можете делать проверки с этими навыками без подготовки.",
+      "sections": []
+    }
+  ]
+}

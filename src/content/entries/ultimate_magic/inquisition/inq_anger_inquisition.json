@@ -1,0 +1,19 @@
+{
+  "slug": "inq_anger_inquisition",
+  "book": "ultimate_magic",
+  "entityType": "inquisition",
+  "subtype": "Инквизиции",
+  "title": "Инквизиция Гнева",
+  "nameEn": "Anger Inquisition",
+  "parentSlug": null,
+  "order": 8099,
+  "description": "Священная (или нечестивая) ярость, предоставляемое вашим божеством-покровителем, гарантирует, что когда вы сражаетесь, битва заканчивается победой Крови.",
+  "body": "",
+  "details": {
+    "gods": [
+      "Горум",
+      "Ровагуг"
+    ]
+  },
+  "sections": []
+}

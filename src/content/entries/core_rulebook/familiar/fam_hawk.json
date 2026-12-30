@@ -1,0 +1,16 @@
+{
+  "slug": "fam_hawk",
+  "book": "core_rulebook",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Ястреб",
+  "nameEn": "Hawk",
+  "parentSlug": null,
+  "order": 5923,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Внимания по зрению при высоком уровне освещенности",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Внимания по зрению при высоком уровне освещенности"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "inq_zeal_inquisition_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Ревностный Всплеск",
+  "nameEn": "Description Source",
+  "parentSlug": "inq_zeal_inquisition",
+  "order": 8116,
+  "description": "",
+  "body": "Однажды в день, когда вы уменьшены до 0 или менее пунктов здоровья, вы лечите количество пунктов здоровья, равное вашему уровню инквизитора + ваш модификатор Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

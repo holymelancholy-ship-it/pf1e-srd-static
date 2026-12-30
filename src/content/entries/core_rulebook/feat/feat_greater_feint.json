@@ -1,0 +1,41 @@
+{
+  "slug": "feat_greater_feint",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Финт++",
+  "nameEn": "Greater Feint",
+  "parentSlug": "feat_improved_feint",
+  "order": 899,
+  "description": "Финт нивелирует бонус от Ловкости врага на 1 раунд",
+  "body": "Вы умеете делать обманные движения в бою.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "shortRequirements": "Финт+, БМА +6"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Финт+](/entries/core_rulebook/feat/feat_improved_feint), БМА +6, Инт 13.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "В результате вашего применения финта противник теряет модификатор Ловкости до начала вашего следующего хода.",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "После удачного применения финта противник теряет модификатор Ловкости только для вашей следующей атаки.",
+      "sections": []
+    }
+  ]
+}

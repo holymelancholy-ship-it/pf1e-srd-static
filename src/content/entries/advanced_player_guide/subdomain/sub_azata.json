@@ -1,0 +1,72 @@
+{
+  "slug": "sub_azata",
+  "book": "advanced_player_guide",
+  "entityType": "subdomain",
+  "subtype": "Подсферы",
+  "title": "Подсфера Азата",
+  "nameEn": "Azata",
+  "parentSlug": "dom_good",
+  "order": 7616,
+  "description": "",
+  "body": "Азата - раса хаотично добрых потусторонних существ.",
+  "details": {
+    "gods": [
+      "Ашава",
+      "Валани",
+      "Дезна",
+      "Джалайджатали",
+      "Иммонхиэль",
+      "Кайден Кайлин",
+      "Калистрия",
+      "Келтеальд",
+      "Кетефис",
+      "Кофусачи",
+      "Лалачи",
+      "Мариши",
+      "Милани",
+      "Пикопери",
+      "Пулура",
+      "Рейменда",
+      "Синашакти",
+      "Скоде",
+      "Скрымир",
+      "Тисамет",
+      "Толк",
+      "Финделадлара",
+      "Хембад",
+      "Цернуннос",
+      "Чадали",
+      "Чукаро",
+      "Чёрная Бабочка",
+      "Юэлрал"
+    ],
+    "parentDomains": [
+      {
+        "slug": "dom_good",
+        "title": "Сфера Добра",
+        "book": "core_rulebook"
+      },
+      {
+        "slug": "dom_chaos",
+        "title": "Сфера Хаоса",
+        "book": "core_rulebook"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "replacement_power",
+      "title": "Заменяемая дарованная сила",
+      "nameEn": "Replacement Power",
+      "body": "Следующая сила заменяет [Прикосновение добра](/entries/core_rulebook/class_feature/dom_good_power_1) ([Сфера Добра](/entries/core_rulebook/domain/dom_good)), [Прикосновение хаоса](/entries/core_rulebook/class_feature/dom_chaos_power_1) ([Сфера Хаоса](/entries/core_rulebook/domain/dom_chaos)).",
+      "sections": []
+    },
+    {
+      "id": "replacement_spells",
+      "title": "Заменяемые Заклинания Сферы",
+      "nameEn": "Replacement Domain Spells",
+      "body": "1 - поспешное отступление, 3 - полет, 6 - потусторонний союзник (только <a href=\"/bestiary/beast/azata\" class=\"link\">азата</a>).",
+      "sections": []
+    }
+  ]
+}

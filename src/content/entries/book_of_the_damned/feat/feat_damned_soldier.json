@@ -1,0 +1,41 @@
+{
+  "slug": "feat_damned_soldier",
+  "book": "book_of_the_damned",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Проклятый солдат",
+  "nameEn": "Damned Soldier",
+  "parentSlug": "feat_fiendish_obedience",
+  "order": 667,
+  "description": "Вы можете выбрать дар стража или возвышенный дар.",
+  "body": "Ваши любимые дары отражают ваши военные пристрастия.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Татьяна Попова",
+        "isMain": true,
+        "alias": "https://vk.com/id320864519"
+      }
+    ],
+    "shortRequirements": "Бестиальное послушание"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Бестиальное послушание](/entries/book_of_the_damned/feat/feat_fiendish_obedience).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Когда вы получаете дары посредством черты *Бестиальное послушание*, вы можете выбрать дар стража или дар возвышенного, но как только вы выберете этот дар, его нельзя будет изменить. Вы получаете нечестивый бонус +1 к броскам урона от любимого оружия вашего бога.",
+      "sections": []
+    }
+  ]
+}

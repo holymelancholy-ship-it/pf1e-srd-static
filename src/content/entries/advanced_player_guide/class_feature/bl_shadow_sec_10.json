@@ -1,0 +1,17 @@
+{
+  "slug": "bl_shadow_sec_10",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Su",
+  "title": "Мастер Теней",
+  "nameEn": "Shadow Master",
+  "parentSlug": "bl_shadow",
+  "order": 8531,
+  "description": "",
+  "body": "на 20-м уровне вы можете прекрасно видеть в естественной или магической тьме. Когда вы используете заклинания теневое воплощение или теневое разрушение, ваши создания становятся на 20% более реальными, и все созданные вами существа получают преимущества от черты Усиленный Призыв.",
+  "details": {
+    "featureOrder": 5,
+    "abilityType": "Su"
+  },
+  "sections": []
+}

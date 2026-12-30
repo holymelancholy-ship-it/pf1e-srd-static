@@ -1,0 +1,53 @@
+{
+  "slug": "feat_greater_reposition",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Перестановка++",
+  "nameEn": "Greater Reposition",
+  "parentSlug": "feat_improved_reposition",
+  "order": 597,
+  "description": "Когда вы переставляете противника, вы открываете его для атак вашим союзникам.",
+  "body": "Когда вы переставляете противника, вы открываете его для атак вашим союзникам.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "veryfnnice",
+        "isMain": true,
+        "alias": "https://vk.com/veryfnnice"
+      },
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Инт 13, Защитная стойка, Перестановка+, БМА +6."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Инт 13, [Защитная стойка](/entries/core_rulebook/feat/feat_combat_expertise), [Перестановка+](/entries/advanced_player_guide/feat/feat_improved_reposition), БМА +6.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете бонус +2 на проверки перестановки противников. Этот бонус складывается с бонусом от черты *Перестановка+*. Когда вы переставляете противника, его перемещение провоцирует внеочередные атаки от всех ваших союзников (но не от вас).",
+      "sections": []
+    },
+    {
+      "id": "normal",
+      "title": "Без черты",
+      "nameEn": "Normal",
+      "body": "Существа, которых перемещают перестановкой, не провоцируют внеочередных атак.",
+      "sections": []
+    }
+  ]
+}

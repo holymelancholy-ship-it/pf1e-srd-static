@@ -1,0 +1,41 @@
+{
+  "slug": "feat_snake_fang",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Клык Змеи",
+  "nameEn": "Snake Fang",
+  "parentSlug": "feat_snake_sidewind",
+  "order": 362,
+  "description": "Если противник промахнулся по вам, немедленно используйте внеочередную атаку",
+  "body": "Вы можете начать атаку против противника, который промахивается по вам.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Боевые Рефлексы, Мастер Кулачного Боя, Выпад Змеи, Стиль Змеи, Акробатика 6 рангов, Проницательность 9 рангов."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "[Боевые Рефлексы](/entries/core_rulebook/feat/feat_combat_reflexes), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), [Выпад Змеи](/entries/ultimate_combat/feat/feat_snake_sidewind), [Стиль Змеи](/entries/ultimate_combat/feat/feat_snake_style), Акробатика 6 рангов, Проницательность 9 рангов.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При использовании черты *Стиль Змеи*, когда атака противника промахивается по вам, вы можете наносить удар без оружия против этого противника как внеочередную атаку. Если эта внеочередная атака попадет, вы можете провести прерывающее действие, чтобы нанести еще один удар без оружия против того же противника.",
+      "sections": []
+    }
+  ]
+}

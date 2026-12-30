@@ -1,0 +1,17 @@
+{
+  "slug": "dom_eagle_power_2",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Воздушное Уклонение",
+  "nameEn": "Aerial Evasion",
+  "parentSlug": "dom_eagle",
+  "order": 7592,
+  "description": "",
+  "body": "На 6-м уровне вы получаете способность уклонения (как плут), когда вы летите. На 12-м уровне вы получаете уклонение+ во время полета.",
+  "details": {
+    "featureOrder": 3,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

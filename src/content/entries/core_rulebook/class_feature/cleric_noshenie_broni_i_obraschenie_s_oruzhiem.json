@@ -1,0 +1,16 @@
+{
+  "slug": "cleric_noshenie_broni_i_obraschenie_s_oruzhiem",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "",
+  "title": "Ношение брони и обращение с оружием",
+  "nameEn": "Weapon and Armor Proficiency",
+  "parentSlug": "cleric",
+  "order": 26,
+  "description": "",
+  "body": "Жрец умеет обращаться со всем простым оружием, использовать легкие и средние доспехи, а также щиты (кроме башенных). Жрецы также умеют обращаться с любимым оружием своего божества.",
+  "details": {
+    "featureOrder": 1
+  },
+  "sections": []
+}

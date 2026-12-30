@@ -1,0 +1,32 @@
+{
+  "slug": "sch_phantasm",
+  "book": "advanced_player_guide",
+  "entityType": "arcane_school",
+  "subtype": "Сфокусированные",
+  "title": "Школа фантазма",
+  "nameEn": "Phantasm",
+  "parentSlug": null,
+  "order": 6974,
+  "description": "",
+  "body": "",
+  "details": {
+    "schoolType": "focused",
+    "schoolTypeName": "Сфокусированные"
+  },
+  "sections": [
+    {
+      "id": "assotsiirovannaya_shkola",
+      "title": "Ассоциированная школа",
+      "nameEn": "Associated School",
+      "body": "[Иллюзия](/entries/core_rulebook/arcane_school/sch_illusion).",
+      "sections": []
+    },
+    {
+      "id": "zamenyaemye_sposobnosti",
+      "title": "Заменяемые способности",
+      "nameEn": "Replacement Powers",
+      "body": "Следующие способности школы заменяют [Ослепляющий луч](/entries/core_rulebook/school_power/sch_illusion_osleplyayuschiy_luch_ps) и [Поле невидимости](/entries/core_rulebook/school_power/sch_illusion_pole_nevidimosti_ps) способности школы Иллюзии.",
+      "sections": []
+    }
+  ]
+}

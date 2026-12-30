@@ -1,0 +1,18 @@
+{
+  "slug": "rp_otbrasyvanie",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Отбрасывание",
+  "nameEn": "Knockback",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 42,
+  "description": "",
+  "body": "Один раз в раунд варвар вместо атаки в ближнем бою может попытаться протаранить одного противника. При успехе его жертва получает урон, равный модификатору Силы варвара, и ее отбрасывает прочь по обычным правилам. Варвар не обязан двигаться вслед за противником. Это действие не провоцирует внеочередные атаки.",
+  "details": {
+    "powerOrder": 42,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

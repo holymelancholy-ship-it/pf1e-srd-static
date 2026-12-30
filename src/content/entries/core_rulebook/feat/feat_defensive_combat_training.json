@@ -1,0 +1,26 @@
+{
+  "slug": "feat_defensive_combat_training",
+  "book": "core_rulebook",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Самооборона",
+  "nameEn": "Defensive Combat Training",
+  "parentSlug": null,
+  "order": 732,
+  "description": "Для расчета ЗБМ ваш БМА считается равным количеству ваших КЗ",
+  "body": "Вы умеете защищаться от любых боевых маневров.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ]
+  },
+  "sections": [
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "При расчете ЗБМ вы используете количество своих КЗ вместо БМА.",
+      "sections": []
+    }
+  ]
+}

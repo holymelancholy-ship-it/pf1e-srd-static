@@ -1,0 +1,14 @@
+{
+  "slug": "halfling_slow_speed",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Низкая скорость",
+  "nameEn": "Slow Speed",
+  "parentSlug": "halfling",
+  "order": 27,
+  "description": "",
+  "body": "Базовая скорость полуросликов - 20 футов.",
+  "details": {},
+  "sections": []
+}

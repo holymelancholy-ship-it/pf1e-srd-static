@@ -1,0 +1,41 @@
+{
+  "slug": "feat_keen_scent",
+  "book": "advanced_player_guide",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Острый Нюх",
+  "nameEn": "Keen scent",
+  "parentSlug": null,
+  "order": 566,
+  "description": "Получаете особую способность нюх",
+  "body": "Ваш нос так же чувствителен, как и у дикого хищника.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Мдр 13, полуорк или орк"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Мдр 13, полуорк или орк.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Вы получаете нюх как особую способность.",
+      "sections": []
+    }
+  ]
+}

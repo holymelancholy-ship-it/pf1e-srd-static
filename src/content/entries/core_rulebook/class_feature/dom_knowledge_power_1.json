@@ -1,0 +1,17 @@
+{
+  "slug": "dom_knowledge_power_1",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Хранитель знаний",
+  "nameEn": "Lore Keeper",
+  "parentSlug": "dom_knowledge",
+  "order": 7524,
+  "description": "",
+  "body": "Вы можете коснуться существа, чтобы узнать о его способностях и слабостях. Проведя успешную атаку касанием в ближнем бою, вы получаете информацию, как если бы вы при проверке Знания получили результат 15 + ваш уровень жреца + модификатор вашей Мудрости.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "feat_pinning_knockout",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Обездвиживающий нокаут",
+  "nameEn": "Pinning Knockout",
+  "parentSlug": null,
+  "order": 525,
+  "description": "Против прижатого противника вы можете удвоить несмертельный урон с помощью проверки захвата",
+  "body": "Противника, которого вы обездвижили, легко вывести из игры.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Лвк 13, Захват++, Захват+, Мастер Кулачного Боя, БМА +9 или монах 9-го уровня."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Лвк 13, [Захват++](/entries/core_rulebook/feat/feat_greater_grapple), [Захват+](/entries/core_rulebook/feat/feat_improved_grapple), [Мастер Кулачного Боя](/entries/core_rulebook/feat/feat_improved_unarmed_strike), БМА +9 или монах 9-го уровня.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Пока ваш противник обездвижен, когда вы успешно делаете проверку боевого маневра захват, чтобы нанести противнику несмертельный урон, используя невооруженный удар, одноручное или полуторное оружие, удвойте свой урон. Любое существо, которое неуязвимо к критическим ударам, неуязвимо к эффектам этой черты.",
+      "sections": []
+    }
+  ]
+}

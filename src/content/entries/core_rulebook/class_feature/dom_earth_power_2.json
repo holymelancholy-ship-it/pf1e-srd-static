@@ -1,0 +1,17 @@
+{
+  "slug": "dom_earth_power_2",
+  "book": "core_rulebook",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Устойчивость к кислоте",
+  "nameEn": "Acid Resistance",
+  "parentSlug": "dom_earth",
+  "order": 7517,
+  "description": "",
+  "body": "На 6 уровне у вас появляется устойчивость 10 к кислоте. Она возрастает до 20 на 12 уровне. На 20 уровне вы становитесь невосприимчивы к кислоте.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

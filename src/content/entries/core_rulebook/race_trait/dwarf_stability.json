@@ -1,0 +1,14 @@
+{
+  "slug": "dwarf_stability",
+  "book": "core_rulebook",
+  "entityType": "race_trait",
+  "subtype": "base",
+  "title": "Непоколебимость",
+  "nameEn": "Stability",
+  "parentSlug": "dwarf",
+  "order": 24,
+  "description": "",
+  "body": "Стоя на земле, дварфы получают +4 (народ) к ЗБМ, когда их пытаются сбить с ног или протаранить.",
+  "details": {},
+  "sections": []
+}

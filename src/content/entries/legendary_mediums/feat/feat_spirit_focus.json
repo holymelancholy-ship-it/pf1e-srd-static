@@ -1,0 +1,41 @@
+{
+  "slug": "feat_spirit_focus",
+  "book": "legendary_mediums",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Любимый дух",
+  "nameEn": "Spirit Focus",
+  "parentSlug": null,
+  "order": 425,
+  "description": "Ваш бонус духа выше на 1.",
+  "body": "Вы имеете сильную связь с конкретной легендой, что усиливает вызываемых вами духов.",
+  "details": {
+    "featTypes": [
+      "Общая"
+    ],
+    "shortRequirements": "Классовая особенность Бонус духа"
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Классовая особенность Бонус духа.",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Выберите духа. Ваш бонус духа при вызове этого духа выше на 1.",
+      "sections": []
+    },
+    {
+      "id": "special",
+      "title": "Примечания",
+      "nameEn": "Special",
+      "body": "Эту черту можно выбирать больше 1 раза, каждый раз применяя ее к другому духу.",
+      "sections": []
+    }
+  ]
+}

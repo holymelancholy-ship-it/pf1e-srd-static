@@ -1,0 +1,18 @@
+{
+  "slug": "rp_snizhenie_urona",
+  "book": "core_rulebook",
+  "entityType": "rage_power",
+  "subtype": "Дары ярости",
+  "title": "Снижение урона+",
+  "nameEn": "Increased Damage Reduction",
+  "parentSlug": "barbarian_dary_yarosti",
+  "order": 70,
+  "description": "",
+  "body": "Снижение урона варвара увеличивается на 1/-. Оно работает все время, пока варвар в ярости. Этот дар можно брать до трех раз, а его эффекты складываются. Варвар может выбрать этот дар ярости не раньше 8 уровня.",
+  "details": {
+    "powerOrder": 70,
+    "abilityType": "Ex",
+    "powerGroup": "Standard"
+  },
+  "sections": []
+}

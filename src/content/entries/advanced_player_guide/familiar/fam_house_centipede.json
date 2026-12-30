@@ -1,0 +1,16 @@
+{
+  "slug": "fam_house_centipede",
+  "book": "advanced_player_guide",
+  "entityType": "familiar",
+  "subtype": "Фамильяры",
+  "title": "Многоножка",
+  "nameEn": "House Centipede",
+  "parentSlug": null,
+  "order": 5918,
+  "description": "",
+  "body": "Хозяин получает +3 к проверкам Скрытности",
+  "details": {
+    "masterBonus": "Хозяин получает +3 к проверкам Скрытности"
+  },
+  "sections": []
+}

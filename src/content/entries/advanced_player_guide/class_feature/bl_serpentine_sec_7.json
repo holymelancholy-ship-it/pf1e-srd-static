@@ -1,0 +1,17 @@
+{
+  "slug": "bl_serpentine_sec_7",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Змееуст",
+  "nameEn": "Serpent Friend",
+  "parentSlug": "bl_serpentine",
+  "order": 8510,
+  "description": "",
+  "body": "На 3-м уровне вы можете использовать по желанию разговор с животными - рептилиями (включая различные формы динозавров, ящериц и других хладнокровных существ), и вы получаете фамильяра гадюку, используя уровень чародея - 2 как ваш эффективный уровень волшебника.",
+  "details": {
+    "featureOrder": 2,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "druid_chuvstvo_prirody",
+  "book": "advanced_player_guide",
+  "entityType": "class_feature",
+  "subtype": "Ex",
+  "title": "Чувство природы",
+  "nameEn": "Nature Sense",
+  "parentSlug": "druid",
+  "order": 980,
+  "description": "",
+  "body": "Друид получает +2 к проверкам Знания (природа) и Выживания.",
+  "details": {
+    "featureOrder": 8,
+    "abilityType": "Ex"
+  },
+  "sections": []
+}

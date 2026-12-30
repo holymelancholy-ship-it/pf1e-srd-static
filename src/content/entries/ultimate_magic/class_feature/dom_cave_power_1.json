@@ -1,0 +1,17 @@
+{
+  "slug": "dom_cave_power_1",
+  "book": "ultimate_magic",
+  "entityType": "class_feature",
+  "subtype": "Sp",
+  "title": "Пещерное Зрение",
+  "nameEn": "Description Source",
+  "parentSlug": "dom_cave",
+  "order": 7628,
+  "description": "",
+  "body": "Вы можете дать ночное зрение 60 футов желающему существу, которого вы касаетесь. Этот эффект длится 1 минуту или 1 час при использовании на себе. Вы можете использовать эту способность количество раз в день, равное 3 + ваш модификатор Мудрость.",
+  "details": {
+    "featureOrder": 1,
+    "abilityType": "Sp"
+  },
+  "sections": []
+}

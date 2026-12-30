@@ -1,0 +1,41 @@
+{
+  "slug": "feat_cleaving_finish",
+  "book": "ultimate_combat",
+  "entityType": "feat",
+  "subtype": "Черты",
+  "title": "Конечное Раскалывание",
+  "nameEn": "Cleaving Finish",
+  "parentSlug": null,
+  "order": 368,
+  "description": "Сделайте дополнительную атаку, если противник нокаутирован",
+  "body": "Когда вы ударите противника, вы можете продолжить свой удар в другую цель.",
+  "details": {
+    "featTypes": [
+      "Боевая"
+    ],
+    "helpers": [
+      {
+        "name": "Максим Максименко",
+        "isMain": true,
+        "alias": "https://vk.com/maxmerug"
+      }
+    ],
+    "shortRequirements": "Сил 13, Бойня, Сокрушительный Удар."
+  },
+  "sections": [
+    {
+      "id": "prerequisites",
+      "title": "Требования",
+      "nameEn": "Prerequisites",
+      "body": "Сил 13, [Бойня](/entries/core_rulebook/feat/feat_cleave), [Сокрушительный Удар](/entries/core_rulebook/feat/feat_power_attack).",
+      "sections": []
+    },
+    {
+      "id": "benefit",
+      "title": "Преимущества",
+      "nameEn": "Benefit",
+      "body": "Если вы делаете рукопашную атаку, и здоровье вашей цели падает до 0 или менее в результате вашей атаки, вы можете провести еще одну рукопашную атаку, используя самый высокий базовый бонус атаки против другого противника в пределах досягаемости. Вы можете сделать только одну дополнительную атаку за раунд с этой чертой.",
+      "sections": []
+    }
+  ]
+}
