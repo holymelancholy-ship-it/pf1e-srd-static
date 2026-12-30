@@ -24,6 +24,22 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Strip local-only SSR routes for static Pages build
+        run: |
+          rm -rf src/pages/studio src/pages/api
+          python3 -c '
+          import re
+          from pathlib import Path
+          for p in Path("src/pages").rglob("*"):
+              if p.is_file() and p.suffix in (".astro", ".ts", ".js"):
+                  txt = p.read_text(encoding="utf-8")
+                  if "prerender = false" in txt:
+                      p.unlink()
+          for cfg in Path(".").glob("astro.config.*"):
+              t = cfg.read_text(encoding="utf-8")
+              t = re.sub(r"output\s*:\s*[\x27\x22]server[\x27\x22]", "output: \x27static\x27", t)
+              cfg.write_text(t, encoding="utf-8")
+          '
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
