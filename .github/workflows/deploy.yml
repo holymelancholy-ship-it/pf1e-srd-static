@@ -40,7 +40,11 @@ jobs:
               t = re.sub(r"output\s*:\s*[\x27\x22]server[\x27\x22]", "output: \x27static\x27", t)
               cfg.write_text(t, encoding="utf-8")
           '
-      - run: npm run build
+      - name: Build static site
+        env:
+          SITE_URL: https://github.io
+          BASE_PATH: /pf1e-srd-static
+        run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
