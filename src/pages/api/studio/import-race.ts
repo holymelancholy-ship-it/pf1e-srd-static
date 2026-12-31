@@ -230,6 +230,28 @@ function pickBestAonName(
   return "";
 }
 
+function normalizeHelpers(
+  raw: unknown
+): Array<{ name: string; isMain: boolean; alias?: string }> {
+  if (!Array.isArray(raw)) return [];
+  const out: Array<{ name: string; isMain: boolean; alias?: string }> = [];
+  for (const item of raw) {
+    if (!item || typeof item !== "object") continue;
+    const rec = item as Record<string, unknown>;
+    const name = cleanHtml(rec.name).replace(/\s+/g, " ").trim();
+    if (!name) continue;
+    const entry: { name: string; isMain: boolean; alias?: string } = {
+      name,
+      isMain: Boolean(rec.isMain),
+    };
+    if (typeof rec.alias === "string" && rec.alias.trim()) {
+      entry.alias = rec.alias.trim();
+    }
+    out.push(entry);
+  }
+  return out;
+}
+
 export const POST: APIRoute = async ({ request }) => {
   if (!import.meta.env.DEV) {
     return new Response("Studio is available only in dev mode", { status: 403 });
@@ -292,6 +314,9 @@ export const POST: APIRoute = async ({ request }) => {
     .filter((s) => s.body.length > 0);
 
   const details: Record<string, unknown> = {};
+  const helpers = normalizeHelpers(data.helpers);
+  if (helpers.length > 0) details.helpers = helpers;
+
   if (Array.isArray(data.names)) {
     const maleNames: string[] = [];
     const femaleNames: string[] = [];

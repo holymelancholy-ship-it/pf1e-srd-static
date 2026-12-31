@@ -270,7 +270,19 @@ function formatDetail(value: unknown): string {
     return ABILITY_VALUE_LABELS[value];
   }
   if (typeof value === "boolean") return value ? "\u0414\u0430" : "\u041d\u0435\u0442";
-  if (Array.isArray(value)) return value.map(String).join(", ");
+  if (Array.isArray(value)) {
+    return value
+      .map((item) => {
+        if (item && typeof item === "object" && "name" in item) {
+          const rec = item as { name?: unknown; isMain?: unknown };
+          const nm = String(rec.name ?? "").trim();
+          return nm ? (rec.isMain ? `${nm} (*)` : nm) : "";
+        }
+        return String(item);
+      })
+      .filter(Boolean)
+      .join(", ");
+  }
   if (typeof value === "object") return JSON.stringify(value);
   return String(value);
 }
@@ -410,7 +422,7 @@ function formatDetail(value: unknown): string {
       {classSubpages.map((grp) => (
         <details>
           <summary>
-            <strong>{grp.label}</strong> ({grp.items.length}) ?{" "}
+            <strong>{grp.label}</strong> ({grp.items.length}) —{" "}
             <a href={grp.catalogHref}>{grp.label} ({abbr})</a>
           </summary>
           <ul>
@@ -433,8 +445,8 @@ function formatDetail(value: unknown): string {
         <ul>
           {group.items.map((child) => (
             <li>
-              
-                <strong>{child.data.title}</strong>
+                
+                  <strong>{child.data.title}</strong>
               </a>
               {child.data.nameEn && <span class="muted"> ({child.data.nameEn})</span>}{" "}
               <span class="badge">{bookMap.get(child.data.book)?.abbr ?? child.data.book}</span>

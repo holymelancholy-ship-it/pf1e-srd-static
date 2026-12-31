@@ -9,7 +9,7 @@ const SLUG_RE = /^[a-z0-9_-]+$/;
 const BOOK_RE = /^[a-z0-9_]+$/;
 
 function parseFrontmatterScalar(fm: string, key: string): string {
-  const match = fm.match(new RegExp(`^${key}:\s*(.+)$`, "m"));
+  const match = fm.match(new RegExp(`^${key}:\\s*(.+)$`, "m"));
   if (!match) return "";
   const raw = match[1].trim();
   if (raw.startsWith('"') && raw.endsWith('"')) {
@@ -23,7 +23,7 @@ function parseFrontmatterScalar(fm: string, key: string): string {
 }
 
 function parseFrontmatterJson(fm: string, key: string, fallback: unknown): unknown {
-  const match = fm.match(new RegExp(`^${key}:\s*(.+)$`, "m"));
+  const match = fm.match(new RegExp(`^${key}:\\s*(.+)$`, "m"));
   if (!match) return fallback;
   try {
     return JSON.parse(match[1].trim());

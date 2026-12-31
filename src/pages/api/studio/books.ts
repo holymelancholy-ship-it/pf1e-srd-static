@@ -12,6 +12,7 @@ const bookSchema = z.object({
   abbr: z.string().min(1).max(16),
   group: z.string().min(1),
   year: z.coerce.number().int().min(1970).max(2100),
+  sectionOrder: z.array(z.string()).optional(),
 });
 
 export const GET: APIRoute = async () => {
@@ -59,7 +60,6 @@ export const POST: APIRoute = async ({ request }) => {
   for (const book of parsed.data) {
     const filePath = path.join(booksDir, `${book.slug}.json`);
     await fs.writeFile(filePath, JSON.stringify(book, null, 2) + "\n", "utf-8");
-    await fs.mkdir(path.join(contentRoot, "rules", book.slug), { recursive: true });
     await fs.mkdir(path.join(contentRoot, "entries", book.slug), { recursive: true });
     written.push(path.relative(process.cwd(), filePath).replace(/\\/g, "/"));
   }

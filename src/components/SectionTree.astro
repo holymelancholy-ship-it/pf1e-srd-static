@@ -6,7 +6,7 @@ function parseMdLinks(text: string): Array<{ text: string; href?: string }> {
   let m: RegExpExecArray | null;
   while ((m = rx.exec(text)) !== null) {
     if (m.index > last) out.push({ text: text.slice(last, m.index) });
-    out.push({ text: m[1], href: m[2] });
+    out.push({ text: m[1], href: withBase(m[2]) });
     last = rx.lastIndex;
   }
   if (last < text.length) out.push({ text: text.slice(last) });

@@ -19,7 +19,7 @@ interface StudioItem {
 }
 
 function readFrontmatterValue(fm: string, key: string): string {
-  const match = fm.match(new RegExp(`^${key}:\s*(.+)$`, "m"));
+  const match = fm.match(new RegExp(`^${key}:\\s*(.+)$`, "m"));
   if (!match) return "";
   const raw = match[1].trim();
   if (raw.startsWith('"') && raw.endsWith('"')) {
