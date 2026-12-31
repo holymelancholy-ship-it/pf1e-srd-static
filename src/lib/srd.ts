@@ -63,3 +63,14 @@ export function buildParentTree(items: GameEntry[]): {
   }
   return { roots, childrenByParent };
 }
+
+export const BOOK_GROUP_LABELS: Record<string, string> = {
+  rulebook: "Rulebook",
+  bestiary: "Bestiary",
+  adventure_path: "Adventure Path",
+  player_companion: "Player Companion",
+  campaign_setting: "Campaign Setting",
+  module: "Module",
+  society: "Pathfinder Society",
+  other: "Other",
+};

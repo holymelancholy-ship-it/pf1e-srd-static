@@ -3,13 +3,13 @@
   "title": "Основная книга правил",
   "engTitle": "Core Rulebook",
   "abbr": "CR",
-  "group": "core",
+  "group": "rulebook",
   "year": 2009,
   "sectionOrder": [
     "Введение",
     "Народы",
     "Классы",
     "Навыки",
-    "Ð§ÐµрÑÑ"
+    "Черты"
   ]
 }

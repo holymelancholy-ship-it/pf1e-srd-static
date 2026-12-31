@@ -51,7 +51,7 @@ const books = defineCollection({
     title: z.string().min(1),
     engTitle: z.string().min(1),
     abbr: z.string().min(1).max(16),
-    group: z.string().min(1),
+    group: z.enum(["rulebook", "bestiary", "adventure_path", "player_companion", "campaign_setting", "module", "society", "other"]),
     year: z.number().int().min(1970).max(2100),
     sectionOrder: z.array(z.string()).optional(),
   }),

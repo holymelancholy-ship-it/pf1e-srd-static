@@ -17,7 +17,7 @@ const NESTED_IN_CLASS = new Set([
 ]);
 import { getCollection } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import { ENTITY_TYPE_LABELS, withBase } from "../../lib/srd";
+import { BOOK_GROUP_LABELS, ENTITY_TYPE_LABELS, withBase } from "../../lib/srd";
 
 export async function getStaticPaths() {
   const books = await getCollection("books");
@@ -225,6 +225,7 @@ const runs: { label: string; items: typeof sequence }[] = Array.from(bySection.e
   <h1>
     {book.title} <span class="badge">{book.abbr}</span>
   </h1>
+  <p><span class="badge">{BOOK_GROUP_LABELS[book.group] ?? book.group}</span></p>
   <p class="muted">{book.engTitle} | {book.year}</p>
 
   {runs.length === 0 ? (

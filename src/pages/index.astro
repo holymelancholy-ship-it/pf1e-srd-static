@@ -2,32 +2,64 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { ENTITY_TYPES } from "../content.config";
-import { ENTITY_TYPE_LABELS, withBase } from "../lib/srd";
+import { BOOK_GROUP_LABELS, ENTITY_TYPE_LABELS, withBase } from "../lib/srd";
 
 const books = (await getCollection("books")).sort((a, b) => a.data.year - b.data.year);
 const entries = await getCollection("entries");
 const rules = await getCollection("rules");
+
+const BOOK_GROUP_ORDER = [
+  "rulebook",
+  "bestiary",
+  "campaign_setting",
+  "player_companion",
+  "adventure_path",
+  "module",
+  "society",
+  "other",
+];
+
+const groupMap = new Map<string, typeof books>();
+for (const b of books) {
+  const key = String(b.data.group || "other");
+  const arr = groupMap.get(key) ?? [];
+  arr.push(b);
+  groupMap.set(key, arr);
+}
+
+const groupedBooks = Array.from(groupMap.entries()).sort(([a], [b]) => {
+  const ai = BOOK_GROUP_ORDER.indexOf(a);
+  const bi = BOOK_GROUP_ORDER.indexOf(b);
+  return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+});
 ---
 <BaseLayout title="Справочник">
   <h1>Книги</h1>
-  <div class="grid">
-    {books.map(({ data }) => {
-      const bookRules = rules.filter((r) => r.data.book === data.slug).length;
-      const bookEntries = entries.filter((e) => e.data.book === data.slug).length;
-      return (
-        <a class="card" href={withBase(`/books/${data.slug}`)}>
-          <div>
-            <strong>{data.title}</strong>{" "}
-            <span class="badge">{data.abbr}</span>
-          </div>
-          <div class="muted">{data.engTitle} ({data.year})</div>
-          <div class="muted">
-            Правил: {bookRules} ? Сущностей: {bookEntries}
-          </div>
-        </a>
-      );
-    })}
-  </div>
+  {groupedBooks.map(([grpKey, grpBooks]) => (
+    <details class="card" open={grpKey === "rulebook"} style="margin-bottom: 1rem;">
+      <summary style="cursor: pointer; font-weight: 700; font-size: 1.1rem; margin-bottom: 0.75rem;">
+        {BOOK_GROUP_LABELS[grpKey] ?? grpKey} ({grpBooks.length})
+      </summary>
+      <div class="grid">
+        {grpBooks.map(({ data }) => {
+          const bookRules = rules.filter((r) => r.data.book === data.slug).length;
+          const bookEntries = entries.filter((e) => e.data.book === data.slug).length;
+          return (
+            <a class="card" href={withBase(`/books/${data.slug}`)}>
+              <div>
+                <strong>{data.title}</strong>{" "}
+                <span class="badge">{data.abbr}</span>
+              </div>
+              <div class="muted">{data.engTitle} ({data.year})</div>
+              <div class="muted">
+                Правил: {bookRules} · Сущностей: {bookEntries}
+              </div>
+            </a>
+          );
+        })}
+      </div>
+    </details>
+  ))}
 
   <h2>Каталоги по типам</h2>
   <div class="grid">
